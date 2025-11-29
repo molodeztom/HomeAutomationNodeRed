@@ -270,9 +270,7 @@
             "a30d9009.4e13b"
         ],
         "x": 54,
-        "y": -1,
-        "w": 1182,
-        "h": 502
+        "y": -1
     },
     {
         "id": "18ca9346.bdbedd",
@@ -316,9 +314,7 @@
             "61b9f71.7b9bb08"
         ],
         "x": 54,
-        "y": 516.5,
-        "w": 1652,
-        "h": 604.5
+        "y": 516.5
     },
     {
         "id": "73d12632.94b388",
@@ -408,7 +404,9 @@
             "ae0f7157.7d2e7"
         ],
         "x": 14,
-        "y": 759
+        "y": 759,
+        "w": 852,
+        "h": 162
     },
     {
         "id": "40936a6d.e4bc64",
@@ -428,7 +426,9 @@
             "e1622e38.47b46"
         ],
         "x": 14,
-        "y": 599
+        "y": 599,
+        "w": 712,
+        "h": 142
     },
     {
         "id": "3644af6d.d42f6",
@@ -462,7 +462,9 @@
             "1bd2faf182fb3f8a"
         ],
         "x": 14,
-        "y": 19
+        "y": 19,
+        "w": 772,
+        "h": 522
     },
     {
         "id": "5e94d88a.fb01e8",
@@ -485,7 +487,9 @@
             "5b9db628891c8ab5"
         ],
         "x": 14,
-        "y": 1519
+        "y": 1519,
+        "w": 1072,
+        "h": 162
     },
     {
         "id": "bec8f6bc.d0d348",
@@ -505,7 +509,9 @@
             "dfcc41b0.b3ad2"
         ],
         "x": 34,
-        "y": 59
+        "y": 59,
+        "w": 642,
+        "h": 142
     },
     {
         "id": "7ce4548d.b8ed0c",
@@ -526,7 +532,9 @@
             "77bd98f3.c0e8c8"
         ],
         "x": 54,
-        "y": 1659
+        "y": 1659,
+        "w": 852,
+        "h": 142
     },
     {
         "id": "4cff6fb8.ecd81",
@@ -565,7 +573,9 @@
             "59131d0b27cb4454"
         ],
         "x": 34,
-        "y": 219
+        "y": 219,
+        "w": 1132,
+        "h": 502
     },
     {
         "id": "6666fbc0.896914",
@@ -591,7 +601,9 @@
             "20e6409a.ffe67"
         ],
         "x": 44,
-        "y": 799
+        "y": 799,
+        "w": 962,
+        "h": 282
     },
     {
         "id": "3f11d194.8d04ee",
@@ -616,7 +628,9 @@
             "1f2409.3d5e7bf8"
         ],
         "x": 54,
-        "y": 1079
+        "y": 1079,
+        "w": 952,
+        "h": 262
     },
     {
         "id": "c87697c7.9b9e58",
@@ -642,7 +656,9 @@
             "3adbcc4a84edfcd0"
         ],
         "x": 54,
-        "y": 1419
+        "y": 1419,
+        "w": 952,
+        "h": 202
     },
     {
         "id": "d8d1de94.dfe9",
@@ -781,7 +797,9 @@
             "7a6e01ce32748004"
         ],
         "x": 54,
-        "y": 2239
+        "y": 2239,
+        "w": 1152,
+        "h": 362
     },
     {
         "id": "9632f8fb2bd4fa59",
@@ -803,7 +821,9 @@
             "54e47a03f8e6baba"
         ],
         "x": 14,
-        "y": 939
+        "y": 939,
+        "w": 892,
+        "h": 142
     },
     {
         "id": "492449f2a284d6d7",
@@ -828,7 +848,9 @@
             "5c01553b5435fa0a"
         ],
         "x": 14,
-        "y": 1099
+        "y": 1099,
+        "w": 772,
+        "h": 262
     },
     {
         "id": "ba622014ba4332d1",
@@ -846,13 +868,15 @@
             "28e6fe851aacfbc8"
         ],
         "x": 34,
-        "y": 19
+        "y": 19,
+        "w": 492,
+        "h": 202
     },
     {
         "id": "0ac5cf038e9b4a0e",
         "type": "group",
         "z": "f9aa4d8908cf3153",
-        "name": "Weihnachtsstern Wohnz",
+        "name": "Weihnachstbeleuchtung Balkon",
         "style": {
             "stroke": "#ff0000",
             "label": true,
@@ -862,10 +886,14 @@
         "nodes": [
             "8c8efc274d12449f",
             "f4e6dc9865ab090d",
-            "37aac056560b1cc1"
+            "37aac056560b1cc1",
+            "aaccbcaa9f5c0125",
+            "d8e0365a68890c54"
         ],
         "x": 34,
-        "y": 259
+        "y": 219,
+        "w": 632,
+        "h": 122
     },
     {
         "id": "32340ff2f48f54cf",
@@ -891,7 +919,9 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359
+        "y": 359,
+        "w": 672,
+        "h": 242
     },
     {
         "id": "4b345f34f7b4d8e1",
@@ -909,9 +939,7 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139,
-        "w": 572,
-        "h": 202
+        "y": 1139
     },
     {
         "id": "bc3df6523c98c42b",
@@ -942,7 +970,9 @@
             "dc12148c24f84fe9"
         ],
         "x": 14,
-        "y": 1719
+        "y": 1719,
+        "w": 1052,
+        "h": 402
     },
     {
         "id": "de3e2e3aac07c809",
@@ -974,7 +1004,9 @@
             "c003ab02fc04b33e"
         ],
         "x": 14,
-        "y": 2139
+        "y": 2139,
+        "w": 1152,
+        "h": 402
     },
     {
         "id": "f65918f1b4342953",
@@ -1006,7 +1038,9 @@
             "a83aef368b05cde1"
         ],
         "x": 54,
-        "y": 1859
+        "y": 1859,
+        "w": 1092,
+        "h": 362
     },
     {
         "id": "6cbee2f8d8c21bd4",
@@ -1030,7 +1064,9 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599
+        "y": 599,
+        "w": 652,
+        "h": 262
     },
     {
         "id": "61105c945b3dbdf6",
@@ -1054,7 +1090,9 @@
             "a23fc24ad2c7b0c6"
         ],
         "x": 34,
-        "y": 879
+        "y": 879,
+        "w": 732,
+        "h": 242
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1072,7 +1110,9 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 2559
+        "y": 2559,
+        "w": 632,
+        "h": 142
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -1330,14 +1370,6 @@
         "icon": "fa-tv",
         "disabled": false,
         "hidden": false
-    },
-    {
-        "id": "e1cc4fba26402572",
-        "type": "home-connect-auth",
-        "name": "NodeRed2HomeConnect",
-        "simulation_mode": false,
-        "scope": "IdentifyApplication",
-        "callback_url": "https://api.home-connect.com/security/oauth/authorize"
     },
     {
         "id": "ad20e7032bab73da",
@@ -14887,7 +14919,9 @@
         "x": 350,
         "y": 300,
         "wires": [
-            []
+            [
+                "8c8efc274d12449f"
+            ]
         ]
     },
     {
@@ -15100,7 +15134,7 @@
         "rules": [
             {
                 "index": 0,
-                "name": "Weihnachststern ein",
+                "name": "Weihnachtsbeleuchtung Balkon EIN",
                 "version": 3,
                 "enabled": true,
                 "isValid": true,
@@ -15120,14 +15154,14 @@
                     "type": "pdsTime",
                     "value": "sunsetStart",
                     "operator": 1,
-                    "operatorText": "↧ from",
+                    "operatorText": "↧ von",
                     "offsetType": "num",
-                    "offset": "-10",
+                    "offset": "-15",
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>sunset start</var> - 00:10</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"ON\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:15</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
             },
             {
                 "index": 1,
@@ -15624,6 +15658,7 @@
         "id": "d8e0365a68890c54",
         "type": "inject",
         "z": "f9aa4d8908cf3153",
+        "g": "0ac5cf038e9b4a0e",
         "name": "",
         "props": [
             {
@@ -15642,28 +15677,12 @@
         "payload": "OFF",
         "payloadType": "str",
         "x": 150,
-        "y": 240,
+        "y": 260,
         "wires": [
             [
                 "37aac056560b1cc1"
             ]
         ]
-    },
-    {
-        "id": "1a6b3cb24b179f60",
-        "type": "debug",
-        "z": "f9aa4d8908cf3153",
-        "name": "debug 79",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 660,
-        "y": 220,
-        "wires": []
     },
     {
         "id": "46c340e550e6a541",
@@ -16321,6 +16340,36 @@
         ]
     },
     {
+        "id": "aaccbcaa9f5c0125",
+        "type": "inject",
+        "z": "f9aa4d8908cf3153",
+        "g": "0ac5cf038e9b4a0e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "ON",
+        "payloadType": "str",
+        "x": 290,
+        "y": 260,
+        "wires": [
+            [
+                "37aac056560b1cc1"
+            ]
+        ]
+    },
+    {
         "id": "932446c71fa5d2ea",
         "type": "debug",
         "z": "fd2d363b540d07e3",
@@ -16332,8 +16381,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 160,
-        "y": 100,
+        "x": 440,
+        "y": 160,
         "wires": []
     },
     {
@@ -16349,8 +16398,8 @@
         "rap": true,
         "rh": 0,
         "inputs": 0,
-        "x": 170,
-        "y": 160,
+        "x": 190,
+        "y": 280,
         "wires": [
             [
                 "932446c71fa5d2ea",
@@ -16386,13 +16435,12 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 380,
+        "x": 440,
         "y": 220,
         "wires": [
             [
                 "318c0e2df5005b22",
-                "2cd33b3990f310f3",
-                "dba8c59ea0918439"
+                "2cd33b3990f310f3"
             ]
         ]
     },
@@ -16409,8 +16457,8 @@
         "targetType": "full",
         "statusVal": "",
         "statusType": "auto",
-        "x": 160,
-        "y": 260,
+        "x": 720,
+        "y": 220,
         "wires": []
     },
     {
@@ -16439,7 +16487,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 360,
+        "x": 440,
         "y": 280,
         "wires": [
             [
@@ -16460,8 +16508,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 160,
-        "y": 320,
+        "x": 720,
+        "y": 280,
         "wires": []
     },
     {
@@ -16490,8 +16538,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 360,
-        "y": 360,
+        "x": 440,
+        "y": 340,
         "wires": [
             [
                 "101823c9ca9b2557",
@@ -16513,8 +16561,8 @@
         "targetType": "full",
         "statusVal": "",
         "statusType": "auto",
-        "x": 160,
-        "y": 400,
+        "x": 720,
+        "y": 340,
         "wires": []
     },
     {
@@ -16529,7 +16577,7 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 870,
+        "x": 770,
         "y": 380,
         "wires": [
             [
@@ -16556,198 +16604,6 @@
         "wires": []
     },
     {
-        "id": "03ad92e3ee7c83cd",
-        "type": "function",
-        "z": "fd2d363b540d07e3",
-        "name": "StoreLastValues",
-        "func": "var topic=msg.topic;\nvar WPower3;\nvar WPower2;\nvar WPower1;\nswitch(topic){\n    case \"APower\":\n        WPower3 = flow.get(\"WPower2\", \"memoryOnly\");\n        WPower2 = flow.get(\"WPower1\", \"memoryOnly\");\n        WPower1 = Number(msg.payload);\n        flow.set(\"WPower1\", WPower1,\"memoryOnly\");\n        flow.set(\"WPower2\", WPower2,\"memoryOnly\");\n        flow.set(\"WPower3\", WPower3,\"memoryOnly\");\n        msg.payload= Number(WPower1);\n        \n         return msg;\n    \n        return msg;\n}\n",
-        "outputs": 1,
-        "timeout": "",
-        "noerr": 0,
-        "initialize": "// Code added here will be run once\n// whenever the node is started.\n//flow.set(\"WPower1\", 0, \"memoryOnly\");\n//flow.set(\"WPower2\", 0, \"memoryOnly\");\n//flow.set(\"WPower3\", 0, \"memoryOnly\");",
-        "finalize": "",
-        "libs": [],
-        "x": 700,
-        "y": 520,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "ece6e59aebf93242",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "1",
-        "payloadType": "str",
-        "x": 260,
-        "y": 500,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "fc0d99079dd24f2f",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "17.1",
-        "payloadType": "str",
-        "x": 270,
-        "y": 620,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "5b5bda0295541ca2",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "58",
-        "payloadType": "str",
-        "x": 260,
-        "y": 660,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "d3b9cdc2e36cfa92",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "100",
-        "payloadType": "str",
-        "x": 270,
-        "y": 700,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "73f64309c960fd0d",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "1600",
-        "payloadType": "str",
-        "x": 270,
-        "y": 860,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "90670e4291c9afc5",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "230",
-        "payloadType": "str",
-        "x": 270,
-        "y": 900,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
         "id": "5a2811c094b67555",
         "type": "function",
         "z": "fd2d363b540d07e3",
@@ -16759,283 +16615,11 @@
         "initialize": "// Code added here will be run once\n// whenever the node is started.\nvar sStatus;\nsStatus = \"OFF\";\nnode.status({ fill: \"blue\", shape: \"ring\", text: \"OFF\" });\nflow.set(\"WStatus\", \"OFF\");",
         "finalize": "",
         "libs": [],
-        "x": 900,
-        "y": 600,
+        "x": 220,
+        "y": 400,
         "wires": [
             [
-                "f530481c98003bf9",
-                "d460f6c77d05fc3d",
-                "7f699fbdf6c36d8b"
-            ]
-        ]
-    },
-    {
-        "id": "f530481c98003bf9",
-        "type": "debug",
-        "z": "fd2d363b540d07e3",
-        "name": "debug 24",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1100,
-        "y": 600,
-        "wires": []
-    },
-    {
-        "id": "dba8c59ea0918439",
-        "type": "delay",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "pauseType": "rate",
-        "timeout": "5",
-        "timeoutUnits": "seconds",
-        "rate": "1",
-        "nbRateUnits": "5",
-        "rateUnits": "second",
-        "randomFirst": "1",
-        "randomLast": "5",
-        "randomUnits": "seconds",
-        "drop": true,
-        "allowrate": false,
-        "outputs": 1,
-        "x": 620,
-        "y": 640,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "dadd4088f685f7dc",
-        "type": "change",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "WStatus",
-                "pt": "flow",
-                "to": "payload",
-                "tot": "msg"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 1100,
-        "y": 1080,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "dea5d02c4eb52af9",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "OFF",
-        "payloadType": "str",
-        "x": 830,
-        "y": 1080,
-        "wires": [
-            [
-                "dadd4088f685f7dc"
-            ]
-        ]
-    },
-    {
-        "id": "e4c7fecc0e99e876",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "ON",
-        "payloadType": "str",
-        "x": 830,
-        "y": 1120,
-        "wires": [
-            [
-                "dadd4088f685f7dc"
-            ]
-        ]
-    },
-    {
-        "id": "2a8bfd075616c784",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "EINSP",
-        "payloadType": "str",
-        "x": 830,
-        "y": 1160,
-        "wires": [
-            [
-                "dadd4088f685f7dc"
-            ]
-        ]
-    },
-    {
-        "id": "8b450c87f40d73cc",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "HEIZ",
-        "payloadType": "str",
-        "x": 830,
-        "y": 1200,
-        "wires": [
-            [
-                "dadd4088f685f7dc"
-            ]
-        ]
-    },
-    {
-        "id": "9d3f0bd6d5f14d16",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "WASH",
-        "payloadType": "str",
-        "x": 830,
-        "y": 1240,
-        "wires": [
-            [
-                "dadd4088f685f7dc"
-            ]
-        ]
-    },
-    {
-        "id": "17fddb0f74c27865",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "SCHLEUD",
-        "payloadType": "str",
-        "x": 840,
-        "y": 1280,
-        "wires": [
-            [
-                "dadd4088f685f7dc"
-            ]
-        ]
-    },
-    {
-        "id": "b73a39e150473111",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "ENDE",
-        "payloadType": "str",
-        "x": 830,
-        "y": 1320,
-        "wires": [
-            [
-                "dadd4088f685f7dc"
+                "d460f6c77d05fc3d"
             ]
         ]
     },
@@ -17065,8 +16649,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 910,
-        "y": 720,
+        "x": 470,
+        "y": 400,
         "wires": [
             [
                 "1dbe1728f75c04c7",
@@ -17087,8 +16671,8 @@
         "targetType": "full",
         "statusVal": "",
         "statusType": "auto",
-        "x": 1120,
-        "y": 720,
+        "x": 720,
+        "y": 440,
         "wires": []
     },
     {
@@ -17202,93 +16786,6 @@
         "wires": [
             [
                 "79a8ec2b47652bfb"
-            ]
-        ]
-    },
-    {
-        "id": "6ce8f54ee455893c",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "38",
-        "payloadType": "num",
-        "x": 260,
-        "y": 580,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "4838903a325e30ef",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "7",
-        "payloadType": "str",
-        "x": 260,
-        "y": 540,
-        "wires": [
-            [
-                "03ad92e3ee7c83cd"
-            ]
-        ]
-    },
-    {
-        "id": "86e61815c3d4baf4",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "APower",
-        "payload": "154",
-        "payloadType": "str",
-        "x": 270,
-        "y": 760,
-        "wires": [
-            [
-                "dba8c59ea0918439"
             ]
         ]
     },
@@ -17439,29 +16936,11 @@
         ]
     },
     {
-        "id": "7f699fbdf6c36d8b",
-        "type": "function",
-        "z": "fd2d363b540d07e3",
-        "name": "History to DB",
-        "func": "var WPower1 = flow.get(\"WPower1\", \"memoryOnly\");\nvar WPower2 = flow.get(\"WPower2\", \"memoryOnly\");\nvar WPower3 = flow.get(\"WPower3\", \"memoryOnly\");\nmsg.payload={\n            Power1: Number(WPower1),\n            Power2: Number(WPower2),\n            Power3: Number(WPower3)\n        }\n        return msg;\n\n",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 910,
-        "y": 420,
-        "wires": [
-            []
-        ]
-    },
-    {
         "id": "6027851375625928",
         "type": "function",
         "z": "fd2d363b540d07e3",
         "name": "Washer Energy Aggregator (kWh → Month/Year)",
-        "func": "/****************************************************\n * Input : msg.topic === \"AEnergy1\"\n *          msg.payload = Energie in Wh (kumuliert)\n * Output[0]: payload = {\n *    AEnergy1_total: <kWh 3 Dez>,\n *    AEnergy1_day  : <kWh 3 Dez>,   // *** NEU ***\n *    AEnergy1_month: <kWh 3 Dez>,\n *    AEnergy1_year : <kWh 3 Dez>\n * }\n * Output[1]: payload = <delta kWh> (3 Dez)\n ****************************************************/\nfunction initState(now) {\n  const y = now.getFullYear();\n  const m = String(now.getMonth() + 1).padStart(2, \"0\");\n  const d = String(now.getDate()).padStart(2, \"0\");\n\n  return {\n    prevTotal: null,\n    yearKey: String(y),\n    monthKey: `${y}-${m}`,\n    dayKey: `${y}-${m}-${d}`,\n    yearSum: 0,\n    monthSum: 0,\n    daySum: 0\n  };\n}\n// === MANUELLER RESET über Inject ===\n// Wenn msg.topic === \"ENERGY_RESET\": Monat/Jahr/Tag auf 0 setzen und 0er in Influx schreiben\nif (msg.topic === \"ENERGY_RESET\") {\n  const CK = \"energy_ctx_v4\";\n  let s = flow.get(CK, \"file\") || { prevTotal: null, monthKey: \"\", yearKey: \"\", monthSum: 0, yearSum: 0, dayKey: \"\", daySum: 0 };\n\n  const now = new Date();\n  const yearKey  = String(now.getFullYear);\n  const monthKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, \"0\")}`;\n  const dayKey   = `${monthKey}-${String(now.getDate()).padStart(2, \"0\")}`; // *** NEU ***\n\n  s.monthKey = monthKey;\n  s.yearKey  = String(now.getFullYear());\n  s.dayKey   = dayKey;   // *** NEU ***\n  s.monthSum = 0;\n  s.yearSum  = 0;\n  s.daySum   = 0;        // *** NEU ***\n\n  flow.set(CK, s, \"file\");\n\n  // Ausgang 0: Felder für Influx (werden auf 0 geschrieben)\n  const outFields = {\n    payload: {\n      AEnergy1_month: 0.000,  // kWh (3 Dez)\n      AEnergy1_year : 0.000,  // kWh (3 Dez)\n      AEnergy1_day  : 0.000   // *** NEU ***\n      // AEnergy1_total lassen wir weg (kommt vom Plug)\n    }\n  };\n  // Ausgang 1: Delta = 0\n  const outDelta = { payload: 0.000 };\n\n  return [outFields, outDelta];\n}\n\nif (msg.topic !== \"AEnergy1\") return null;\n\nconst wh = Number(msg.payload);\nif (!isFinite(wh) || wh < 0) return null;\n\n// ---- Wh → kWh, mit 3 Nachkommastellen ----\nconst totalKWh = Math.round((wh / 1000) * 1000) / 1000;   // 0.734 kWh\n\n// Zeit-Infos\nconst now = new Date();\nconst yearKey  = String(now.getFullYear());\nconst monthKey = `${yearKey}-${String(now.getMonth() + 1).padStart(2, \"0\")}`;\nconst dayKey   = `${monthKey}-${String(now.getDate()).padStart(2, \"0\")}`; // *** NEU ***\n\nconst CK = \"energy_ctx_v4\";\nlet s = flow.get(CK, \"file\") || {\n  prevTotal: null,\n  dayKey,\n  daySum: 0,\n  monthKey,\n  yearKey,\n  monthSum: 0,\n  yearSum: 0\n};\n\n// Tages-/Monats-/Jahreswechsel\nif (s.dayKey !== dayKey) {     // *** NEU ***\n  s.dayKey = dayKey;\n  s.daySum = 0;\n}\nif (s.monthKey !== monthKey) {\n  s.monthKey = monthKey;\n  s.monthSum = 0;\n}\nif (s.yearKey !== yearKey) {\n  s.yearKey = yearKey;\n  s.yearSum = 0;\n}\n\n// Delta in kWh (ebenfalls mit 3 Nachkommastellen)\nlet delta = 0;\nif (s.prevTotal === null) {\n  s.prevTotal = totalKWh;\n} else {\n  delta = totalKWh - s.prevTotal;\n  const MAX_DELTA = 20; // kWh\n  if (delta < 0 || delta > MAX_DELTA) delta = 0;\n  s.prevTotal = totalKWh;\n}\n\n// Summen\nif (delta > 0) {\n  s.daySum   += delta;   // *** NEU ***\n  s.monthSum += delta;\n  s.yearSum  += delta;\n}\nflow.set(CK, s, \"file\");\n\n// ---- Werte runden (3 Nachkommastellen, Zahl) ----\nconst round3   = v => Math.round(v * 1000) / 1000;\nconst dayKWh   = round3(s.daySum);   // *** NEU ***\nconst monthKWh = round3(s.monthSum);\nconst yearKWh  = round3(s.yearSum);\nconst deltaKWh = round3(delta);\n\n// ---- Output für Influx ----\nconst outFields = {\n  payload: {\n    AEnergy1_total: totalKWh,  // z. B. 0.734\n    AEnergy1_day  : dayKWh,    // *** NEU ***\n    AEnergy1_month: monthKWh,\n    AEnergy1_year : yearKWh\n  }\n};\n\n// Delta separat\nconst outDelta = { payload: deltaKWh };\n\nreturn [outFields, outDelta];\n",
+        "func": "/****************************************************\n * Input : msg.topic === \"AEnergy1\"\n *          msg.payload = Energie in Wh (kumuliert)\n * Output[0]: payload = {\n *    AEnergy1_total: <kWh 3 Dez> (Shelly total - Baseline),\n *    AEnergy1_day  : <kWh 3 Dez>,\n *    AEnergy1_month: <kWh 3 Dez>,\n *    AEnergy1_year : <kWh 3 Dez>\n * }\n * Output[1]: payload = <delta kWh> (3 Dez)\n ****************************************************/\nfunction initState(now) {\n  const y = now.getFullYear();\n  const m = String(now.getMonth() + 1).padStart(2, \"0\");\n  const d = String(now.getDate()).padStart(2, \"0\");\n\n  return {\n    prevTotal: null,\n    yearKey: String(y),\n    monthKey: `${y}-${m}`,\n    dayKey: `${y}-${m}-${d}`,\n    yearSum: 0,\n    monthSum: 0,\n    daySum: 0\n  };\n}\n\nconst CK = \"energy_ctx_v4\";\nconst BK = \"energy_total_baseline_kwh_v3\";   // *** Baseline-Key ***\n\n// === MANUELLER RESET über Inject ===\n// Wenn msg.topic === \"ENERGY_RESET\": Monat/Jahr/Tag auf 0 setzen und 0er in Influx schreiben\nif (msg.topic === \"ENERGY_RESET\") {\n  let s = flow.get(CK, \"file\") || { prevTotal: null, monthKey: \"\", yearKey: \"\", monthSum: 0, yearSum: 0, dayKey: \"\", daySum: 0 };\n\n  const now = new Date();\n  const yearKey  = String(now.getFullYear());\n  const monthKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, \"0\")}`;\n  const dayKey   = `${monthKey}-${String(now.getDate()).padStart(2, \"0\")}`;\n\n  s.monthKey = monthKey;\n  s.yearKey  = yearKey;\n  s.dayKey   = dayKey;\n  s.monthSum = 0;\n  s.yearSum  = 0;\n  s.daySum   = 0;\n\n  flow.set(CK, s, \"file\");\n\n  const outFields = {\n    payload: {\n      AEnergy1_month: 0.000,  // kWh (3 Dez)\n      AEnergy1_year : 0.000,  // kWh (3 Dez)\n      AEnergy1_day  : 0.000   // kWh (3 Dez)\n      // AEnergy1_total lassen wir weg (kommt vom Plug + Baseline)\n    }\n  };\n  const outDelta = { payload: 0.000 };\n\n  return [outFields, outDelta];\n}\n\n// === SOFT RESET BASELINE: manueller Wert aus msg.payload ===\n// msg.topic === \"ENERGY_SET_BASELINE\"\n// msg.payload = Baseline in kWh (z.B. TotalEnergy - Jahresverbrauch)\n// wenn msg.payload = 0 -> Baseline = 0 -> Verhalten wie vorher\nif (msg.topic === \"ENERGY_SET_BASELINE\") {\n  let val = Number(msg.payload);\n  if (!isFinite(val) || val < 0) {\n    val = 0;\n  }\n  flow.set(BK, val, \"file\");\n  node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: `Baseline gesetzt: ${val.toFixed(3)} kWh`\n  });\n  return null;\n}\n\nif (msg.topic !== \"AEnergy1\") return null;\n\nconst wh = Number(msg.payload);\nif (!isFinite(wh) || wh < 0) return null;\n\n// ---- Wh → kWh, mit 3 Nachkommastellen ----\nconst totalKWh = Math.round((wh / 1000) * 1000) / 1000;   // roher Shelly-Gesamtzähler in kWh\n\n// Zeit-Infos\nconst now = new Date();\nconst yearKey  = String(now.getFullYear());\nconst monthKey = `${yearKey}-${String(now.getMonth() + 1).padStart(2, \"0\")}`;\nconst dayKey   = `${monthKey}-${String(now.getDate()).padStart(2, \"0\")}`;\n\nlet s = flow.get(CK, \"file\") || {\n  prevTotal: null,\n  dayKey,\n  daySum: 0,\n  monthKey,\n  yearKey,\n  monthSum: 0,\n  yearSum: 0\n};\n\n// Tages-/Monats-/Jahreswechsel\nif (s.dayKey !== dayKey) {\n  s.dayKey = dayKey;\n  s.daySum = 0;\n}\nif (s.monthKey !== monthKey) {\n  s.monthKey = monthKey;\n  s.monthSum = 0;\n}\nif (s.yearKey !== yearKey) {\n  s.yearKey = yearKey;\n  s.yearSum = 0;\n}\n\n// Delta in kWh (ebenfalls mit 3 Nachkommastellen)\nlet delta = 0;\nif (s.prevTotal === null) {\n  s.prevTotal = totalKWh;\n} else {\n  delta = totalKWh - s.prevTotal;\n  const MAX_DELTA = 20; // kWh\n  if (delta < 0 || delta > MAX_DELTA) {\n    delta = 0;\n  } else {\n    s.prevTotal = totalKWh;\n  }\n}\n\n// Summen\nif (delta > 0) {\n  s.daySum   += delta;\n  s.monthSum += delta;\n  s.yearSum  += delta;\n}\nflow.set(CK, s, \"file\");\n\n// ---- Werte runden (3 Nachkommastellen, Zahl) ----\nconst round3   = v => Math.round(v * 1000) / 1000;\nconst dayKWh   = round3(s.daySum);\nconst monthKWh = round3(s.monthSum);\nconst yearKWh  = round3(s.yearSum);\nconst deltaKWh = round3(delta);\n\n// === BASELINE anwenden nur für AEnergy1_total ===\nlet baselineKWh = Number(flow.get(BK, \"file\") || 0);\nif (!isFinite(baselineKWh) || baselineKWh < 0) baselineKWh = 0;\n\nlet totalAdjKWh = totalKWh - baselineKWh;\nif (totalAdjKWh < 0) totalAdjKWh = 0;\ntotalAdjKWh = round3(totalAdjKWh);\n\n// ---- Output für Influx ----\nconst outFields = {\n  payload: {\n    AEnergy1_total: totalAdjKWh,\n    AEnergy1_day  : dayKWh,\n    AEnergy1_month: monthKWh,\n    AEnergy1_year : yearKWh\n  }\n};\n\n// Delta separat\nconst outDelta = { payload: deltaKWh };\n\nreturn [outFields, outDelta];\n",
         "outputs": 2,
         "timeout": "",
         "noerr": 0,
@@ -17469,7 +16948,7 @@
         "finalize": "",
         "libs": [],
         "x": 740,
-        "y": 180,
+        "y": 160,
         "wires": [
             [
                 "44f3e441521c5ef5",
@@ -17515,39 +16994,10 @@
         "wires": []
     },
     {
-        "id": "b10172e9a5c7279d",
-        "type": "inject",
-        "z": "fd2d363b540d07e3",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "AEnergy1",
-        "payload": "77110",
-        "payloadType": "num",
-        "x": 160,
-        "y": 460,
-        "wires": [
-            [
-                "fc74106d1efe0edb"
-            ]
-        ]
-    },
-    {
         "id": "2abd948ceb0516fa",
         "type": "inject",
         "z": "fd2d363b540d07e3",
-        "name": "Reset",
+        "name": "Reset Jahr/Month/Day",
         "props": [
             {
                 "p": "payload"
@@ -17564,8 +17014,37 @@
         "topic": "ENERGY_RESET",
         "payload": "",
         "payloadType": "date",
-        "x": 430,
-        "y": 160,
+        "x": 440,
+        "y": 80,
+        "wires": [
+            [
+                "6027851375625928"
+            ]
+        ]
+    },
+    {
+        "id": "118d2075498c5e0c",
+        "type": "inject",
+        "z": "fd2d363b540d07e3",
+        "name": "Reset Total",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "ENERGY_SET_BASELINE",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 400,
+        "y": 120,
         "wires": [
             [
                 "6027851375625928"
