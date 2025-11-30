@@ -52,7 +52,7 @@
     {
         "id": "f9aa4d8908cf3153",
         "type": "tab",
-        "label": "Plug1 Weihnachtsstern",
+        "label": "Shelly Plugs ",
         "disabled": false,
         "info": "",
         "env": []
@@ -270,7 +270,9 @@
             "a30d9009.4e13b"
         ],
         "x": 54,
-        "y": -1
+        "y": -1,
+        "w": 1182,
+        "h": 502
     },
     {
         "id": "18ca9346.bdbedd",
@@ -314,7 +316,9 @@
             "61b9f71.7b9bb08"
         ],
         "x": 54,
-        "y": 516.5
+        "y": 516.5,
+        "w": 1652,
+        "h": 604.5
     },
     {
         "id": "73d12632.94b388",
@@ -404,9 +408,7 @@
             "ae0f7157.7d2e7"
         ],
         "x": 14,
-        "y": 759,
-        "w": 852,
-        "h": 162
+        "y": 759
     },
     {
         "id": "40936a6d.e4bc64",
@@ -426,9 +428,7 @@
             "e1622e38.47b46"
         ],
         "x": 14,
-        "y": 599,
-        "w": 712,
-        "h": 142
+        "y": 599
     },
     {
         "id": "3644af6d.d42f6",
@@ -462,9 +462,7 @@
             "1bd2faf182fb3f8a"
         ],
         "x": 14,
-        "y": 19,
-        "w": 772,
-        "h": 522
+        "y": 19
     },
     {
         "id": "5e94d88a.fb01e8",
@@ -487,9 +485,7 @@
             "5b9db628891c8ab5"
         ],
         "x": 14,
-        "y": 1519,
-        "w": 1072,
-        "h": 162
+        "y": 1519
     },
     {
         "id": "bec8f6bc.d0d348",
@@ -509,9 +505,7 @@
             "dfcc41b0.b3ad2"
         ],
         "x": 34,
-        "y": 59,
-        "w": 642,
-        "h": 142
+        "y": 59
     },
     {
         "id": "7ce4548d.b8ed0c",
@@ -532,9 +526,7 @@
             "77bd98f3.c0e8c8"
         ],
         "x": 54,
-        "y": 1659,
-        "w": 852,
-        "h": 142
+        "y": 1659
     },
     {
         "id": "4cff6fb8.ecd81",
@@ -573,9 +565,7 @@
             "59131d0b27cb4454"
         ],
         "x": 34,
-        "y": 219,
-        "w": 1132,
-        "h": 502
+        "y": 219
     },
     {
         "id": "6666fbc0.896914",
@@ -601,9 +591,7 @@
             "20e6409a.ffe67"
         ],
         "x": 44,
-        "y": 799,
-        "w": 962,
-        "h": 282
+        "y": 799
     },
     {
         "id": "3f11d194.8d04ee",
@@ -628,9 +616,7 @@
             "1f2409.3d5e7bf8"
         ],
         "x": 54,
-        "y": 1079,
-        "w": 952,
-        "h": 262
+        "y": 1079
     },
     {
         "id": "c87697c7.9b9e58",
@@ -656,9 +642,7 @@
             "3adbcc4a84edfcd0"
         ],
         "x": 54,
-        "y": 1419,
-        "w": 952,
-        "h": 202
+        "y": 1419
     },
     {
         "id": "d8d1de94.dfe9",
@@ -797,9 +781,7 @@
             "7a6e01ce32748004"
         ],
         "x": 54,
-        "y": 2239,
-        "w": 1152,
-        "h": 362
+        "y": 2239
     },
     {
         "id": "9632f8fb2bd4fa59",
@@ -821,9 +803,7 @@
             "54e47a03f8e6baba"
         ],
         "x": 14,
-        "y": 939,
-        "w": 892,
-        "h": 142
+        "y": 939
     },
     {
         "id": "492449f2a284d6d7",
@@ -848,9 +828,7 @@
             "5c01553b5435fa0a"
         ],
         "x": 14,
-        "y": 1099,
-        "w": 772,
-        "h": 262
+        "y": 1099
     },
     {
         "id": "ba622014ba4332d1",
@@ -871,29 +849,6 @@
         "y": 19,
         "w": 492,
         "h": 202
-    },
-    {
-        "id": "0ac5cf038e9b4a0e",
-        "type": "group",
-        "z": "f9aa4d8908cf3153",
-        "name": "Weihnachstbeleuchtung Balkon",
-        "style": {
-            "stroke": "#ff0000",
-            "label": true,
-            "color": "#0070c0",
-            "fill": "#ffff00"
-        },
-        "nodes": [
-            "8c8efc274d12449f",
-            "f4e6dc9865ab090d",
-            "37aac056560b1cc1",
-            "aaccbcaa9f5c0125",
-            "d8e0365a68890c54"
-        ],
-        "x": 34,
-        "y": 219,
-        "w": 632,
-        "h": 122
     },
     {
         "id": "32340ff2f48f54cf",
@@ -919,7 +874,7 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359,
+        "y": 379,
         "w": 672,
         "h": 242
     },
@@ -970,9 +925,7 @@
             "dc12148c24f84fe9"
         ],
         "x": 14,
-        "y": 1719,
-        "w": 1052,
-        "h": 402
+        "y": 1719
     },
     {
         "id": "de3e2e3aac07c809",
@@ -1004,9 +957,7 @@
             "c003ab02fc04b33e"
         ],
         "x": 14,
-        "y": 2139,
-        "w": 1152,
-        "h": 402
+        "y": 2139
     },
     {
         "id": "f65918f1b4342953",
@@ -1038,9 +989,7 @@
             "a83aef368b05cde1"
         ],
         "x": 54,
-        "y": 1859,
-        "w": 1092,
-        "h": 362
+        "y": 1859
     },
     {
         "id": "6cbee2f8d8c21bd4",
@@ -1064,7 +1013,7 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599,
+        "y": 639,
         "w": 652,
         "h": 262
     },
@@ -1087,12 +1036,18 @@
             "331427707e2f11a5",
             "392c733344f14512",
             "caaaeef37fbc1551",
-            "a23fc24ad2c7b0c6"
+            "a23fc24ad2c7b0c6",
+            "7a6cea8d8ec0b5c8",
+            "2f1bb20e10a28fd2",
+            "3326dc4516b02909",
+            "d7f551bf6378408b",
+            "6c26389b973f4567",
+            "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 879,
+        "y": 919,
         "w": 732,
-        "h": 242
+        "h": 362
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1110,7 +1065,50 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 2559,
+        "y": 2559
+    },
+    {
+        "id": "0ac5cf038e9b4a0e",
+        "type": "group",
+        "z": "f9aa4d8908cf3153",
+        "name": "Weihnachstbeleuchtung Balkon",
+        "style": {
+            "stroke": "#ff0000",
+            "label": true,
+            "color": "#0070c0",
+            "fill": "#ffff00"
+        },
+        "nodes": [
+            "8c8efc274d12449f",
+            "f4e6dc9865ab090d",
+            "37aac056560b1cc1",
+            "aaccbcaa9f5c0125",
+            "d8e0365a68890c54"
+        ],
+        "x": 34,
+        "y": 239,
+        "w": 632,
+        "h": 122
+    },
+    {
+        "id": "0682bd706d187fc5",
+        "type": "group",
+        "z": "f9aa4d8908cf3153",
+        "name": "Weihnachtstern Fenster",
+        "style": {
+            "stroke": "#000000",
+            "fill": "#ffdf7f",
+            "label": true
+        },
+        "nodes": [
+            "9da49620d1c3e940",
+            "166dd350341662ac",
+            "6755a8bfba26481b",
+            "b1e3a8e26e3d1304",
+            "55b9be278403b04b"
+        ],
+        "x": 34,
+        "y": 1319,
         "w": 632,
         "h": 142
     },
@@ -10006,7 +10004,7 @@
                 ],
                 "level": {
                     "type": "num",
-                    "value": "52",
+                    "value": "46",
                     "operator": 0,
                     "operatorText": "↕  Absolut"
                 },
@@ -10028,7 +10026,7 @@
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.day.weekNumber</var> >= 48&nbsp;<strong>oder</strong><br/><span class=\"indent-enh-text\" >&nbsp;</span><var>global.day.weekNumber</var> < 2</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>16:00</var></div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>Rollladenposition: </span> ↕  Absolut <var>52</var></div></div>"
+                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.day.weekNumber</var> >= 48&nbsp;<strong>oder</strong><br/><span class=\"indent-enh-text\" >&nbsp;</span><var>global.day.weekNumber</var> < 2</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>16:00</var></div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>Rollladenposition: </span> ↕  Absolut <var>46</var></div></div>"
             },
             {
                 "index": 8,
@@ -10405,16 +10403,16 @@
                         "valueType": "global",
                         "value": "day.weekNumber",
                         "operator": "gte",
-                        "operatorText": "≥",
+                        "operatorText": ">=",
                         "thresholdType": "num",
                         "threshold": "48"
                     }
                 ],
                 "level": {
                     "type": "num",
-                    "value": "15",
+                    "value": "40",
                     "operator": 0,
-                    "operatorText": "↕ absolute"
+                    "operatorText": "↕  Absolut"
                 },
                 "slat": {
                     "type": "none",
@@ -10427,14 +10425,14 @@
                     "type": "entered",
                     "value": "16:00",
                     "operator": 1,
-                    "operatorText": "↧ from",
+                    "operatorText": "↧ von",
                     "offsetType": "none",
                     "offset": "1",
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.day.weekNumber</var> ≥ 48</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>16:00</var></div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>blind position: </span> ↕ absolute <var>15</var></div></div>"
+                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.day.weekNumber</var> >= 48</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>16:00</var></div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>Rollladenposition: </span> ↕  Absolut <var>40</var></div></div>"
             },
             {
                 "index": 5,
@@ -14849,82 +14847,6 @@
         ]
     },
     {
-        "id": "8c8efc274d12449f",
-        "type": "mqtt out",
-        "z": "f9aa4d8908cf3153",
-        "g": "0ac5cf038e9b4a0e",
-        "name": "",
-        "topic": "ShellyPlug6/rpc",
-        "qos": "1",
-        "retain": "false",
-        "respTopic": "",
-        "contentType": "",
-        "userProps": "",
-        "correl": "",
-        "expiry": "",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 560,
-        "y": 300,
-        "wires": []
-    },
-    {
-        "id": "37aac056560b1cc1",
-        "type": "change",
-        "z": "f9aa4d8908cf3153",
-        "g": "0ac5cf038e9b4a0e",
-        "name": "",
-        "rules": [
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "ON",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":true}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "OFF",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "DAY",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,0],\"brightness\":100},\"off\":{\"rgb\":[100,0,0],\"brightness\":100}}}}}}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "NIGHT",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,100],\"brightness\":30},\"off\":{\"rgb\":[0,0,100],\"brightness\":30}}}}}}}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 350,
-        "y": 300,
-        "wires": [
-            [
-                "8c8efc274d12449f"
-            ]
-        ]
-    },
-    {
         "id": "8096558a54a1573b",
         "type": "mqtt out",
         "z": "f9aa4d8908cf3153",
@@ -14940,7 +14862,7 @@
         "expiry": "",
         "broker": "19cf2a10.f9d4a6",
         "x": 600,
-        "y": 460,
+        "y": 480,
         "wires": []
     },
     {
@@ -14962,7 +14884,7 @@
         "payload": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[100,49,100],\"brightness\":100},\"off\":{\"rgb\":[100,100,20],\"brightness\":100}}},\"night_mode\":{\"enable\":true,\"brightness\":10,\"active_between\":[\"21:53\",\"21:59\"]}}}}}",
         "payloadType": "json",
         "x": 450,
-        "y": 400,
+        "y": 420,
         "wires": [
             [
                 "8096558a54a1573b"
@@ -14983,7 +14905,7 @@
         "statusVal": "",
         "statusType": "auto",
         "x": 580,
-        "y": 520,
+        "y": 540,
         "wires": []
     },
     {
@@ -15036,7 +14958,7 @@
         "to": "",
         "reg": false,
         "x": 370,
-        "y": 460,
+        "y": 480,
         "wires": [
             [
                 "1cc8a629e50f56e4",
@@ -15063,7 +14985,7 @@
         "payload": "NIGHT",
         "payloadType": "str",
         "x": 130,
-        "y": 560,
+        "y": 580,
         "wires": [
             [
                 "e2bd8d200d5e2702"
@@ -15089,125 +15011,11 @@
         "payload": "DAY",
         "payloadType": "str",
         "x": 130,
-        "y": 520,
+        "y": 540,
         "wires": [
             [
                 "e2bd8d200d5e2702"
             ]
-        ]
-    },
-    {
-        "id": "f4e6dc9865ab090d",
-        "type": "clock-timer",
-        "z": "f9aa4d8908cf3153",
-        "g": "0ac5cf038e9b4a0e",
-        "name": "",
-        "topic": "",
-        "addIdType": "none",
-        "addId": "",
-        "positionConfig": "9a5a8534.25d4d8",
-        "autoTrigger": true,
-        "autoTriggerTime": "60000",
-        "startDelayTime": 10000,
-        "contextStore": "",
-        "results": [
-            {
-                "p": "",
-                "pt": "msgTopic",
-                "v": "",
-                "vt": "topic"
-            },
-            {
-                "p": "",
-                "pt": "msgPayload",
-                "v": "",
-                "vt": "payload"
-            },
-            {
-                "p": "timeCtrl",
-                "pt": "msg",
-                "v": "",
-                "vt": "ctrlObj"
-            }
-        ],
-        "overwriteExpire": "",
-        "rules": [
-            {
-                "index": 0,
-                "name": "Weihnachtsbeleuchtung Balkon EIN",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "ON",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "pdsTime",
-                    "value": "sunsetStart",
-                    "operator": 1,
-                    "operatorText": "↧ von",
-                    "offsetType": "num",
-                    "offset": "-15",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:15</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
-            },
-            {
-                "index": 1,
-                "name": "",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "OFF",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "23:00",
-                    "operator": 1,
-                    "operatorText": "↧ from",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>23:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"OFF\"</var></div></div>"
-            }
-        ],
-        "payloadDefault": "OFF",
-        "payloadDefaultType": "str",
-        "payloadDefaultTimeFormat": 0,
-        "payloadDefaultOffset": 0,
-        "payloadDefaultOffsetType": "none",
-        "payloadDefaultOffsetMultiplier": 60000,
-        "x": 130,
-        "y": 300,
-        "wires": [
-            [
-                "37aac056560b1cc1"
-            ],
-            []
         ]
     },
     {
@@ -15316,7 +15124,7 @@
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
         "x": 130,
-        "y": 400,
+        "y": 420,
         "wires": [
             [
                 "e2bd8d200d5e2702"
@@ -15431,7 +15239,7 @@
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
         "x": 130,
-        "y": 460,
+        "y": 480,
         "wires": [
             [
                 "e2bd8d200d5e2702"
@@ -15455,7 +15263,7 @@
         "expiry": "",
         "broker": "19cf2a10.f9d4a6",
         "x": 580,
-        "y": 720,
+        "y": 760,
         "wires": []
     },
     {
@@ -15472,7 +15280,7 @@
         "statusVal": "",
         "statusType": "auto",
         "x": 580,
-        "y": 780,
+        "y": 820,
         "wires": []
     },
     {
@@ -15525,7 +15333,7 @@
         "to": "",
         "reg": false,
         "x": 380,
-        "y": 720,
+        "y": 760,
         "wires": [
             [
                 "ea1509d472571410",
@@ -15552,7 +15360,7 @@
         "payload": "NIGHT",
         "payloadType": "str",
         "x": 130,
-        "y": 820,
+        "y": 860,
         "wires": [
             [
                 "0dae3786785bf5f7"
@@ -15578,7 +15386,7 @@
         "payload": "DAY",
         "payloadType": "str",
         "x": 130,
-        "y": 780,
+        "y": 820,
         "wires": [
             [
                 "0dae3786785bf5f7"
@@ -15607,7 +15415,7 @@
         "topic": "topic",
         "topicType": "msg",
         "x": 110,
-        "y": 680,
+        "y": 720,
         "wires": [
             [
                 "0dae3786785bf5f7"
@@ -15636,7 +15444,7 @@
         "topic": "topic",
         "topicType": "msg",
         "x": 110,
-        "y": 720,
+        "y": 760,
         "wires": [
             [
                 "0dae3786785bf5f7"
@@ -15651,38 +15459,8 @@
         "name": "",
         "info": "Schaltet waipu Stick ab um  Netzwerk usw zu resetten.",
         "x": 600,
-        "y": 640,
+        "y": 680,
         "wires": []
-    },
-    {
-        "id": "d8e0365a68890c54",
-        "type": "inject",
-        "z": "f9aa4d8908cf3153",
-        "g": "0ac5cf038e9b4a0e",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "OFF",
-        "payloadType": "str",
-        "x": 150,
-        "y": 260,
-        "wires": [
-            [
-                "37aac056560b1cc1"
-            ]
-        ]
     },
     {
         "id": "46c340e550e6a541",
@@ -15700,7 +15478,7 @@
         "expiry": "",
         "broker": "19cf2a10.f9d4a6",
         "x": 660,
-        "y": 960,
+        "y": 1000,
         "wires": []
     },
     {
@@ -15722,7 +15500,7 @@
         "payload": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[100,49,100],\"brightness\":100},\"off\":{\"rgb\":[100,100,20],\"brightness\":100}}},\"night_mode\":{\"enable\":true,\"brightness\":10,\"active_between\":[\"21:53\",\"21:59\"]}}}}}",
         "payloadType": "json",
         "x": 390,
-        "y": 920,
+        "y": 960,
         "wires": [
             []
         ]
@@ -15741,7 +15519,7 @@
         "statusVal": "",
         "statusType": "auto",
         "x": 580,
-        "y": 1040,
+        "y": 1080,
         "wires": []
     },
     {
@@ -15887,7 +15665,7 @@
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
         "x": 130,
-        "y": 920,
+        "y": 960,
         "wires": [
             [],
             []
@@ -15943,7 +15721,7 @@
         "to": "",
         "reg": false,
         "x": 380,
-        "y": 980,
+        "y": 1020,
         "wires": [
             [
                 "a0374dac5c451e6c"
@@ -16057,7 +15835,7 @@
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
         "x": 130,
-        "y": 980,
+        "y": 1020,
         "wires": [
             [],
             []
@@ -16082,7 +15860,7 @@
         "payload": "NIGHT",
         "payloadType": "str",
         "x": 130,
-        "y": 1080,
+        "y": 1120,
         "wires": [
             [
                 "331427707e2f11a5"
@@ -16108,7 +15886,7 @@
         "payload": "DAY",
         "payloadType": "str",
         "x": 130,
-        "y": 1040,
+        "y": 1080,
         "wires": [
             [
                 "331427707e2f11a5"
@@ -16119,6 +15897,7 @@
         "id": "7a6cea8d8ec0b5c8",
         "type": "inject",
         "z": "f9aa4d8908cf3153",
+        "g": "61105c945b3dbdf6",
         "name": "",
         "props": [
             {
@@ -16137,7 +15916,7 @@
         "payload": "OFF",
         "payloadType": "str",
         "x": 130,
-        "y": 1140,
+        "y": 1160,
         "wires": [
             [
                 "331427707e2f11a5"
@@ -16148,6 +15927,7 @@
         "id": "2f1bb20e10a28fd2",
         "type": "inject",
         "z": "f9aa4d8908cf3153",
+        "g": "61105c945b3dbdf6",
         "name": "",
         "props": [
             {
@@ -16165,8 +15945,8 @@
         "topic": "",
         "payload": "ON",
         "payloadType": "str",
-        "x": 110,
-        "y": 1180,
+        "x": 130,
+        "y": 1200,
         "wires": [
             [
                 "331427707e2f11a5"
@@ -16177,6 +15957,7 @@
         "id": "3326dc4516b02909",
         "type": "ui_switch",
         "z": "f9aa4d8908cf3153",
+        "g": "61105c945b3dbdf6",
         "name": "",
         "label": "Christbaum",
         "tooltip": "",
@@ -16200,7 +15981,7 @@
         "animate": false,
         "className": "",
         "x": 130,
-        "y": 1220,
+        "y": 1240,
         "wires": [
             [
                 "d7f551bf6378408b",
@@ -16212,6 +15993,7 @@
         "id": "d7f551bf6378408b",
         "type": "change",
         "z": "f9aa4d8908cf3153",
+        "g": "61105c945b3dbdf6",
         "name": "",
         "rules": [
             {
@@ -16239,7 +16021,7 @@
         "to": "",
         "reg": false,
         "x": 330,
-        "y": 1220,
+        "y": 1240,
         "wires": [
             [
                 "6c26389b973f4567",
@@ -16251,6 +16033,7 @@
         "id": "6c26389b973f4567",
         "type": "debug",
         "z": "f9aa4d8908cf3153",
+        "g": "61105c945b3dbdf6",
         "name": "debug 81",
         "active": false,
         "tosidebar": true,
@@ -16259,14 +16042,15 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 560,
-        "y": 1220,
+        "x": 580,
+        "y": 1180,
         "wires": []
     },
     {
         "id": "f23d1cdf6918bd30",
         "type": "debug",
         "z": "f9aa4d8908cf3153",
+        "g": "61105c945b3dbdf6",
         "name": "debug 82",
         "active": false,
         "tosidebar": true,
@@ -16275,8 +16059,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 560,
-        "y": 1280,
+        "x": 300,
+        "y": 1200,
         "wires": []
     },
     {
@@ -16302,7 +16086,7 @@
         "payload": "ON",
         "payloadType": "str",
         "x": 370,
-        "y": 520,
+        "y": 540,
         "wires": [
             [
                 "e2bd8d200d5e2702"
@@ -16332,10 +16116,200 @@
         "payload": "OFF",
         "payloadType": "str",
         "x": 370,
-        "y": 560,
+        "y": 580,
         "wires": [
             [
                 "e2bd8d200d5e2702"
+            ]
+        ]
+    },
+    {
+        "id": "8c8efc274d12449f",
+        "type": "mqtt out",
+        "z": "f9aa4d8908cf3153",
+        "g": "0ac5cf038e9b4a0e",
+        "name": "",
+        "topic": "ShellyPlug6/rpc",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 560,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "f4e6dc9865ab090d",
+        "type": "clock-timer",
+        "z": "f9aa4d8908cf3153",
+        "g": "0ac5cf038e9b4a0e",
+        "name": "",
+        "topic": "",
+        "addIdType": "none",
+        "addId": "",
+        "positionConfig": "9a5a8534.25d4d8",
+        "autoTrigger": true,
+        "autoTriggerTime": "60000",
+        "startDelayTime": 10000,
+        "contextStore": "",
+        "results": [
+            {
+                "p": "",
+                "pt": "msgTopic",
+                "v": "",
+                "vt": "topic"
+            },
+            {
+                "p": "",
+                "pt": "msgPayload",
+                "v": "",
+                "vt": "payload"
+            },
+            {
+                "p": "timeCtrl",
+                "pt": "msg",
+                "v": "",
+                "vt": "ctrlObj"
+            }
+        ],
+        "overwriteExpire": "",
+        "rules": [
+            {
+                "index": 0,
+                "name": "Weihnachtsbeleuchtung Balkon EIN",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "ON",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "pdsTime",
+                    "value": "sunsetStart",
+                    "operator": 1,
+                    "operatorText": "↧ von",
+                    "offsetType": "num",
+                    "offset": "-15",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:15</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
+            },
+            {
+                "index": 1,
+                "name": "",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "OFF",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "entered",
+                    "value": "23:00",
+                    "operator": 1,
+                    "operatorText": "↧ from",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>23:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"OFF\"</var></div></div>"
+            }
+        ],
+        "payloadDefault": "OFF",
+        "payloadDefaultType": "str",
+        "payloadDefaultTimeFormat": 0,
+        "payloadDefaultOffset": 0,
+        "payloadDefaultOffsetType": "none",
+        "payloadDefaultOffsetMultiplier": 60000,
+        "x": 130,
+        "y": 320,
+        "wires": [
+            [
+                "37aac056560b1cc1"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "37aac056560b1cc1",
+        "type": "change",
+        "z": "f9aa4d8908cf3153",
+        "g": "0ac5cf038e9b4a0e",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "ON",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":true}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "OFF",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "DAY",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,0],\"brightness\":100},\"off\":{\"rgb\":[100,0,0],\"brightness\":100}}}}}}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "NIGHT",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,100],\"brightness\":30},\"off\":{\"rgb\":[0,0,100],\"brightness\":30}}}}}}}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 350,
+        "y": 320,
+        "wires": [
+            [
+                "8c8efc274d12449f"
             ]
         ]
     },
@@ -16361,11 +16335,291 @@
         "topic": "",
         "payload": "ON",
         "payloadType": "str",
-        "x": 290,
-        "y": 260,
+        "x": 330,
+        "y": 280,
         "wires": [
             [
                 "37aac056560b1cc1"
+            ]
+        ]
+    },
+    {
+        "id": "d8e0365a68890c54",
+        "type": "inject",
+        "z": "f9aa4d8908cf3153",
+        "g": "0ac5cf038e9b4a0e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "OFF",
+        "payloadType": "str",
+        "x": 130,
+        "y": 280,
+        "wires": [
+            [
+                "37aac056560b1cc1"
+            ]
+        ]
+    },
+    {
+        "id": "9da49620d1c3e940",
+        "type": "mqtt out",
+        "z": "f9aa4d8908cf3153",
+        "g": "0682bd706d187fc5",
+        "name": "",
+        "topic": "ShellyPlug5/rpc",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 560,
+        "y": 1420,
+        "wires": []
+    },
+    {
+        "id": "166dd350341662ac",
+        "type": "clock-timer",
+        "z": "f9aa4d8908cf3153",
+        "g": "0682bd706d187fc5",
+        "name": "",
+        "topic": "",
+        "addIdType": "none",
+        "addId": "",
+        "positionConfig": "9a5a8534.25d4d8",
+        "autoTrigger": true,
+        "autoTriggerTime": "60000",
+        "startDelayTime": 10000,
+        "contextStore": "",
+        "results": [
+            {
+                "p": "",
+                "pt": "msgTopic",
+                "v": "",
+                "vt": "topic"
+            },
+            {
+                "p": "",
+                "pt": "msgPayload",
+                "v": "",
+                "vt": "payload"
+            },
+            {
+                "p": "timeCtrl",
+                "pt": "msg",
+                "v": "",
+                "vt": "ctrlObj"
+            }
+        ],
+        "overwriteExpire": "",
+        "rules": [
+            {
+                "index": 0,
+                "name": "Weihnachtsstern EIN",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "ON",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "pdsTime",
+                    "value": "sunsetStart",
+                    "operator": 1,
+                    "operatorText": "↧ von",
+                    "offsetType": "num",
+                    "offset": "-15",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:15</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
+            },
+            {
+                "index": 1,
+                "name": "",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "OFF",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "entered",
+                    "value": "23:00",
+                    "operator": 1,
+                    "operatorText": "↧ from",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>23:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"OFF\"</var></div></div>"
+            }
+        ],
+        "payloadDefault": "OFF",
+        "payloadDefaultType": "str",
+        "payloadDefaultTimeFormat": 0,
+        "payloadDefaultOffset": 0,
+        "payloadDefaultOffsetType": "none",
+        "payloadDefaultOffsetMultiplier": 60000,
+        "x": 130,
+        "y": 1420,
+        "wires": [
+            [
+                "6755a8bfba26481b"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "6755a8bfba26481b",
+        "type": "change",
+        "z": "f9aa4d8908cf3153",
+        "g": "0682bd706d187fc5",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "ON",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":true}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "OFF",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "DAY",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,0],\"brightness\":100},\"off\":{\"rgb\":[100,0,0],\"brightness\":100}}}}}}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "NIGHT",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,100],\"brightness\":30},\"off\":{\"rgb\":[0,0,100],\"brightness\":30}}}}}}}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 350,
+        "y": 1420,
+        "wires": [
+            [
+                "9da49620d1c3e940"
+            ]
+        ]
+    },
+    {
+        "id": "b1e3a8e26e3d1304",
+        "type": "inject",
+        "z": "f9aa4d8908cf3153",
+        "g": "0682bd706d187fc5",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "ON",
+        "payloadType": "str",
+        "x": 330,
+        "y": 1360,
+        "wires": [
+            [
+                "6755a8bfba26481b"
+            ]
+        ]
+    },
+    {
+        "id": "55b9be278403b04b",
+        "type": "inject",
+        "z": "f9aa4d8908cf3153",
+        "g": "0682bd706d187fc5",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "OFF",
+        "payloadType": "str",
+        "x": 130,
+        "y": 1360,
+        "wires": [
+            [
+                "6755a8bfba26481b"
             ]
         ]
     },
