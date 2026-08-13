@@ -17,7 +17,7 @@
         "id": "511989b1.670cc8",
         "type": "tab",
         "label": "printer",
-        "disabled": false,
+        "disabled": true,
         "info": ""
     },
     {
@@ -98,21 +98,6 @@
         "type": "tab",
         "label": "Abwesenheit und Urlaub",
         "disabled": true,
-        "info": ""
-    },
-    {
-        "id": "286e1e1c1a02e435",
-        "type": "tab",
-        "label": "Flow 2",
-        "disabled": true,
-        "info": "",
-        "env": []
-    },
-    {
-        "id": "tab-washer-energy",
-        "type": "tab",
-        "label": "Washer Energy Aggregation",
-        "disabled": false,
         "info": ""
     },
     {
@@ -216,12 +201,11 @@
             "38b8eb46bdbac086",
             "f76db29b82c7afec",
             "046b6a144903991f",
-            "f257374dd538a4ec"
+            "f257374dd538a4ec",
+            "4ac50b4bf245173f"
         ],
         "x": 34,
-        "y": 19,
-        "w": 1002,
-        "h": 582
+        "y": 19
     },
     {
         "id": "2f27dc68.9ff574",
@@ -240,9 +224,7 @@
             "64c76441.d5f36c"
         ],
         "x": 54,
-        "y": 759,
-        "w": 432,
-        "h": 142
+        "y": 759
     },
     {
         "id": "5c041b39.d836b4",
@@ -343,9 +325,7 @@
             "541cf4bd.ec76dc"
         ],
         "x": 514,
-        "y": 759,
-        "w": 572,
-        "h": 182
+        "y": 759
     },
     {
         "id": "1b82c7fb.e55448",
@@ -737,9 +717,7 @@
             "bdbb365a.74cc18"
         ],
         "x": 44,
-        "y": 959,
-        "w": 852,
-        "h": 642
+        "y": 959
     },
     {
         "id": "48598788.77a428",
@@ -868,9 +846,7 @@
             "28e6fe851aacfbc8"
         ],
         "x": 34,
-        "y": 19,
-        "w": 492,
-        "h": 202
+        "y": 19
     },
     {
         "id": "0ac5cf038e9b4a0e",
@@ -891,9 +867,7 @@
             "d8e0365a68890c54"
         ],
         "x": 34,
-        "y": 219,
-        "w": 632,
-        "h": 122
+        "y": 219
     },
     {
         "id": "32340ff2f48f54cf",
@@ -919,9 +893,7 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359,
-        "w": 672,
-        "h": 242
+        "y": 359
     },
     {
         "id": "4b345f34f7b4d8e1",
@@ -939,9 +911,7 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139,
-        "w": 572,
-        "h": 202
+        "y": 1139
     },
     {
         "id": "bc3df6523c98c42b",
@@ -1062,9 +1032,7 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599,
-        "w": 652,
-        "h": 262
+        "y": 599
     },
     {
         "id": "61105c945b3dbdf6",
@@ -1094,9 +1062,7 @@
             "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 899,
-        "w": 792,
-        "h": 382
+        "y": 899
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1139,9 +1105,7 @@
             "ca32242eb4379e7b"
         ],
         "x": 34,
-        "y": 1299,
-        "w": 732,
-        "h": 282
+        "y": 1299
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -2839,6 +2803,36 @@
         "wires": []
     },
     {
+        "id": "4ac50b4bf245173f",
+        "type": "inject",
+        "z": "6f61cfd3.3d721",
+        "g": "584f76f1.996908",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "Sensor1/fTempA",
+        "payload": "3",
+        "payloadType": "num",
+        "x": 210,
+        "y": 160,
+        "wires": [
+            [
+                "c026e49e.be0588"
+            ]
+        ]
+    },
+    {
         "id": "404dde09.449bf",
         "type": "mqtt out",
         "z": "265d3756.5a1d68",
@@ -3104,7 +3098,7 @@
         "z": "265d3756.5a1d68",
         "g": "3644af6d.d42f6",
         "name": "",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
@@ -4519,7 +4513,7 @@
         "pauseType": "rate",
         "timeout": "5",
         "timeoutUnits": "seconds",
-        "rate": "1",
+        "rate": "4",
         "nbRateUnits": "1",
         "rateUnits": "hour",
         "randomFirst": "1",
@@ -5169,12 +5163,12 @@
                         "operator": "false",
                         "operatorText": "ist false",
                         "thresholdType": "num",
-                        "threshold": 0
+                        "threshold": "0"
                     }
                 ],
                 "payload": {
                     "type": "str",
-                    "value": "55",
+                    "value": "58",
                     "offsetType": "none",
                     "offset": "1",
                     "multiplier": 60000,
@@ -5194,10 +5188,81 @@
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.SchlafzFensterOffen</var> ist false</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>9:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"55\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.SchlafzFensterOffen</var> ist false</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>9:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"58\"</var></div></div>"
             },
             {
                 "index": 1,
+                "name": "Day - forced air cleaning",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "45",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "entered",
+                    "value": "11:00",
+                    "operator": 1,
+                    "operatorText": "↧ von",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "2,3,4,5,6,7,8,9"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>11:00</var><div class=\"indent-time-months\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur an folgenden Monaten</span> <var>März-Okt</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"45\"</var></div></div>"
+            },
+            {
+                "index": 2,
+                "name": "Day - copy 1",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [
+                    {
+                        "valueType": "global",
+                        "value": "#:(file)::SchlafzFensterOffen",
+                        "operator": "false",
+                        "operatorText": "ist false",
+                        "thresholdType": "num",
+                        "threshold": "0"
+                    }
+                ],
+                "payload": {
+                    "type": "str",
+                    "value": "58",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "entered",
+                    "value": "14:00",
+                    "operator": 1,
+                    "operatorText": "↧ von",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.SchlafzFensterOffen</var> ist false</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>14:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"58\"</var></div></div>"
+            },
+            {
+                "index": 3,
                 "name": "evening spread essential oil",
                 "version": 3,
                 "enabled": true,
@@ -5216,7 +5281,7 @@
                 "resetOverwrite": false,
                 "time": {
                     "type": "entered",
-                    "value": "22:00",
+                    "value": "20:00",
                     "operator": 1,
                     "operatorText": "↧ von",
                     "offsetType": "none",
@@ -5225,10 +5290,10 @@
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>22:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"70\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>20:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"70\"</var></div></div>"
             },
             {
-                "index": 2,
+                "index": 4,
                 "name": "NIGHT",
                 "version": 3,
                 "enabled": true,
@@ -8205,7 +8270,7 @@
         "z": "7e5a345d.05161c",
         "g": "c87697c7.9b9e58",
         "name": "",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
@@ -8622,14 +8687,14 @@
             }
         ],
         "blindIncrement": "1",
-        "blindOpenPos": "100",
+        "blindOpenPos": "95",
         "blindClosedPos": "0",
         "blindPosReverse": false,
         "blindPosDefault": "open (max)",
         "blindPosDefaultType": "levelFixed",
         "slatPosDefault": "",
         "slatPosDefaultType": "none",
-        "overwriteExpire": "1800000",
+        "overwriteExpire": "3600000",
         "rules": [
             {
                 "index": 0,
@@ -9053,7 +9118,7 @@
                 "operator": "lt",
                 "operatorText": "<",
                 "thresholdType": "num",
-                "threshold": "14",
+                "threshold": "11",
                 "onlySunInWindow": true,
                 "blindPos": {
                     "type": "levelFixed",
@@ -9107,7 +9172,7 @@
                 "operator": "lt",
                 "operatorText": "<",
                 "thresholdType": "num",
-                "threshold": "8500",
+                "threshold": "1500",
                 "onlySunInWindow": true,
                 "blindPos": {
                     "type": "levelFixed",
@@ -9860,14 +9925,14 @@
                 "index": 3,
                 "name": "Hitze",
                 "version": 3,
-                "enabled": true,
+                "enabled": false,
                 "isValid": true,
                 "conditions": [
                     {
                         "valueType": "global",
                         "value": "#:(file)::TempOut",
                         "operator": "gte",
-                        "operatorText": "≥",
+                        "operatorText": ">=",
                         "thresholdType": "num",
                         "threshold": "27"
                     }
@@ -9876,7 +9941,7 @@
                     "type": "levelFixed",
                     "value": "33%",
                     "operator": 0,
-                    "operatorText": "↕ absolute"
+                    "operatorText": "↕  Absolut"
                 },
                 "slat": {
                     "type": "none",
@@ -9885,20 +9950,20 @@
                 "topic": "",
                 "resetOverwrite": false,
                 "importance": 0,
-                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.TempOut</var> ≥ 27</div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>blind position: </span> ↕ absolute <var>33%</var></div></div>"
+                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.TempOut</var> >= 27</div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>Rollladenposition: </span> ↕  Absolut <var>33%</var></div></div>"
             },
             {
                 "index": 4,
                 "name": "starke Hitze",
                 "version": 3,
-                "enabled": true,
+                "enabled": false,
                 "isValid": true,
                 "conditions": [
                     {
                         "valueType": "global",
                         "value": "#:(file)::TempOut",
                         "operator": "gte",
-                        "operatorText": "≥",
+                        "operatorText": ">=",
                         "thresholdType": "num",
                         "threshold": "30"
                     }
@@ -9907,7 +9972,7 @@
                     "type": "levelFixed",
                     "value": "closed (min)",
                     "operator": 0,
-                    "operatorText": "↕ absolute"
+                    "operatorText": "↕  Absolut"
                 },
                 "slat": {
                     "type": "none",
@@ -9916,7 +9981,7 @@
                 "topic": "",
                 "resetOverwrite": false,
                 "importance": 0,
-                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.TempOut</var> ≥ 30</div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>blind position: </span> ↕ absolute <var>closed (min)</var></div></div>"
+                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.TempOut</var> >= 30</div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>Rollladenposition: </span> ↕  Absolut <var>geschlossen (min)</var></div></div>"
             },
             {
                 "index": 5,
@@ -9932,13 +9997,23 @@
                         "operatorText": "=",
                         "thresholdType": "num",
                         "threshold": "31"
+                    },
+                    {
+                        "condition": 2,
+                        "conditionText": "und",
+                        "valueType": "global",
+                        "value": "day.today.month",
+                        "operator": "equal",
+                        "operatorText": "=",
+                        "thresholdType": "num",
+                        "threshold": "10"
                     }
                 ],
                 "level": {
                     "type": "levelFixed",
                     "value": "33%",
                     "operator": 0,
-                    "operatorText": "↕ absolute"
+                    "operatorText": "↕  Absolut"
                 },
                 "slat": {
                     "type": "none",
@@ -9951,14 +10026,14 @@
                     "type": "entered",
                     "value": "23:59",
                     "operator": 0,
-                    "operatorText": "↥ until",
+                    "operatorText": "↥ bis",
                     "offsetType": "none",
                     "offset": "1",
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.day.today.day</var> = 31</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↥ until <var>23:59</var></div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>blind position: </span> ↕ absolute <var>33%</var></div></div>"
+                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.day.today.day</var> = 31&nbsp;<strong>und</strong><br/><span class=\"indent-enh-text\" >&nbsp;</span><var>global.day.today.month</var> = 10</div><div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↥ bis <var>23:59</var></div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>Rollladenposition: </span> ↕  Absolut <var>33%</var></div></div>"
             },
             {
                 "index": 6,
@@ -11143,7 +11218,7 @@
                 "operator": "lt",
                 "operatorText": "<",
                 "thresholdType": "num",
-                "threshold": "5000",
+                "threshold": "4000",
                 "onlySunInWindow": true,
                 "blindPos": {
                     "type": "levelFixed",
@@ -12459,11 +12534,11 @@
             {
                 "mode": 0,
                 "valueType": "global",
-                "value": "#:(file)::iSunlight",
+                "value": "#:(file)::iRed",
                 "operator": "lt",
                 "operatorText": "<",
                 "thresholdType": "num",
-                "threshold": "5000",
+                "threshold": "3000",
                 "onlySunInWindow": true,
                 "blindPos": {
                     "type": "levelFixed",
@@ -12527,7 +12602,7 @@
         "z": "7e5a345d.05161c",
         "g": "c87697c7.9b9e58",
         "name": "debug 76",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
@@ -15275,9 +15350,7 @@
         "x": 130,
         "y": 300,
         "wires": [
-            [
-                "37aac056560b1cc1"
-            ],
+            [],
             []
         ]
     },
@@ -15761,7 +15834,7 @@
         "z": "f9aa4d8908cf3153",
         "g": "61105c945b3dbdf6",
         "name": "",
-        "topic": "ShellyPlug8/rpc",
+        "topic": "ShellyPlug9/rpc",
         "qos": "1",
         "retain": "false",
         "respTopic": "",
@@ -16017,7 +16090,8 @@
         "y": 1080,
         "wires": [
             [
-                "a0374dac5c451e6c"
+                "a0374dac5c451e6c",
+                "46c340e550e6a541"
             ]
         ]
     },
@@ -16452,7 +16526,7 @@
         "z": "f9aa4d8908cf3153",
         "g": "bd34a3668ff55b36",
         "name": "",
-        "topic": "ShellyPlug7/rpc",
+        "topic": "ShellyPlug8/rpc",
         "qos": "1",
         "retain": "false",
         "respTopic": "",
@@ -16572,10 +16646,10 @@
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*",
-                    "dateStart": "2025-12-24",
+                    "dateStart": "2025-12-01",
                     "dateEnd": "2026-01-25"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:00<div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-24</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:00<div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-01</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
             },
             {
                 "index": 1,
@@ -16598,17 +16672,17 @@
                 "time": {
                     "type": "entered",
                     "value": "23:00",
-                    "operator": 0,
-                    "operatorText": "↥ bis",
+                    "operator": 1,
+                    "operatorText": "↧ von",
                     "offsetType": "none",
                     "offset": "1",
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*",
-                    "dateStart": "2025-12-24",
+                    "dateStart": "2025-12-01",
                     "dateEnd": "2026-01-25"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↥ bis <var>23:00</var><div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-24</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"OFF\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>23:00</var><div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-01</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"OFF\"</var></div></div>"
             }
         ],
         "payloadDefault": "OFF",
@@ -19161,290 +19235,5 @@
             ]
         ],
         "icon": "font-awesome/fa-home"
-    },
-    {
-        "id": "efbec2a02a61b637",
-        "type": "debug",
-        "z": "286e1e1c1a02e435",
-        "name": "debug 6",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 460,
-        "y": 120,
-        "wires": []
-    },
-    {
-        "id": "b8b85dc9a86491cb",
-        "type": "mqtt in",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "topic": "SchiffLampe/status/switch:0",
-        "qos": "0",
-        "datatype": "json",
-        "broker": "19cf2a10.f9d4a6",
-        "nl": false,
-        "rap": true,
-        "rh": 0,
-        "inputs": 0,
-        "x": 200,
-        "y": 120,
-        "wires": [
-            [
-                "efbec2a02a61b637",
-                "60ce8446981468a9",
-                "46edf4c2be901c69",
-                "69399b88f8cb29e3",
-                "449e570d966957ae"
-            ]
-        ]
-    },
-    {
-        "id": "60ce8446981468a9",
-        "type": "change",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "msg.payload.apower",
-                "tot": "msg"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 420,
-        "y": 180,
-        "wires": [
-            [
-                "fe66329bd06aa412"
-            ]
-        ]
-    },
-    {
-        "id": "fe66329bd06aa412",
-        "type": "debug",
-        "z": "286e1e1c1a02e435",
-        "name": "debug 7",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 680,
-        "y": 180,
-        "wires": []
-    },
-    {
-        "id": "46edf4c2be901c69",
-        "type": "change",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "msg.payload.temperature.tC",
-                "tot": "msg"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 400,
-        "y": 240,
-        "wires": [
-            [
-                "3ba3b4da4c0fe31b"
-            ]
-        ]
-    },
-    {
-        "id": "3ba3b4da4c0fe31b",
-        "type": "debug",
-        "z": "286e1e1c1a02e435",
-        "name": "debug 8",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 600,
-        "y": 240,
-        "wires": []
-    },
-    {
-        "id": "69399b88f8cb29e3",
-        "type": "change",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "msg.payload.aenergy.by_minute[0]",
-                "tot": "msg"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 400,
-        "y": 320,
-        "wires": [
-            [
-                "aa9fdbbec77a6490"
-            ]
-        ]
-    },
-    {
-        "id": "aa9fdbbec77a6490",
-        "type": "debug",
-        "z": "286e1e1c1a02e435",
-        "name": "debug 9",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 660,
-        "y": 320,
-        "wires": []
-    },
-    {
-        "id": "449e570d966957ae",
-        "type": "change",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "msg.payload.aenergy.by_minute[2]",
-                "tot": "msg"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 400,
-        "y": 380,
-        "wires": [
-            [
-                "817f4c6014f4039b"
-            ]
-        ]
-    },
-    {
-        "id": "817f4c6014f4039b",
-        "type": "debug",
-        "z": "286e1e1c1a02e435",
-        "name": "debug 10",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 700,
-        "y": 400,
-        "wires": []
-    },
-    {
-        "id": "114d28ff64217bc6",
-        "type": "mqtt out",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "topic": "ShellyPlug1/command/switch:0",
-        "qos": "",
-        "retain": "",
-        "respTopic": "",
-        "contentType": "",
-        "userProps": "",
-        "correl": "",
-        "expiry": "",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 390,
-        "y": 520,
-        "wires": []
-    },
-    {
-        "id": "eca0a6e67c8d078f",
-        "type": "inject",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "on",
-        "payloadType": "str",
-        "x": 150,
-        "y": 520,
-        "wires": [
-            [
-                "114d28ff64217bc6"
-            ]
-        ]
-    },
-    {
-        "id": "92188728aed1a467",
-        "type": "inject",
-        "z": "286e1e1c1a02e435",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "off",
-        "payloadType": "str",
-        "x": 130,
-        "y": 580,
-        "wires": [
-            [
-                "114d28ff64217bc6"
-            ]
-        ]
     }
 ]
