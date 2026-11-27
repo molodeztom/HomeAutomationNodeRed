@@ -14,6 +14,14 @@
         "info": ""
     },
     {
+        "id": "faaf7464bec2d165",
+        "type": "tab",
+        "label": "Homematic Überwachung",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "9963931.9232c7",
         "type": "tab",
         "label": "Power Measurement",
@@ -59,6 +67,13 @@
         "env": []
     },
     {
+        "id": "8f72b5a612d88010",
+        "type": "tab",
+        "label": "PhoneBlock – Webhook und Uhrentest",
+        "disabled": false,
+        "info": "Der lokale Webhook und der manuelle Telegram-Test sind getrennt."
+    },
+    {
         "id": "8c0dc70a.3a1008",
         "type": "tab",
         "label": "Spülmaschine",
@@ -99,13 +114,6 @@
         "label": "Abwesenheit und Urlaub",
         "disabled": true,
         "info": ""
-    },
-    {
-        "id": "8f72b5a612d88010",
-        "type": "tab",
-        "label": "PhoneBlock – Webhook und Uhrentest",
-        "disabled": false,
-        "info": "Der lokale Webhook und der manuelle Telegram-Test sind getrennt."
     },
     {
         "id": "b83af794.4bec68",
@@ -263,9 +271,7 @@
             "a30d9009.4e13b"
         ],
         "x": 54,
-        "y": -1,
-        "w": 1182,
-        "h": 502
+        "y": -1
     },
     {
         "id": "18ca9346.bdbedd",
@@ -309,9 +315,7 @@
             "61b9f71.7b9bb08"
         ],
         "x": 54,
-        "y": 516.5,
-        "w": 1652,
-        "h": 604.5
+        "y": 516.5
     },
     {
         "id": "73d12632.94b388",
@@ -401,7 +405,9 @@
             "ae0f7157.7d2e7"
         ],
         "x": 14,
-        "y": 759
+        "y": 759,
+        "w": 852,
+        "h": 162
     },
     {
         "id": "40936a6d.e4bc64",
@@ -421,7 +427,9 @@
             "e1622e38.47b46"
         ],
         "x": 14,
-        "y": 599
+        "y": 599,
+        "w": 712,
+        "h": 142
     },
     {
         "id": "3644af6d.d42f6",
@@ -455,7 +463,9 @@
             "1bd2faf182fb3f8a"
         ],
         "x": 14,
-        "y": 19
+        "y": 19,
+        "w": 772,
+        "h": 522
     },
     {
         "id": "5e94d88a.fb01e8",
@@ -478,7 +488,9 @@
             "5b9db628891c8ab5"
         ],
         "x": 14,
-        "y": 1519
+        "y": 1519,
+        "w": 1072,
+        "h": 162
     },
     {
         "id": "bec8f6bc.d0d348",
@@ -796,7 +808,9 @@
             "54e47a03f8e6baba"
         ],
         "x": 14,
-        "y": 939
+        "y": 939,
+        "w": 892,
+        "h": 142
     },
     {
         "id": "492449f2a284d6d7",
@@ -821,7 +835,9 @@
             "5c01553b5435fa0a"
         ],
         "x": 14,
-        "y": 1099
+        "y": 1099,
+        "w": 772,
+        "h": 262
     },
     {
         "id": "ba622014ba4332d1",
@@ -904,9 +920,7 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139,
-        "w": 572,
-        "h": 202
+        "y": 1139
     },
     {
         "id": "bc3df6523c98c42b",
@@ -937,7 +951,9 @@
             "dc12148c24f84fe9"
         ],
         "x": 14,
-        "y": 1719
+        "y": 1719,
+        "w": 1052,
+        "h": 402
     },
     {
         "id": "de3e2e3aac07c809",
@@ -969,7 +985,9 @@
             "c003ab02fc04b33e"
         ],
         "x": 14,
-        "y": 2139
+        "y": 2139,
+        "w": 1152,
+        "h": 402
     },
     {
         "id": "f65918f1b4342953",
@@ -1073,7 +1091,9 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 2559
+        "y": 2559,
+        "w": 632,
+        "h": 142
     },
     {
         "id": "bd34a3668ff55b36",
@@ -1130,7 +1150,7 @@
         "id": "19cf2a10.f9d4a6",
         "type": "mqtt-broker",
         "name": "",
-        "broker": "192.168.178.53/",
+        "broker": "192.168.178.53",
         "port": "1883",
         "clientid": "",
         "autoConnect": true,
@@ -5628,6 +5648,269 @@
         "outputs": 1,
         "x": 540,
         "y": 2660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "702d1083dcc2a424",
+        "type": "mqtt in",
+        "z": "faaf7464bec2d165",
+        "name": "CCU Geräteliste",
+        "topic": "Hom/stat/CCU/DeviceList",
+        "qos": "1",
+        "datatype": "utf8",
+        "broker": "19cf2a10.f9d4a6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 180,
+        "wires": [
+            [
+                "d7ed63df64cfd774"
+            ]
+        ]
+    },
+    {
+        "id": "d7ed63df64cfd774",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "name": "Geräteverzeichnis",
+        "func": "\n// Leeres Geräteverzeichnis erstellen\nvar devices = {};\n\n// String in einzelne Zeilen zerlegen\nvar lines = msg.payload.split(/\\r?\\n/);\n\n// Alle Zeilen durchlaufen\nfor (var line of lines) {\n\n    var parts = line.split(\";\");\n    var address = parts[0].trim();\n    var name = parts.slice(1).join(\";\").trim();\n\n    // Ungültige Einträge überspringen\n    if (!address || !name) {\n        continue;\n    }\n\n    devices[address] = name;\n}\n\n// Verzeichnis im Flow-Context speichern\nflow.set(\"HM_Devices\", devices);\n\n// Verzeichnis zur Kontrolle ausgeben\nmsg.payload = devices;\n\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 180,
+        "wires": [
+            [
+                "170684b63e8fd311"
+            ]
+        ]
+    },
+    {
+        "id": "170684b63e8fd311",
+        "type": "debug",
+        "z": "faaf7464bec2d165",
+        "name": "debug 97",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "65ef9839acec0d30",
+        "type": "mqtt in",
+        "z": "faaf7464bec2d165",
+        "name": "CCU Servicemeldungen",
+        "topic": "Hom/stat/CCU/ServiceMessages",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "19cf2a10.f9d4a6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 280,
+        "wires": [
+            [
+                "3b94446adca5852b"
+            ]
+        ]
+    },
+    {
+        "id": "169ba45953c23d9b",
+        "type": "debug",
+        "z": "faaf7464bec2d165",
+        "name": "debug 98",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "jsonata",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "3b94446adca5852b",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "name": "Gerätenamen zuordnen",
+        "func": "\n// Gespeichertes Geräteverzeichnis laden\nvar devices = flow.get(\"HM_Devices\") || {};\n\n// Prüfen, ob ein Array empfangen wurde\nif (!Array.isArray(msg.payload)) {\n    node.warn(\"Ungültige Servicemeldungen\");\n    return null;\n}\n\n// Alle Störungen durchlaufen\nfor (var error of msg.payload) {\n\n    // Seriennummer vom Kanal trennen\n    var serial = error.Address.split(\":\")[0];\n\n    // Gerätenamen nachschlagen\n    error.DeviceName = devices[serial] || serial;\n}\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 280,
+        "wires": [
+            [
+                "eff3d9087fc6e2da"
+            ]
+        ]
+    },
+    {
+        "id": "18ae1c6df5c66686",
+        "type": "inject",
+        "z": "faaf7464bec2d165",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "[{\"Address\":\"KEQ0959736:0\",\"ErrorType\":\"UNREACH\",\"Value\":true}]",
+        "payloadType": "json",
+        "x": 130,
+        "y": 380,
+        "wires": [
+            [
+                "3b94446adca5852b"
+            ]
+        ]
+    },
+    {
+        "id": "eff3d9087fc6e2da",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "name": "Fehlerklassifizierung",
+        "func": "\n// Fehlerdefinitionen\n// Delay = Verzögerung in Minuten\n\nvar definitions = {\n    LOWBAT: {\n        text: \"Batterie schwach\",\n        delay: 0\n    },\n    LOW_BAT: {\n        text: \"Batterie schwach\",\n        delay: 0\n    },\n    UNREACH: {\n        text: \"Gerät nicht erreichbar\",\n        delay: 30\n    },\n    CONFIG_PENDING: {\n        text: \"Konfigurationsübertragung ausstehend\",\n        delay: 1440\n    },\n    SABOTAGE: {\n        text: \"Sabotagekontakt ausgelöst\",\n        delay: 0\n    },\n    ERROR: {\n        text: \"Gerätefehler\",\n        delay: 0\n    },\n    FAULT_REPORTING: {\n        text: \"Gerätestörung\",\n        delay: 0\n    }\n};\n\nvar errors = [];\n\nfor (var error of msg.payload) {\n\n    // Gespeicherte Kommunikationsfehler ignorieren\n    if (error.ErrorType === \"STICKY_UNREACH\") {\n        continue;\n    }\n\n    var definition = definitions[error.ErrorType];\n\n    if (definition) {\n        error.ErrorText = definition.text;\n        error.Delay = definition.delay;\n    } else {\n        error.ErrorText = \"Unbekannte Störung: \"\n            + error.ErrorType;\n        error.Delay = 0;\n    }\n\n    errors.push(error);\n}\n\nmsg.payload = errors;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 280,
+        "wires": [
+            [
+                "afcd5d4ffedf15b1"
+            ]
+        ]
+    },
+    {
+        "id": "afcd5d4ffedf15b1",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "name": "Zustandsüberwachung",
+        "func": "\n// Nur gültige Fehlerlisten verarbeiten\nif (!Array.isArray(msg.payload)) {\n    return null;\n}\n\n// Bisherige Fehlerzustände laden\nvar states = context.get(\"states\") || {};\n\n// Aktuelle Uhrzeit in Millisekunden\nvar now = Date.now();\n\n// Listen für aktuelle Fehler und Meldungen\nvar active = {};\nvar notifications = [];\n\n// Aktuelle Fehler durchlaufen\nfor (var error of msg.payload) {\n\n    // Eindeutigen Schlüssel bilden\n    var key = error.Address + \"/\" + error.ErrorType;\n\n    active[key] = true;\n\n    // Neu aufgetretenen Fehler speichern\n    if (!states[key]) {\n        states[key] = {\n            firstSeen: now,\n            notified: false,\n            error: error\n        };\n    }\n\n    var state = states[key];\n    state.error = error;\n\n    // Dauer der Störung in Minuten\n    var duration = (now - state.firstSeen) / 60000;\n\n    // Prüfen, ob eine Meldung notwendig ist\n    if (!state.notified && duration >= error.Delay) {\n\n        notifications.push({\n            Status: \"ERROR\",\n            DeviceName: error.DeviceName,\n            Address: error.Address,\n            ErrorType: error.ErrorType,\n            ErrorText: error.ErrorText,\n            Value: error.Value,\n            Duration: Math.floor(duration)\n        });\n\n        state.notified = true;\n    }\n}\n\n// Prüfen, welche Störungen behoben wurden\nfor (var key of Object.keys(states)) {\n\n    if (!active[key]) {\n\n        var state = states[key];\n\n        // Entwarnung nur bei zuvor gemeldeten Fehlern\n        if (state.notified) {\n            notifications.push({\n                Status: \"OK\",\n                DeviceName: state.error.DeviceName,\n                Address: state.error.Address,\n                ErrorType: state.error.ErrorType,\n                ErrorText: state.error.ErrorText,\n                Duration: Math.floor(\n                    (now - state.firstSeen) / 60000\n                )\n            });\n        }\n\n        // Behobenen Fehler aus Speicher entfernen\n        delete states[key];\n    }\n}\n\n// Fehlerzustände für nächste Abfrage speichern\ncontext.set(\"states\", states);\n\n// Nur neue Meldungen weitergeben\nif (notifications.length === 0) {\n    return null;\n}\n\nmsg.payload = notifications;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 920,
+        "y": 280,
+        "wires": [
+            [
+                "3d940a55d342c12a"
+            ]
+        ]
+    },
+    {
+        "id": "3d940a55d342c12a",
+        "type": "split",
+        "z": "faaf7464bec2d165",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "x": 370,
+        "y": 400,
+        "wires": [
+            [
+                "59abb635ab2fa476"
+            ]
+        ]
+    },
+    {
+        "id": "59abb635ab2fa476",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "name": "Telegram Nachricht",
+        "func": "\nvar error = msg.payload;\nvar text = \"\";\n\nif (error.Status === \"ERROR\") {\n\n    text = \"⚠️ Homematic Störung\\n\\n\";\n    text += \"Gerät: \" + error.DeviceName + \"\\n\";\n    text += \"Fehler: \" + error.ErrorText + \"\\n\";\n\n    text += \"Fehlertyp: \" + error.ErrorType + \"\\n\";\n    text += \"Fehlerwert: \" + error.Value + \"\\n\";\n\n    if (error.Duration > 0) {\n        text += \"Dauer: \" + error.Duration + \" Minuten\\n\";\n    }\n\n} else if (error.Status === \"OK\") {\n\n    text = \"✅ Homematic Entwarnung\\n\\n\";\n    text += \"Gerät: \" + error.DeviceName + \"\\n\";\n    text += \"Behoben: \" + error.ErrorText + \"\\n\";\n    text += \"Dauer: \" + error.Duration + \" Minuten\\n\";\n\n} else {\n    return null;\n}\n\nmsg.payload = {\n    chatId: -4054485106,\n    type: \"message\",\n    content: text\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 400,
+        "wires": [
+            [
+                "169ba45953c23d9b",
+                "572d8354e730ef1f"
+            ]
+        ]
+    },
+    {
+        "id": "d9dea7e8e07d3d9f",
+        "type": "inject",
+        "z": "faaf7464bec2d165",
+        "name": "leer",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "[]",
+        "payloadType": "json",
+        "x": 110,
+        "y": 460,
+        "wires": [
+            [
+                "3b94446adca5852b"
+            ]
+        ]
+    },
+    {
+        "id": "572d8354e730ef1f",
+        "type": "telegram sender",
+        "z": "faaf7464bec2d165",
+        "name": "Telegram Send",
+        "bot": "79ccd59a.7479ec",
+        "haserroroutput": false,
+        "outputs": 1,
+        "x": 800,
+        "y": 420,
         "wires": [
             []
         ]
@@ -16405,6 +16688,188 @@
         ]
     },
     {
+        "id": "8f72b5a612d88011",
+        "type": "http in",
+        "z": "8f72b5a612d88010",
+        "name": "PhoneBlock Webhook",
+        "url": "/phoneblock/anruf",
+        "method": "post",
+        "upload": false,
+        "x": 160,
+        "y": 100,
+        "wires": [
+            [
+                "8f72b5a612d88012"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88012",
+        "type": "function",
+        "z": "8f72b5a612d88010",
+        "name": "Quelle prüfen / Rufnummer verwerfen",
+        "func": "const peer = (msg.req.socket.remoteAddress || \"\").replace(/^::ffff:/, \"\");\nif (peer !== \"192.168.178.107\") {\n    msg.statusCode = 403;\n    msg.payload = \"\";\n    return [msg, null];\n}\nconst call = msg.payload;\nif (!call || typeof call !== \"object\" || Array.isArray(call)) {\n    msg.statusCode = 400;\n    msg.payload = \"\";\n    return [msg, null];\n}\nmsg.statusCode = 204;\nmsg.payload = \"\";\nreturn [msg, { payload: {\n    einstufung: call.assessment,\n    zeitpunkt: Number.isFinite(call.epoch_s) && call.epoch_s > 0 ? call.epoch_s : null,\n    dauerSekunden: Number.isFinite(call.duration_s) ? call.duration_s : null,\n    empfangeneFelder: Object.keys(call)\n} }];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 100,
+        "wires": [
+            [
+                "8f72b5a612d88013"
+            ],
+            [
+                "8f72b5a612d88014",
+                "8f72b5a612d88030"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88013",
+        "type": "http response",
+        "z": "8f72b5a612d88010",
+        "name": "Empfang bestätigen",
+        "statusCode": "",
+        "headers": {},
+        "x": 884.9999847412109,
+        "y": 94.00000095367432,
+        "wires": []
+    },
+    {
+        "id": "8f72b5a612d88014",
+        "type": "debug",
+        "z": "8f72b5a612d88010",
+        "name": "PhoneBlock-Empfang",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 880,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "8f72b5a612d88016",
+        "type": "inject",
+        "z": "8f72b5a612d88010",
+        "name": "Testnachricht an meine Uhr",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"chatId\":-4054485106,\"type\":\"message\",\"content\":\"🔔 PhoneBlock-Test: Node-RED erreicht deine Uhr.\"}",
+        "payloadType": "json",
+        "x": 190,
+        "y": 260,
+        "wires": [
+            [
+                "b0185ca99acb3815"
+            ]
+        ]
+    },
+    {
+        "id": "b0185ca99acb3815",
+        "type": "telegram sender",
+        "z": "8f72b5a612d88010",
+        "name": "TelegramSend",
+        "bot": "79ccd59a.7479ec",
+        "haserroroutput": true,
+        "outputs": 2,
+        "x": 900,
+        "y": 260,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "8f72b5a612d88032",
+        "type": "inject",
+        "z": "8f72b5a612d88010",
+        "name": "Spam simulieren (Uhrentest)",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "phoneblock-simulation",
+        "payload": "{\"einstufung\":\"spam\",\"dauerSekunden\":25}",
+        "payloadType": "json",
+        "x": 200,
+        "y": 320,
+        "wires": [
+            [
+                "8f72b5a612d88030"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88030",
+        "type": "change",
+        "z": "8f72b5a612d88010",
+        "name": "Telegram-Ziel",
+        "rules": [
+            {
+                "t": "set",
+                "p": "telegramChatId",
+                "pt": "msg",
+                "to": "-4054485106",
+                "tot": "num"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 440,
+        "y": 320,
+        "wires": [
+            [
+                "8f72b5a612d88031"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88031",
+        "type": "function",
+        "z": "8f72b5a612d88010",
+        "name": "Nur Spam melden",
+        "func": "const call = msg.payload;\nconst blocked = [\"spam\", \"spam_list\", \"blacklist\", \"name_pattern\", \"test\"];\nif (!call || !blocked.includes(call.einstufung)) {\n    return null;\n}\nconst chatId = msg.telegramChatId;\nif (!Number.isSafeInteger(chatId) || chatId === 0) {\n    node.warn(\"Im Knoten Telegram-Ziel die Chat-ID als Zahl eintragen.\");\n    return null;\n}\nconst seconds = call.dauerSekunden;\nconst duration = Number.isFinite(seconds) && seconds > 0\n    ? \" Gesprächsdauer: \" + Math.floor(seconds) + \" s.\"\n    : \"\";\nconst prefix = msg.topic === \"phoneblock-simulation\" ? \"[Test] \" : \"\";\nreturn { payload: {\n    chatId,\n    type: \"message\",\n    content: prefix + \"☎️ PhoneBlock hat einen Spam-Anruf abgefangen.\" + duration\n} };",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 320,
+        "wires": [
+            [
+                "b0185ca99acb3815"
+            ]
+        ]
+    },
+    {
         "id": "ec60b9ae.61c308",
         "type": "debug",
         "z": "8c0dc70a.3a1008",
@@ -19264,186 +19729,5 @@
             ]
         ],
         "icon": "font-awesome/fa-home"
-    },
-    {
-        "id": "8f72b5a612d88011",
-        "type": "http in",
-        "z": "8f72b5a612d88010",
-        "name": "PhoneBlock Webhook",
-        "url": "/phoneblock/anruf",
-        "method": "post",
-        "upload": false,
-        "x": 160,
-        "y": 100,
-        "wires": [
-            [
-                "8f72b5a612d88012"
-            ]
-        ]
-    },
-    {
-        "id": "8f72b5a612d88012",
-        "type": "function",
-        "z": "8f72b5a612d88010",
-        "name": "Quelle prüfen / Rufnummer verwerfen",
-        "func": "const peer = (msg.req.socket.remoteAddress || \"\").replace(/^::ffff:/, \"\");\nif (peer !== \"192.168.178.107\") {\n    msg.statusCode = 403;\n    msg.payload = \"\";\n    return [msg, null];\n}\nconst call = msg.payload;\nif (!call || typeof call !== \"object\" || Array.isArray(call)) {\n    msg.statusCode = 400;\n    msg.payload = \"\";\n    return [msg, null];\n}\nmsg.statusCode = 204;\nmsg.payload = \"\";\nreturn [msg, { payload: {\n    einstufung: call.assessment,\n    zeitpunkt: Number.isFinite(call.epoch_s) && call.epoch_s > 0 ? call.epoch_s : null,\n    dauerSekunden: Number.isFinite(call.duration_s) ? call.duration_s : null,\n    empfangeneFelder: Object.keys(call)\n} }];",
-        "outputs": 2,
-        "timeout": "",
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 440,
-        "y": 100,
-        "wires": [
-            [
-                "8f72b5a612d88013"
-            ],
-            [
-                "8f72b5a612d88014",
-                "8f72b5a612d88030"
-            ]
-        ]
-    },
-    {
-        "id": "8f72b5a612d88013",
-        "type": "http response",
-        "z": "8f72b5a612d88010",
-        "name": "Empfang bestätigen",
-        "statusCode": "",
-        "headers": {},
-        "x": 884.9999847412109,
-        "y": 94.00000095367432,
-        "wires": []
-    },
-    {
-        "id": "8f72b5a612d88014",
-        "type": "debug",
-        "z": "8f72b5a612d88010",
-        "name": "PhoneBlock-Empfang",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "payload",
-        "targetType": "msg",
-        "x": 880,
-        "y": 200,
-        "wires": []
-    },
-    {
-        "id": "8f72b5a612d88016",
-        "type": "inject",
-        "z": "8f72b5a612d88010",
-        "name": "Testnachricht an meine Uhr",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "{\"chatId\":-4054485106,\"type\":\"message\",\"content\":\"🔔 PhoneBlock-Test: Node-RED erreicht deine Uhr.\"}",
-        "payloadType": "json",
-        "x": 190,
-        "y": 260,
-        "wires": [
-            [
-                "b0185ca99acb3815"
-            ]
-        ]
-    },
-    {
-        "id": "b0185ca99acb3815",
-        "type": "telegram sender",
-        "z": "8f72b5a612d88010",
-        "name": "TelegramSend",
-        "bot": "79ccd59a.7479ec",
-        "haserroroutput": true,
-        "outputs": 2,
-        "x": 900,
-        "y": 260,
-        "wires": [
-            [],
-            []
-        ]
-    },
-    {
-        "id": "8f72b5a612d88032",
-        "type": "inject",
-        "z": "8f72b5a612d88010",
-        "name": "Spam simulieren (Uhrentest)",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "phoneblock-simulation",
-        "payload": "{\"einstufung\":\"spam\",\"dauerSekunden\":25}",
-        "payloadType": "json",
-        "x": 200,
-        "y": 320,
-        "wires": [
-            [
-                "8f72b5a612d88030"
-            ]
-        ]
-    },
-    {
-        "id": "8f72b5a612d88030",
-        "type": "change",
-        "z": "8f72b5a612d88010",
-        "name": "Telegram-Ziel",
-        "rules": [
-            {
-                "t": "set",
-                "p": "telegramChatId",
-                "pt": "msg",
-                "to": "-4054485106",
-                "tot": "num"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 440,
-        "y": 320,
-        "wires": [
-            [
-                "8f72b5a612d88031"
-            ]
-        ]
-    },
-    {
-        "id": "8f72b5a612d88031",
-        "type": "function",
-        "z": "8f72b5a612d88010",
-        "name": "Nur Spam melden",
-        "func": "const call = msg.payload;\nconst blocked = [\"spam\", \"spam_list\", \"blacklist\", \"name_pattern\"];\nif (!call || !blocked.includes(call.einstufung)) {\n    return null;\n}\nconst chatId = msg.telegramChatId;\nif (!Number.isSafeInteger(chatId) || chatId === 0) {\n    node.warn(\"Im Knoten Telegram-Ziel die Chat-ID als Zahl eintragen.\");\n    return null;\n}\nconst seconds = call.dauerSekunden;\nconst duration = Number.isFinite(seconds) && seconds > 0\n    ? \" Gesprächsdauer: \" + Math.floor(seconds) + \" s.\"\n    : \"\";\nconst prefix = msg.topic === \"phoneblock-simulation\" ? \"[Test] \" : \"\";\nreturn { payload: {\n    chatId,\n    type: \"message\",\n    content: prefix + \"☎️ PhoneBlock hat einen Spam-Anruf abgefangen.\" + duration\n} };",
-        "outputs": 1,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 650,
-        "y": 320,
-        "wires": [
-            [
-                "b0185ca99acb3815"
-            ]
-        ]
     }
 ]
