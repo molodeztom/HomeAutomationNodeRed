@@ -14,13 +14,6 @@
         "info": ""
     },
     {
-        "id": "511989b1.670cc8",
-        "type": "tab",
-        "label": "printer",
-        "disabled": true,
-        "info": ""
-    },
-    {
         "id": "9963931.9232c7",
         "type": "tab",
         "label": "Power Measurement",
@@ -94,11 +87,25 @@
         "info": ""
     },
     {
+        "id": "511989b1.670cc8",
+        "type": "tab",
+        "label": "printer",
+        "disabled": true,
+        "info": ""
+    },
+    {
         "id": "d9d529d7.01c778",
         "type": "tab",
         "label": "Abwesenheit und Urlaub",
         "disabled": true,
         "info": ""
+    },
+    {
+        "id": "8f72b5a612d88010",
+        "type": "tab",
+        "label": "PhoneBlock – Webhook und Uhrentest",
+        "disabled": false,
+        "info": "Der lokale Webhook und der manuelle Telegram-Test sind getrennt."
     },
     {
         "id": "b83af794.4bec68",
@@ -205,9 +212,7 @@
             "4ac50b4bf245173f"
         ],
         "x": 34,
-        "y": 19,
-        "w": 1002,
-        "h": 582
+        "y": 19
     },
     {
         "id": "2f27dc68.9ff574",
@@ -226,9 +231,7 @@
             "64c76441.d5f36c"
         ],
         "x": 54,
-        "y": 759,
-        "w": 432,
-        "h": 142
+        "y": 759
     },
     {
         "id": "5c041b39.d836b4",
@@ -329,9 +332,7 @@
             "541cf4bd.ec76dc"
         ],
         "x": 514,
-        "y": 759,
-        "w": 572,
-        "h": 182
+        "y": 759
     },
     {
         "id": "1b82c7fb.e55448",
@@ -354,9 +355,7 @@
             "89de660e.32b288"
         ],
         "x": 34,
-        "y": 299,
-        "w": 992,
-        "h": 162
+        "y": 299
     },
     {
         "id": "25c55a9c.73b9c6",
@@ -380,9 +379,7 @@
             "d5fc8000.9e0ab"
         ],
         "x": 34,
-        "y": 19,
-        "w": 752,
-        "h": 262
+        "y": 19
     },
     {
         "id": "b9a71c35.b8ccf",
@@ -404,9 +401,7 @@
             "ae0f7157.7d2e7"
         ],
         "x": 14,
-        "y": 759,
-        "w": 852,
-        "h": 162
+        "y": 759
     },
     {
         "id": "40936a6d.e4bc64",
@@ -426,9 +421,7 @@
             "e1622e38.47b46"
         ],
         "x": 14,
-        "y": 599,
-        "w": 712,
-        "h": 142
+        "y": 599
     },
     {
         "id": "3644af6d.d42f6",
@@ -462,9 +455,7 @@
             "1bd2faf182fb3f8a"
         ],
         "x": 14,
-        "y": 19,
-        "w": 772,
-        "h": 522
+        "y": 19
     },
     {
         "id": "5e94d88a.fb01e8",
@@ -487,9 +478,7 @@
             "5b9db628891c8ab5"
         ],
         "x": 14,
-        "y": 1519,
-        "w": 1072,
-        "h": 162
+        "y": 1519
     },
     {
         "id": "bec8f6bc.d0d348",
@@ -690,9 +679,7 @@
             "77d544823668d60d"
         ],
         "x": 34,
-        "y": 559,
-        "w": 1212,
-        "h": 422
+        "y": 559
     },
     {
         "id": "5d7bb23e.6c04ec",
@@ -725,9 +712,7 @@
             "bdbb365a.74cc18"
         ],
         "x": 44,
-        "y": 959,
-        "w": 852,
-        "h": 642
+        "y": 959
     },
     {
         "id": "48598788.77a428",
@@ -757,9 +742,7 @@
             "9450f1731fc4de3d"
         ],
         "x": 34,
-        "y": 979,
-        "w": 1212,
-        "h": 322
+        "y": 979
     },
     {
         "id": "40f7136f.c806bc",
@@ -813,9 +796,7 @@
             "54e47a03f8e6baba"
         ],
         "x": 14,
-        "y": 939,
-        "w": 892,
-        "h": 142
+        "y": 939
     },
     {
         "id": "492449f2a284d6d7",
@@ -840,9 +821,7 @@
             "5c01553b5435fa0a"
         ],
         "x": 14,
-        "y": 1099,
-        "w": 772,
-        "h": 262
+        "y": 1099
     },
     {
         "id": "ba622014ba4332d1",
@@ -925,7 +904,9 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139
+        "y": 1139,
+        "w": 572,
+        "h": 202
     },
     {
         "id": "bc3df6523c98c42b",
@@ -956,9 +937,7 @@
             "dc12148c24f84fe9"
         ],
         "x": 14,
-        "y": 1719,
-        "w": 1052,
-        "h": 402
+        "y": 1719
     },
     {
         "id": "de3e2e3aac07c809",
@@ -990,9 +969,7 @@
             "c003ab02fc04b33e"
         ],
         "x": 14,
-        "y": 2139,
-        "w": 1152,
-        "h": 402
+        "y": 2139
     },
     {
         "id": "f65918f1b4342953",
@@ -1096,9 +1073,7 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 2559,
-        "w": 632,
-        "h": 142
+        "y": 2559
     },
     {
         "id": "bd34a3668ff55b36",
@@ -1149,9 +1124,7 @@
             "fa56d9553cc0505f"
         ],
         "x": 34,
-        "y": 1319,
-        "w": 792,
-        "h": 342
+        "y": 1319
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -5263,9 +5236,9 @@
                     "offset": "1",
                     "multiplier": 60000,
                     "days": "*",
-                    "months": "2,3,4,5,6,7,8,9,10"
+                    "months": "2,3,4,5,6,7,8,9,10,11"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>11:00</var><div class=\"indent-time-months\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur an folgenden Monaten</span> <var>März-Nov</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"45\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>11:00</var><div class=\"indent-time-months\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur an folgenden Monaten</span> <var>März-Dez</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"45\"</var></div></div>"
             },
             {
                 "index": 2,
@@ -5658,1268 +5631,6 @@
         "wires": [
             []
         ]
-    },
-    {
-        "id": "818d3c6f.201f2",
-        "type": "mqtt in",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "",
-        "topic": "octoprint/event/PrinterStateChanged",
-        "qos": "2",
-        "datatype": "json",
-        "broker": "19cf2a10.f9d4a6",
-        "inputs": 0,
-        "x": 220,
-        "y": 240,
-        "wires": [
-            [
-                "4b0bda4e.1a1664",
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "4b0bda4e.1a1664",
-        "type": "debug",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "progress printing",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "payload",
-        "targetType": "msg",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 590,
-        "y": 100,
-        "wires": []
-    },
-    {
-        "id": "d702897a.1cfcf8",
-        "type": "mqtt in",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "",
-        "topic": "octoprint/progress/printing",
-        "qos": "2",
-        "datatype": "json",
-        "broker": "19cf2a10.f9d4a6",
-        "inputs": 0,
-        "x": 190,
-        "y": 100,
-        "wires": [
-            [
-                "4b0bda4e.1a1664"
-            ]
-        ]
-    },
-    {
-        "id": "966ae8fb.a98fd8",
-        "type": "mqtt in",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "",
-        "topic": "octoprint/event/Shutdown",
-        "qos": "0",
-        "datatype": "auto",
-        "broker": "19cf2a10.f9d4a6",
-        "inputs": 0,
-        "x": 190,
-        "y": 160,
-        "wires": [
-            [
-                "c6ec2928.710c18",
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "c6ec2928.710c18",
-        "type": "debug",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "octoprint shutdown",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "payload",
-        "targetType": "msg",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 590,
-        "y": 160,
-        "wires": []
-    },
-    {
-        "id": "1824c144.dfb4ef",
-        "type": "mqtt in",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "",
-        "topic": "octoprint/temperature/+",
-        "qos": "2",
-        "datatype": "auto",
-        "broker": "19cf2a10.f9d4a6",
-        "inputs": 0,
-        "x": 180,
-        "y": 300,
-        "wires": [
-            [
-                "5da76156.34c3f"
-            ]
-        ]
-    },
-    {
-        "id": "d754d650.2a8f18",
-        "type": "debug",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "PrintControlOutput",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 870,
-        "y": 380,
-        "wires": []
-    },
-    {
-        "id": "76804725.6ac1f8",
-        "type": "function",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "Printer Control",
-        "func": "//get message topic\n//V1.0\nvar myTopic = msg.topic;\nvar o=msg.payload;\nmsg.topic = \"PrintControl.Command\";\nvar sendmsg = false; \n\n//return topic as payload\n//store status in a variable \nvar myStatus = flow.get(\"status\");\n//((msg._event == \"PrinterStageChanged\")&& myTopic == \"octoprint/PrinterStateChanged\") && \n\nif(myStatus == \"Init\"){\n    node.status({fill:\"green\",shape:\"ring\",text: myStatus});\n}\n\n// on Cancelling go to idle to wait some time because printer will heat up anyway\nif(\n    ((o._event == \"PrinterStateChanged\") \n        && (o.state_id == \"OPERATIONAL\") \n        && ((myStatus == \"Init\") || myStatus == \"ON\")|| (myStatus == \"ERROR\")) ||\n    (msg.payload == \"test plugin startup\") \n    )\n{\n    flow.set(\"status\", \"PrinterIdle\"); //Set wait for new print job timer\n    node.status({fill:\"green\",shape:\"ring\",text: \"Idle\"});\n    sendmsg = true; \n}\n//printer printing or start print, do not react on Printing message when in status cancelling\n/* in some situations when cancel from octoprint and printer goes to Cooldown (printer hot) and then restart with new print it switches off\nif(\n    ((o._event == \"PrinterStateChanged\") &&  ((o.state_id == \"STARTING\") \n        || ((o.state_id == \"PRINTING\") && (myStatus != \"PrinterHot\")))\n    && (myStatus != \"CANCELLING\"))\n    )*/\nif(\n    ((o._event == \"PrinterStateChanged\") &&  ((o.state_id == \"STARTING\") \n        || (o.state_id == \"PRINTING\"))\n    ))\n{\n    flow.set(\"status\", \"Printing\"); //wait for print end or cancel\n        node.status({fill:\"green\",shape:\"ring\",text: \"Printing\"});\n     sendmsg = true; \n}\n\n//printer Error assume it is hot set a longer timer and then shutdown everything\nif((o._event == \"PrinterStateChanged\") \n    &&  (o.state_id == \"ERROR\"))\n{\n    flow.set(\"status\", \"ERROR\"); //set ERROR timer, try reconnect (if possible with mqtt)\n    node.status({fill:\"red\",shape:\"ring\",text: \"Error\"});\n    sendmsg = true; \n}\n\n//printer Cancelling assume it is hot set a longer timer and then shutdown everything\nif ((o._event == \"PrinterStateChanged\") && (o.state_id == \"CANCELLING\") )\n{\n    flow.set(\"status\", \"CANCELLING\"); //set ERROR timer, try reconnect (if possible with mqtt)\n    node.status({fill:\"red\",shape:\"ring\",text: \"Cancelling\"});\n     sendmsg = true; \n}\n\n//print finished  or ERROR and temperatur messages received\n\n\nif( \n    (   ((o._event == \"PrinterStateChanged\") && (o.state_id == \"FINISHING\"))\n    ||  ((myStatus == \"ERROR\") && (myTopic == \"octoprint/temperature/tool0\")) \n    ||  ((myTopic == \"PrintControl.Timer\") && (msg.payload == \"IdleTimeout\") && ((myStatus == \"PrinterIdle\") || (myStatus == \"ON\")))\n    ||  ((myTopic == \"PrintControl.Timer\") && (msg.payload == \"CancelTimer\") && ((myStatus == \"CANCELLING\")))\n    )\n    )\n{\n    flow.set(\"status\", \"PrinterHot\"); //wait for cooldown \n     node.status({fill:\"yellow\",shape:\"ring\",text: \"Wait for cooldown\"});\n    sendmsg = true; \n}\n\n\n//printer idle and hotend over temperature or after ERROR status and reconnect receive a temp value waiting for cooldown\nif (\n    (((myTopic == \"octoprint/temperature/tool0\") && (o.actual <= \"40\")) && ((myStatus == \"PrinterHot\") || (myStatus == \"ERROR\")))\n    ||((myTopic == \"PrintControl.Timer\") && (msg.payload == \"PrinterHotTimeout\"))\n){\n    flow.set(\"status\", \"PrinterCooledDown\"); //Reset ERROR timer, set wait for new print job timer\n    node.status({fill:\"yellow\",shape:\"ring\",text: \"ShutDown Octopi\"});\n    sendmsg = true; \n}\n//octoprint shut down finished\nif (\n    (msg._event == \"ClientClosed\") ||  (o._event == \"Disconnected\") ||  (o._event == \"ClientClosed\") || (msg.payload == \"eOctoprintDown\")\n    )  {\n    flow.set(\"status\", \"OctoprintDown\");\n    node.status({fill:\"red\",shape:\"ring\",text: \"Disconnected\"});\n     sendmsg = true; \n}\n\nif ((myTopic == \"stat/SONOFFI3/POWER\") && (msg.payload == \"OFF\"))\n{\n     flow.set(\"status\", \"OFF\");\n     node.status({fill:\"red\",shape:\"ring\",text: \"OFF\"});\n  \n}\n\nif ((myTopic == \"stat/SONOFFI3/POWER\") && (msg.payload == \"ON\")\n    && (myStatus != \"OctoprintDown\")\n)\n{\n     flow.set(\"status\", \"ON\");\n     node.status({fill:\"green\",shape:\"ring\",text: \"ON\"});\n     sendmsg = true;\n     \n}\n\n\nif (sendmsg == true) \n{\n        msg.payload = flow.get(\"status\");\n        sendmsg = false;\n        return msg;\n}\n\n\n\n",
-        "outputs": 1,
-        "timeout": "",
-        "noerr": 0,
-        "initialize": "// Code added here will be run once\n// whenever the node is deployed.\nflow.set(\"status\", \"Init\");",
-        "finalize": "",
-        "libs": [],
-        "x": 580,
-        "y": 380,
-        "wires": [
-            [
-                "d754d650.2a8f18",
-                "c963b96.8ceb748",
-                "823d7203.adc6f",
-                "c60a1a40.b2a698",
-                "1dea714a.68511f",
-                "a30d9009.4e13b"
-            ]
-        ]
-    },
-    {
-        "id": "31b9404d.230c",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "ShutdownOctopi",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 570,
-        "y": 940,
-        "wires": [
-            [
-                "9bea78c2.290f98"
-            ]
-        ]
-    },
-    {
-        "id": "5da76156.34c3f",
-        "type": "json",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "Convert JSON String to Obj",
-        "property": "payload",
-        "action": "",
-        "pretty": false,
-        "x": 620,
-        "y": 280,
-        "wires": [
-            [
-                "76804725.6ac1f8",
-                "8c67a965.134088",
-                "7b1463f8.f8e4cc"
-            ]
-        ]
-    },
-    {
-        "id": "8c67a965.134088",
-        "type": "debug",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "Temperature",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "payload",
-        "targetType": "msg",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 850,
-        "y": 300,
-        "wires": []
-    },
-    {
-        "id": "1a54d5c9.3e5b9a",
-        "type": "mqtt in",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "",
-        "topic": "stat/SONOFFI3/POWER",
-        "qos": "0",
-        "datatype": "utf8",
-        "broker": "19cf2a10.f9d4a6",
-        "inputs": 0,
-        "x": 190,
-        "y": 40,
-        "wires": [
-            [
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "54087a9f.9d1c24",
-        "type": "mqtt out",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "topic": "cmnd/SONOFFI3/Power",
-        "qos": "1",
-        "retain": "false",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 1430,
-        "y": 1000,
-        "wires": []
-    },
-    {
-        "id": "550eb938.78f938",
-        "type": "mqtt out",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Octoprint Shutdown",
-        "topic": "",
-        "qos": "0",
-        "retain": "false",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 1590,
-        "y": 940,
-        "wires": []
-    },
-    {
-        "id": "9bea78c2.290f98",
-        "type": "switch",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "OnOctoprintShutDownRQ",
-        "property": "payload",
-        "propertyType": "msg",
-        "rules": [
-            {
-                "t": "eq",
-                "v": "ShutdownOctopi",
-                "vt": "str"
-            }
-        ],
-        "checkall": "true",
-        "repair": false,
-        "outputs": 1,
-        "x": 1130,
-        "y": 940,
-        "wires": [
-            [
-                "acfc89f6.5dc368",
-                "997e000a.2be07"
-            ]
-        ]
-    },
-    {
-        "id": "63b53cab.0746d4",
-        "type": "inject",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "Inject some msg",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "Printing",
-        "payload": "Status",
-        "payloadType": "str",
-        "x": 180,
-        "y": 380,
-        "wires": [
-            [
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "ab040656.4d62c8",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "On Idle or ON",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"payload\":\"on\"}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 560,
-        "y": 560,
-        "wires": [
-            [
-                "f46b4697.85a528"
-            ]
-        ]
-    },
-    {
-        "id": "c963b96.8ceb748",
-        "type": "switch",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Printer Idle ON Printing Hot",
-        "property": "payload",
-        "propertyType": "msg",
-        "rules": [
-            {
-                "t": "eq",
-                "v": "PrinterIdle",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "ON",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "Printing",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "PrinterHot",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "CANCELLING",
-                "vt": "str"
-            }
-        ],
-        "checkall": "false",
-        "repair": false,
-        "outputs": 5,
-        "x": 240,
-        "y": 580,
-        "wires": [
-            [
-                "ab040656.4d62c8"
-            ],
-            [
-                "ab040656.4d62c8"
-            ],
-            [
-                "29e1d371.ff155c"
-            ],
-            [
-                "29e1d371.ff155c"
-            ],
-            [
-                "29e1d371.ff155c"
-            ]
-        ]
-    },
-    {
-        "id": "29e1d371.ff155c",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "On Printing or Hot",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"payload\":\"cancel\"}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 550,
-        "y": 600,
-        "wires": [
-            [
-                "f46b4697.85a528"
-            ]
-        ]
-    },
-    {
-        "id": "15937479.cc992c",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "rules": [
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "on",
-                "fromt": "str",
-                "to": "",
-                "tot": "str"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "off",
-                "fromt": "str",
-                "to": "IdleTimeout",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 940,
-        "y": 600,
-        "wires": [
-            [
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "823d7203.adc6f",
-        "type": "switch",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Printer Hot ON Printing Idle Cancelling",
-        "property": "payload",
-        "propertyType": "msg",
-        "rules": [
-            {
-                "t": "eq",
-                "v": "PrinterHot",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "ON",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "Printing",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "Idle",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "CANCELLING",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "PrinterCooledDown",
-                "vt": "str"
-            }
-        ],
-        "checkall": "false",
-        "repair": false,
-        "outputs": 6,
-        "x": 250,
-        "y": 700,
-        "wires": [
-            [
-                "c85e3aa6.8a06d8",
-                "1ffa44ec.2f584b"
-            ],
-            [
-                "1ffa44ec.2f584b",
-                "a781db69.92e528"
-            ],
-            [
-                "1ffa44ec.2f584b",
-                "a781db69.92e528"
-            ],
-            [
-                "1ffa44ec.2f584b",
-                "a781db69.92e528"
-            ],
-            [
-                "8224f7c3.a845f8",
-                "a781db69.92e528"
-            ],
-            [
-                "a781db69.92e528"
-            ]
-        ]
-    },
-    {
-        "id": "c85e3aa6.8a06d8",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "On Hot",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"payload\":\"on\"}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 540,
-        "y": 640,
-        "wires": [
-            [
-                "47ac10c5.af1f3"
-            ]
-        ]
-    },
-    {
-        "id": "a781db69.92e528",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "On ON Printing Idle",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"payload\":\"cancel\"}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 570,
-        "y": 700,
-        "wires": [
-            [
-                "47ac10c5.af1f3"
-            ]
-        ]
-    },
-    {
-        "id": "3b6104fe.71eecc",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "rules": [
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "on",
-                "fromt": "str",
-                "to": "",
-                "tot": "str"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "off",
-                "fromt": "str",
-                "to": "PrinterHotTimeout",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 980,
-        "y": 680,
-        "wires": [
-            [
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "f065d912.8cec88",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Send OFF",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "OFF",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 550,
-        "y": 1000,
-        "wires": [
-            [
-                "acfc89f6.5dc368",
-                "54087a9f.9d1c24"
-            ]
-        ]
-    },
-    {
-        "id": "c60a1a40.b2a698",
-        "type": "switch",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Printer CooledDown Octoprint Down",
-        "property": "payload",
-        "propertyType": "msg",
-        "rules": [
-            {
-                "t": "eq",
-                "v": "PrinterCooledDown",
-                "vt": "str"
-            },
-            {
-                "t": "eq",
-                "v": "OctoprintDown",
-                "vt": "str"
-            }
-        ],
-        "checkall": "false",
-        "repair": false,
-        "outputs": 2,
-        "x": 270,
-        "y": 880,
-        "wires": [
-            [
-                "31b9404d.230c",
-                "87cac91c.8f1ba8"
-            ],
-            [
-                "f065d912.8cec88"
-            ]
-        ]
-    },
-    {
-        "id": "339b0b7.0a49bf4",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "rules": [
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "on",
-                "fromt": "str",
-                "to": "",
-                "tot": "str"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "off",
-                "fromt": "str",
-                "to": "eOctoprintDown",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 1140,
-        "y": 880,
-        "wires": [
-            [
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "1b6c236f.f67d4d",
-        "type": "inject",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "eOctoprintDown",
-        "payloadType": "str",
-        "x": 350,
-        "y": 440,
-        "wires": [
-            [
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "8224f7c3.a845f8",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "On Cancelling",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"payload\":\"on\"}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 540,
-        "y": 780,
-        "wires": [
-            [
-                "c0b2e11c.f580f"
-            ]
-        ]
-    },
-    {
-        "id": "19c8b5c0.3dcaca",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "rules": [
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "on",
-                "fromt": "str",
-                "to": "",
-                "tot": "str"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "off",
-                "fromt": "str",
-                "to": "CancelTimer",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 1000,
-        "y": 780,
-        "wires": [
-            [
-                "76804725.6ac1f8"
-            ]
-        ]
-    },
-    {
-        "id": "1ffa44ec.2f584b",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "On ON Printing Idle",
-        "rules": [
-            {
-                "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"payload\":\"cancel\"}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 550,
-        "y": 820,
-        "wires": [
-            [
-                "c0b2e11c.f580f"
-            ]
-        ]
-    },
-    {
-        "id": "acfc89f6.5dc368",
-        "type": "debug",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Sonoff OFF / Shutdown",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "payload",
-        "targetType": "msg",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1420,
-        "y": 800,
-        "wires": []
-    },
-    {
-        "id": "7b1463f8.f8e4cc",
-        "type": "function",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "Octoprint switch/convert",
-        "func": "var topic=msg.topic;\nswitch(topic){\n    case \"octoprint/temperature/tool0\":\n        msg.payload={\n            hotendTemp: Number(msg.payload.actual),\n        }\n         return msg;\n    case \"octoprint/temperature/bed\":\n        msg.payload={\n            bedTemp: Number(msg.payload.actual),\n        }\n        return msg;\n}\n",
-        "outputs": 1,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "x": 870,
-        "y": 240,
-        "wires": [
-            [
-                "c4532342.dddc2",
-                "ff6b7215.93de5"
-            ]
-        ]
-    },
-    {
-        "id": "c4532342.dddc2",
-        "type": "debug",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1120,
-        "y": 200,
-        "wires": []
-    },
-    {
-        "id": "1dea714a.68511f",
-        "type": "link out",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "Printer Control",
-        "links": [
-            "3073af6c.b8faf"
-        ],
-        "x": 875,
-        "y": 420,
-        "wires": []
-    },
-    {
-        "id": "f665e232.83018",
-        "type": "inject",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "OFF",
-        "payloadType": "str",
-        "x": 150,
-        "y": 980,
-        "wires": [
-            [
-                "54087a9f.9d1c24"
-            ]
-        ]
-    },
-    {
-        "id": "6e793f78.19688",
-        "type": "inject",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Set Bedtemp",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "octoprint/bedtemp",
-        "payload": "{\"temp\":30}",
-        "payloadType": "json",
-        "x": 980,
-        "y": 1080,
-        "wires": [
-            [
-                "550eb938.78f938"
-            ]
-        ]
-    },
-    {
-        "id": "a30d9009.4e13b",
-        "type": "file",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "name": "Printerlog",
-        "filename": "PrinterLog",
-        "filenameType": "str",
-        "appendNewline": true,
-        "createDir": true,
-        "overwriteFile": "false",
-        "encoding": "none",
-        "x": 930,
-        "y": 460,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "b8c299bc.8c4e18",
-        "type": "inject",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "octoprint/system",
-        "payload": "ShutdownOctopi",
-        "payloadType": "str",
-        "x": 1490,
-        "y": 860,
-        "wires": [
-            [
-                "550eb938.78f938",
-                "acfc89f6.5dc368"
-            ]
-        ]
-    },
-    {
-        "id": "bb147727.808968",
-        "type": "inject",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Shutdown",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "octoprint/system",
-        "payload": "shutdown",
-        "payloadType": "str",
-        "x": 980,
-        "y": 1040,
-        "wires": [
-            [
-                "550eb938.78f938"
-            ]
-        ]
-    },
-    {
-        "id": "997e000a.2be07",
-        "type": "change",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "topic",
-                "pt": "msg",
-                "to": "octoprint/system",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 1360,
-        "y": 920,
-        "wires": [
-            [
-                "550eb938.78f938"
-            ]
-        ]
-    },
-    {
-        "id": "61b9f71.7b9bb08",
-        "type": "inject",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "ON",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "ON",
-        "payloadType": "str",
-        "x": 150,
-        "y": 1020,
-        "wires": [
-            [
-                "54087a9f.9d1c24"
-            ]
-        ]
-    },
-    {
-        "id": "ff6b7215.93de5",
-        "type": "influxdb out",
-        "z": "511989b1.670cc8",
-        "g": "5c041b39.d836b4",
-        "influxdb": "e3f4c3e8.b52ee",
-        "name": "AnyI3Temp",
-        "measurement": "AnyI3Temp",
-        "precision": "",
-        "retentionPolicy": "",
-        "database": "",
-        "retentionPolicyV18Flux": "",
-        "org": "",
-        "bucket": "",
-        "x": 1130,
-        "y": 260,
-        "wires": []
-    },
-    {
-        "id": "f46b4697.85a528",
-        "type": "mytimeout",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Idle Delay ",
-        "outtopic": "PrintControl.Timer",
-        "outsafe": "on",
-        "outwarning": "Warning",
-        "outunsafe": "off",
-        "warning": "5",
-        "timer": "3000",
-        "debug": false,
-        "ndebug": false,
-        "ignoreCase": false,
-        "repeat": false,
-        "again": false,
-        "x": 740,
-        "y": 600,
-        "wires": [
-            [
-                "15937479.cc992c"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "47ac10c5.af1f3",
-        "type": "mytimeout",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Cooldown Timeout",
-        "outtopic": "PrintControl.Timer",
-        "outsafe": "on",
-        "outwarning": "Warning",
-        "outunsafe": "off",
-        "warning": "5",
-        "timer": "3000",
-        "debug": false,
-        "ndebug": false,
-        "ignoreCase": false,
-        "repeat": false,
-        "again": false,
-        "x": 770,
-        "y": 680,
-        "wires": [
-            [
-                "3b6104fe.71eecc"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "87cac91c.8f1ba8",
-        "type": "mytimeout",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Octoprint Shutdown Delay",
-        "outtopic": "PrintControl.Timer",
-        "outsafe": "on",
-        "outwarning": "Warning",
-        "outunsafe": "off",
-        "warning": "0",
-        "timer": "90",
-        "debug": false,
-        "ndebug": false,
-        "ignoreCase": false,
-        "repeat": false,
-        "again": false,
-        "x": 790,
-        "y": 880,
-        "wires": [
-            [
-                "339b0b7.0a49bf4"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "c0b2e11c.f580f",
-        "type": "mytimeout",
-        "z": "511989b1.670cc8",
-        "g": "18ca9346.bdbedd",
-        "name": "Cancel Timeout",
-        "outtopic": "PrintControl.Timer",
-        "outsafe": "on",
-        "outwarning": "Warning",
-        "outunsafe": "off",
-        "warning": "5",
-        "timer": "360",
-        "debug": false,
-        "ndebug": false,
-        "ignoreCase": false,
-        "repeat": false,
-        "again": false,
-        "x": 760,
-        "y": 780,
-        "wires": [
-            [
-                "19c8b5c0.3dcaca"
-            ],
-            []
-        ],
-        "info": "Wait 90 sec in cancel the printer still may warm up.\nWe go to cooldown status when it is warmed up. "
     },
     {
         "id": "c1e7e0f.1a2202",
@@ -19176,6 +17887,1268 @@
         ]
     },
     {
+        "id": "818d3c6f.201f2",
+        "type": "mqtt in",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "",
+        "topic": "octoprint/event/PrinterStateChanged",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "19cf2a10.f9d4a6",
+        "inputs": 0,
+        "x": 220,
+        "y": 240,
+        "wires": [
+            [
+                "4b0bda4e.1a1664",
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "4b0bda4e.1a1664",
+        "type": "debug",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "progress printing",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 590,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "d702897a.1cfcf8",
+        "type": "mqtt in",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "",
+        "topic": "octoprint/progress/printing",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "19cf2a10.f9d4a6",
+        "inputs": 0,
+        "x": 190,
+        "y": 100,
+        "wires": [
+            [
+                "4b0bda4e.1a1664"
+            ]
+        ]
+    },
+    {
+        "id": "966ae8fb.a98fd8",
+        "type": "mqtt in",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "",
+        "topic": "octoprint/event/Shutdown",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "19cf2a10.f9d4a6",
+        "inputs": 0,
+        "x": 190,
+        "y": 160,
+        "wires": [
+            [
+                "c6ec2928.710c18",
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "c6ec2928.710c18",
+        "type": "debug",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "octoprint shutdown",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 590,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "1824c144.dfb4ef",
+        "type": "mqtt in",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "",
+        "topic": "octoprint/temperature/+",
+        "qos": "2",
+        "datatype": "auto",
+        "broker": "19cf2a10.f9d4a6",
+        "inputs": 0,
+        "x": 180,
+        "y": 300,
+        "wires": [
+            [
+                "5da76156.34c3f"
+            ]
+        ]
+    },
+    {
+        "id": "d754d650.2a8f18",
+        "type": "debug",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "PrintControlOutput",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 870,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "76804725.6ac1f8",
+        "type": "function",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "Printer Control",
+        "func": "//get message topic\n//V1.0\nvar myTopic = msg.topic;\nvar o=msg.payload;\nmsg.topic = \"PrintControl.Command\";\nvar sendmsg = false; \n\n//return topic as payload\n//store status in a variable \nvar myStatus = flow.get(\"status\");\n//((msg._event == \"PrinterStageChanged\")&& myTopic == \"octoprint/PrinterStateChanged\") && \n\nif(myStatus == \"Init\"){\n    node.status({fill:\"green\",shape:\"ring\",text: myStatus});\n}\n\n// on Cancelling go to idle to wait some time because printer will heat up anyway\nif(\n    ((o._event == \"PrinterStateChanged\") \n        && (o.state_id == \"OPERATIONAL\") \n        && ((myStatus == \"Init\") || myStatus == \"ON\")|| (myStatus == \"ERROR\")) ||\n    (msg.payload == \"test plugin startup\") \n    )\n{\n    flow.set(\"status\", \"PrinterIdle\"); //Set wait for new print job timer\n    node.status({fill:\"green\",shape:\"ring\",text: \"Idle\"});\n    sendmsg = true; \n}\n//printer printing or start print, do not react on Printing message when in status cancelling\n/* in some situations when cancel from octoprint and printer goes to Cooldown (printer hot) and then restart with new print it switches off\nif(\n    ((o._event == \"PrinterStateChanged\") &&  ((o.state_id == \"STARTING\") \n        || ((o.state_id == \"PRINTING\") && (myStatus != \"PrinterHot\")))\n    && (myStatus != \"CANCELLING\"))\n    )*/\nif(\n    ((o._event == \"PrinterStateChanged\") &&  ((o.state_id == \"STARTING\") \n        || (o.state_id == \"PRINTING\"))\n    ))\n{\n    flow.set(\"status\", \"Printing\"); //wait for print end or cancel\n        node.status({fill:\"green\",shape:\"ring\",text: \"Printing\"});\n     sendmsg = true; \n}\n\n//printer Error assume it is hot set a longer timer and then shutdown everything\nif((o._event == \"PrinterStateChanged\") \n    &&  (o.state_id == \"ERROR\"))\n{\n    flow.set(\"status\", \"ERROR\"); //set ERROR timer, try reconnect (if possible with mqtt)\n    node.status({fill:\"red\",shape:\"ring\",text: \"Error\"});\n    sendmsg = true; \n}\n\n//printer Cancelling assume it is hot set a longer timer and then shutdown everything\nif ((o._event == \"PrinterStateChanged\") && (o.state_id == \"CANCELLING\") )\n{\n    flow.set(\"status\", \"CANCELLING\"); //set ERROR timer, try reconnect (if possible with mqtt)\n    node.status({fill:\"red\",shape:\"ring\",text: \"Cancelling\"});\n     sendmsg = true; \n}\n\n//print finished  or ERROR and temperatur messages received\n\n\nif( \n    (   ((o._event == \"PrinterStateChanged\") && (o.state_id == \"FINISHING\"))\n    ||  ((myStatus == \"ERROR\") && (myTopic == \"octoprint/temperature/tool0\")) \n    ||  ((myTopic == \"PrintControl.Timer\") && (msg.payload == \"IdleTimeout\") && ((myStatus == \"PrinterIdle\") || (myStatus == \"ON\")))\n    ||  ((myTopic == \"PrintControl.Timer\") && (msg.payload == \"CancelTimer\") && ((myStatus == \"CANCELLING\")))\n    )\n    )\n{\n    flow.set(\"status\", \"PrinterHot\"); //wait for cooldown \n     node.status({fill:\"yellow\",shape:\"ring\",text: \"Wait for cooldown\"});\n    sendmsg = true; \n}\n\n\n//printer idle and hotend over temperature or after ERROR status and reconnect receive a temp value waiting for cooldown\nif (\n    (((myTopic == \"octoprint/temperature/tool0\") && (o.actual <= \"40\")) && ((myStatus == \"PrinterHot\") || (myStatus == \"ERROR\")))\n    ||((myTopic == \"PrintControl.Timer\") && (msg.payload == \"PrinterHotTimeout\"))\n){\n    flow.set(\"status\", \"PrinterCooledDown\"); //Reset ERROR timer, set wait for new print job timer\n    node.status({fill:\"yellow\",shape:\"ring\",text: \"ShutDown Octopi\"});\n    sendmsg = true; \n}\n//octoprint shut down finished\nif (\n    (msg._event == \"ClientClosed\") ||  (o._event == \"Disconnected\") ||  (o._event == \"ClientClosed\") || (msg.payload == \"eOctoprintDown\")\n    )  {\n    flow.set(\"status\", \"OctoprintDown\");\n    node.status({fill:\"red\",shape:\"ring\",text: \"Disconnected\"});\n     sendmsg = true; \n}\n\nif ((myTopic == \"stat/SONOFFI3/POWER\") && (msg.payload == \"OFF\"))\n{\n     flow.set(\"status\", \"OFF\");\n     node.status({fill:\"red\",shape:\"ring\",text: \"OFF\"});\n  \n}\n\nif ((myTopic == \"stat/SONOFFI3/POWER\") && (msg.payload == \"ON\")\n    && (myStatus != \"OctoprintDown\")\n)\n{\n     flow.set(\"status\", \"ON\");\n     node.status({fill:\"green\",shape:\"ring\",text: \"ON\"});\n     sendmsg = true;\n     \n}\n\n\nif (sendmsg == true) \n{\n        msg.payload = flow.get(\"status\");\n        sendmsg = false;\n        return msg;\n}\n\n\n\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is deployed.\nflow.set(\"status\", \"Init\");",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 380,
+        "wires": [
+            [
+                "d754d650.2a8f18",
+                "c963b96.8ceb748",
+                "823d7203.adc6f",
+                "c60a1a40.b2a698",
+                "1dea714a.68511f",
+                "a30d9009.4e13b"
+            ]
+        ]
+    },
+    {
+        "id": "31b9404d.230c",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "ShutdownOctopi",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 570,
+        "y": 940,
+        "wires": [
+            [
+                "9bea78c2.290f98"
+            ]
+        ]
+    },
+    {
+        "id": "5da76156.34c3f",
+        "type": "json",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "Convert JSON String to Obj",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 620,
+        "y": 280,
+        "wires": [
+            [
+                "76804725.6ac1f8",
+                "8c67a965.134088",
+                "7b1463f8.f8e4cc"
+            ]
+        ]
+    },
+    {
+        "id": "8c67a965.134088",
+        "type": "debug",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "Temperature",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 850,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "1a54d5c9.3e5b9a",
+        "type": "mqtt in",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "",
+        "topic": "stat/SONOFFI3/POWER",
+        "qos": "0",
+        "datatype": "utf8",
+        "broker": "19cf2a10.f9d4a6",
+        "inputs": 0,
+        "x": 190,
+        "y": 40,
+        "wires": [
+            [
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "54087a9f.9d1c24",
+        "type": "mqtt out",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "topic": "cmnd/SONOFFI3/Power",
+        "qos": "1",
+        "retain": "false",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 1430,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "550eb938.78f938",
+        "type": "mqtt out",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Octoprint Shutdown",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 1590,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "9bea78c2.290f98",
+        "type": "switch",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "OnOctoprintShutDownRQ",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "ShutdownOctopi",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1130,
+        "y": 940,
+        "wires": [
+            [
+                "acfc89f6.5dc368",
+                "997e000a.2be07"
+            ]
+        ]
+    },
+    {
+        "id": "63b53cab.0746d4",
+        "type": "inject",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "Inject some msg",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "Printing",
+        "payload": "Status",
+        "payloadType": "str",
+        "x": 180,
+        "y": 380,
+        "wires": [
+            [
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "ab040656.4d62c8",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "On Idle or ON",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"payload\":\"on\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 560,
+        "y": 560,
+        "wires": [
+            [
+                "f46b4697.85a528"
+            ]
+        ]
+    },
+    {
+        "id": "c963b96.8ceb748",
+        "type": "switch",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Printer Idle ON Printing Hot",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "PrinterIdle",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "ON",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Printing",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "PrinterHot",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "CANCELLING",
+                "vt": "str"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 5,
+        "x": 240,
+        "y": 580,
+        "wires": [
+            [
+                "ab040656.4d62c8"
+            ],
+            [
+                "ab040656.4d62c8"
+            ],
+            [
+                "29e1d371.ff155c"
+            ],
+            [
+                "29e1d371.ff155c"
+            ],
+            [
+                "29e1d371.ff155c"
+            ]
+        ]
+    },
+    {
+        "id": "29e1d371.ff155c",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "On Printing or Hot",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"payload\":\"cancel\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 600,
+        "wires": [
+            [
+                "f46b4697.85a528"
+            ]
+        ]
+    },
+    {
+        "id": "15937479.cc992c",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "on",
+                "fromt": "str",
+                "to": "",
+                "tot": "str"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "off",
+                "fromt": "str",
+                "to": "IdleTimeout",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 940,
+        "y": 600,
+        "wires": [
+            [
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "823d7203.adc6f",
+        "type": "switch",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Printer Hot ON Printing Idle Cancelling",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "PrinterHot",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "ON",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Printing",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Idle",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "CANCELLING",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "PrinterCooledDown",
+                "vt": "str"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 6,
+        "x": 250,
+        "y": 700,
+        "wires": [
+            [
+                "c85e3aa6.8a06d8",
+                "1ffa44ec.2f584b"
+            ],
+            [
+                "1ffa44ec.2f584b",
+                "a781db69.92e528"
+            ],
+            [
+                "1ffa44ec.2f584b",
+                "a781db69.92e528"
+            ],
+            [
+                "1ffa44ec.2f584b",
+                "a781db69.92e528"
+            ],
+            [
+                "8224f7c3.a845f8",
+                "a781db69.92e528"
+            ],
+            [
+                "a781db69.92e528"
+            ]
+        ]
+    },
+    {
+        "id": "c85e3aa6.8a06d8",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "On Hot",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"payload\":\"on\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 540,
+        "y": 640,
+        "wires": [
+            [
+                "47ac10c5.af1f3"
+            ]
+        ]
+    },
+    {
+        "id": "a781db69.92e528",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "On ON Printing Idle",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"payload\":\"cancel\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 570,
+        "y": 700,
+        "wires": [
+            [
+                "47ac10c5.af1f3"
+            ]
+        ]
+    },
+    {
+        "id": "3b6104fe.71eecc",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "on",
+                "fromt": "str",
+                "to": "",
+                "tot": "str"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "off",
+                "fromt": "str",
+                "to": "PrinterHotTimeout",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 980,
+        "y": 680,
+        "wires": [
+            [
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "f065d912.8cec88",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Send OFF",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "OFF",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 1000,
+        "wires": [
+            [
+                "acfc89f6.5dc368",
+                "54087a9f.9d1c24"
+            ]
+        ]
+    },
+    {
+        "id": "c60a1a40.b2a698",
+        "type": "switch",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Printer CooledDown Octoprint Down",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "PrinterCooledDown",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "OctoprintDown",
+                "vt": "str"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 2,
+        "x": 270,
+        "y": 880,
+        "wires": [
+            [
+                "31b9404d.230c",
+                "87cac91c.8f1ba8"
+            ],
+            [
+                "f065d912.8cec88"
+            ]
+        ]
+    },
+    {
+        "id": "339b0b7.0a49bf4",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "on",
+                "fromt": "str",
+                "to": "",
+                "tot": "str"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "off",
+                "fromt": "str",
+                "to": "eOctoprintDown",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1140,
+        "y": 880,
+        "wires": [
+            [
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "1b6c236f.f67d4d",
+        "type": "inject",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "eOctoprintDown",
+        "payloadType": "str",
+        "x": 350,
+        "y": 440,
+        "wires": [
+            [
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "8224f7c3.a845f8",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "On Cancelling",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"payload\":\"on\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 540,
+        "y": 780,
+        "wires": [
+            [
+                "c0b2e11c.f580f"
+            ]
+        ]
+    },
+    {
+        "id": "19c8b5c0.3dcaca",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "on",
+                "fromt": "str",
+                "to": "",
+                "tot": "str"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "off",
+                "fromt": "str",
+                "to": "CancelTimer",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1000,
+        "y": 780,
+        "wires": [
+            [
+                "76804725.6ac1f8"
+            ]
+        ]
+    },
+    {
+        "id": "1ffa44ec.2f584b",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "On ON Printing Idle",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"payload\":\"cancel\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 820,
+        "wires": [
+            [
+                "c0b2e11c.f580f"
+            ]
+        ]
+    },
+    {
+        "id": "acfc89f6.5dc368",
+        "type": "debug",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Sonoff OFF / Shutdown",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1420,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "7b1463f8.f8e4cc",
+        "type": "function",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "Octoprint switch/convert",
+        "func": "var topic=msg.topic;\nswitch(topic){\n    case \"octoprint/temperature/tool0\":\n        msg.payload={\n            hotendTemp: Number(msg.payload.actual),\n        }\n         return msg;\n    case \"octoprint/temperature/bed\":\n        msg.payload={\n            bedTemp: Number(msg.payload.actual),\n        }\n        return msg;\n}\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 870,
+        "y": 240,
+        "wires": [
+            [
+                "c4532342.dddc2",
+                "ff6b7215.93de5"
+            ]
+        ]
+    },
+    {
+        "id": "c4532342.dddc2",
+        "type": "debug",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1120,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "1dea714a.68511f",
+        "type": "link out",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "Printer Control",
+        "links": [
+            "3073af6c.b8faf"
+        ],
+        "x": 875,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "f665e232.83018",
+        "type": "inject",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "OFF",
+        "payloadType": "str",
+        "x": 150,
+        "y": 980,
+        "wires": [
+            [
+                "54087a9f.9d1c24"
+            ]
+        ]
+    },
+    {
+        "id": "6e793f78.19688",
+        "type": "inject",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Set Bedtemp",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "octoprint/bedtemp",
+        "payload": "{\"temp\":30}",
+        "payloadType": "json",
+        "x": 980,
+        "y": 1080,
+        "wires": [
+            [
+                "550eb938.78f938"
+            ]
+        ]
+    },
+    {
+        "id": "a30d9009.4e13b",
+        "type": "file",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "name": "Printerlog",
+        "filename": "PrinterLog",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 930,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b8c299bc.8c4e18",
+        "type": "inject",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "octoprint/system",
+        "payload": "ShutdownOctopi",
+        "payloadType": "str",
+        "x": 1490,
+        "y": 860,
+        "wires": [
+            [
+                "550eb938.78f938",
+                "acfc89f6.5dc368"
+            ]
+        ]
+    },
+    {
+        "id": "bb147727.808968",
+        "type": "inject",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Shutdown",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "octoprint/system",
+        "payload": "shutdown",
+        "payloadType": "str",
+        "x": 980,
+        "y": 1040,
+        "wires": [
+            [
+                "550eb938.78f938"
+            ]
+        ]
+    },
+    {
+        "id": "997e000a.2be07",
+        "type": "change",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "octoprint/system",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1360,
+        "y": 920,
+        "wires": [
+            [
+                "550eb938.78f938"
+            ]
+        ]
+    },
+    {
+        "id": "61b9f71.7b9bb08",
+        "type": "inject",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "ON",
+        "payloadType": "str",
+        "x": 150,
+        "y": 1020,
+        "wires": [
+            [
+                "54087a9f.9d1c24"
+            ]
+        ]
+    },
+    {
+        "id": "ff6b7215.93de5",
+        "type": "influxdb out",
+        "z": "511989b1.670cc8",
+        "g": "5c041b39.d836b4",
+        "influxdb": "e3f4c3e8.b52ee",
+        "name": "AnyI3Temp",
+        "measurement": "AnyI3Temp",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "",
+        "retentionPolicyV18Flux": "",
+        "org": "",
+        "bucket": "",
+        "x": 1130,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "f46b4697.85a528",
+        "type": "mytimeout",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Idle Delay ",
+        "outtopic": "PrintControl.Timer",
+        "outsafe": "on",
+        "outwarning": "Warning",
+        "outunsafe": "off",
+        "warning": "5",
+        "timer": "3000",
+        "debug": false,
+        "ndebug": false,
+        "ignoreCase": false,
+        "repeat": false,
+        "again": false,
+        "x": 740,
+        "y": 600,
+        "wires": [
+            [
+                "15937479.cc992c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "47ac10c5.af1f3",
+        "type": "mytimeout",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Cooldown Timeout",
+        "outtopic": "PrintControl.Timer",
+        "outsafe": "on",
+        "outwarning": "Warning",
+        "outunsafe": "off",
+        "warning": "5",
+        "timer": "3000",
+        "debug": false,
+        "ndebug": false,
+        "ignoreCase": false,
+        "repeat": false,
+        "again": false,
+        "x": 770,
+        "y": 680,
+        "wires": [
+            [
+                "3b6104fe.71eecc"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "87cac91c.8f1ba8",
+        "type": "mytimeout",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Octoprint Shutdown Delay",
+        "outtopic": "PrintControl.Timer",
+        "outsafe": "on",
+        "outwarning": "Warning",
+        "outunsafe": "off",
+        "warning": "0",
+        "timer": "90",
+        "debug": false,
+        "ndebug": false,
+        "ignoreCase": false,
+        "repeat": false,
+        "again": false,
+        "x": 790,
+        "y": 880,
+        "wires": [
+            [
+                "339b0b7.0a49bf4"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "c0b2e11c.f580f",
+        "type": "mytimeout",
+        "z": "511989b1.670cc8",
+        "g": "18ca9346.bdbedd",
+        "name": "Cancel Timeout",
+        "outtopic": "PrintControl.Timer",
+        "outsafe": "on",
+        "outwarning": "Warning",
+        "outunsafe": "off",
+        "warning": "5",
+        "timer": "360",
+        "debug": false,
+        "ndebug": false,
+        "ignoreCase": false,
+        "repeat": false,
+        "again": false,
+        "x": 760,
+        "y": 780,
+        "wires": [
+            [
+                "19c8b5c0.3dcaca"
+            ],
+            []
+        ],
+        "info": "Wait 90 sec in cancel the printer still may warm up.\nWe go to cooldown status when it is warmed up. "
+    },
+    {
         "id": "7392e4cb.75c2fc",
         "type": "inject",
         "z": "d9d529d7.01c778",
@@ -19291,5 +19264,186 @@
             ]
         ],
         "icon": "font-awesome/fa-home"
+    },
+    {
+        "id": "8f72b5a612d88011",
+        "type": "http in",
+        "z": "8f72b5a612d88010",
+        "name": "PhoneBlock Webhook",
+        "url": "/phoneblock/anruf",
+        "method": "post",
+        "upload": false,
+        "x": 160,
+        "y": 100,
+        "wires": [
+            [
+                "8f72b5a612d88012"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88012",
+        "type": "function",
+        "z": "8f72b5a612d88010",
+        "name": "Quelle prüfen / Rufnummer verwerfen",
+        "func": "const peer = (msg.req.socket.remoteAddress || \"\").replace(/^::ffff:/, \"\");\nif (peer !== \"192.168.178.107\") {\n    msg.statusCode = 403;\n    msg.payload = \"\";\n    return [msg, null];\n}\nconst call = msg.payload;\nif (!call || typeof call !== \"object\" || Array.isArray(call)) {\n    msg.statusCode = 400;\n    msg.payload = \"\";\n    return [msg, null];\n}\nmsg.statusCode = 204;\nmsg.payload = \"\";\nreturn [msg, { payload: {\n    einstufung: call.assessment,\n    zeitpunkt: Number.isFinite(call.epoch_s) && call.epoch_s > 0 ? call.epoch_s : null,\n    dauerSekunden: Number.isFinite(call.duration_s) ? call.duration_s : null,\n    empfangeneFelder: Object.keys(call)\n} }];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 100,
+        "wires": [
+            [
+                "8f72b5a612d88013"
+            ],
+            [
+                "8f72b5a612d88014",
+                "8f72b5a612d88030"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88013",
+        "type": "http response",
+        "z": "8f72b5a612d88010",
+        "name": "Empfang bestätigen",
+        "statusCode": "",
+        "headers": {},
+        "x": 884.9999847412109,
+        "y": 94.00000095367432,
+        "wires": []
+    },
+    {
+        "id": "8f72b5a612d88014",
+        "type": "debug",
+        "z": "8f72b5a612d88010",
+        "name": "PhoneBlock-Empfang",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 880,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "8f72b5a612d88016",
+        "type": "inject",
+        "z": "8f72b5a612d88010",
+        "name": "Testnachricht an meine Uhr",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"chatId\":-4054485106,\"type\":\"message\",\"content\":\"🔔 PhoneBlock-Test: Node-RED erreicht deine Uhr.\"}",
+        "payloadType": "json",
+        "x": 190,
+        "y": 260,
+        "wires": [
+            [
+                "b0185ca99acb3815"
+            ]
+        ]
+    },
+    {
+        "id": "b0185ca99acb3815",
+        "type": "telegram sender",
+        "z": "8f72b5a612d88010",
+        "name": "TelegramSend",
+        "bot": "79ccd59a.7479ec",
+        "haserroroutput": true,
+        "outputs": 2,
+        "x": 900,
+        "y": 260,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "8f72b5a612d88032",
+        "type": "inject",
+        "z": "8f72b5a612d88010",
+        "name": "Spam simulieren (Uhrentest)",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "phoneblock-simulation",
+        "payload": "{\"einstufung\":\"spam\",\"dauerSekunden\":25}",
+        "payloadType": "json",
+        "x": 200,
+        "y": 320,
+        "wires": [
+            [
+                "8f72b5a612d88030"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88030",
+        "type": "change",
+        "z": "8f72b5a612d88010",
+        "name": "Telegram-Ziel",
+        "rules": [
+            {
+                "t": "set",
+                "p": "telegramChatId",
+                "pt": "msg",
+                "to": "-4054485106",
+                "tot": "num"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 440,
+        "y": 320,
+        "wires": [
+            [
+                "8f72b5a612d88031"
+            ]
+        ]
+    },
+    {
+        "id": "8f72b5a612d88031",
+        "type": "function",
+        "z": "8f72b5a612d88010",
+        "name": "Nur Spam melden",
+        "func": "const call = msg.payload;\nconst blocked = [\"spam\", \"spam_list\", \"blacklist\", \"name_pattern\"];\nif (!call || !blocked.includes(call.einstufung)) {\n    return null;\n}\nconst chatId = msg.telegramChatId;\nif (!Number.isSafeInteger(chatId) || chatId === 0) {\n    node.warn(\"Im Knoten Telegram-Ziel die Chat-ID als Zahl eintragen.\");\n    return null;\n}\nconst seconds = call.dauerSekunden;\nconst duration = Number.isFinite(seconds) && seconds > 0\n    ? \" Gesprächsdauer: \" + Math.floor(seconds) + \" s.\"\n    : \"\";\nconst prefix = msg.topic === \"phoneblock-simulation\" ? \"[Test] \" : \"\";\nreturn { payload: {\n    chatId,\n    type: \"message\",\n    content: prefix + \"☎️ PhoneBlock hat einen Spam-Anruf abgefangen.\" + duration\n} };",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 320,
+        "wires": [
+            [
+                "b0185ca99acb3815"
+            ]
+        ]
     }
 ]
