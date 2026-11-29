@@ -220,7 +220,9 @@
             "4ac50b4bf245173f"
         ],
         "x": 34,
-        "y": 19
+        "y": 19,
+        "w": 1002,
+        "h": 582
     },
     {
         "id": "2f27dc68.9ff574",
@@ -239,7 +241,9 @@
             "64c76441.d5f36c"
         ],
         "x": 54,
-        "y": 759
+        "y": 759,
+        "w": 432,
+        "h": 142
     },
     {
         "id": "5c041b39.d836b4",
@@ -336,7 +340,9 @@
             "541cf4bd.ec76dc"
         ],
         "x": 514,
-        "y": 759
+        "y": 759,
+        "w": 572,
+        "h": 182
     },
     {
         "id": "1b82c7fb.e55448",
@@ -359,7 +365,9 @@
             "89de660e.32b288"
         ],
         "x": 34,
-        "y": 299
+        "y": 299,
+        "w": 992,
+        "h": 162
     },
     {
         "id": "25c55a9c.73b9c6",
@@ -383,7 +391,9 @@
             "d5fc8000.9e0ab"
         ],
         "x": 34,
-        "y": 19
+        "y": 19,
+        "w": 752,
+        "h": 262
     },
     {
         "id": "b9a71c35.b8ccf",
@@ -691,7 +701,9 @@
             "77d544823668d60d"
         ],
         "x": 34,
-        "y": 559
+        "y": 559,
+        "w": 1212,
+        "h": 422
     },
     {
         "id": "5d7bb23e.6c04ec",
@@ -724,7 +736,9 @@
             "bdbb365a.74cc18"
         ],
         "x": 44,
-        "y": 959
+        "y": 959,
+        "w": 852,
+        "h": 642
     },
     {
         "id": "48598788.77a428",
@@ -754,7 +768,9 @@
             "9450f1731fc4de3d"
         ],
         "x": 34,
-        "y": 979
+        "y": 979,
+        "w": 1212,
+        "h": 322
     },
     {
         "id": "40f7136f.c806bc",
@@ -855,7 +871,9 @@
             "28e6fe851aacfbc8"
         ],
         "x": 34,
-        "y": 19
+        "y": 19,
+        "w": 492,
+        "h": 202
     },
     {
         "id": "0ac5cf038e9b4a0e",
@@ -876,7 +894,9 @@
             "d8e0365a68890c54"
         ],
         "x": 34,
-        "y": 219
+        "y": 219,
+        "w": 652,
+        "h": 122
     },
     {
         "id": "32340ff2f48f54cf",
@@ -902,7 +922,9 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359
+        "y": 359,
+        "w": 672,
+        "h": 242
     },
     {
         "id": "4b345f34f7b4d8e1",
@@ -920,7 +942,9 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139
+        "y": 1139,
+        "w": 572,
+        "h": 202
     },
     {
         "id": "bc3df6523c98c42b",
@@ -948,12 +972,13 @@
             "ec6ca311df51353b",
             "5bf0eb292dccd4db",
             "5546a3e921f1ef52",
-            "dc12148c24f84fe9"
+            "dc12148c24f84fe9",
+            "f708feb2895ccb02"
         ],
-        "x": 14,
+        "x": -6,
         "y": 1719,
-        "w": 1052,
-        "h": 402
+        "w": 1072,
+        "h": 442
     },
     {
         "id": "de3e2e3aac07c809",
@@ -982,12 +1007,13 @@
             "347e58777872f0ac",
             "359074cb91f0b627",
             "ef2887267666e30e",
-            "c003ab02fc04b33e"
+            "c003ab02fc04b33e",
+            "a22d021ca9c10de6"
         ],
         "x": 14,
-        "y": 2139,
-        "w": 1152,
-        "h": 402
+        "y": 2179,
+        "w": 1172,
+        "h": 442
     },
     {
         "id": "f65918f1b4342953",
@@ -1043,7 +1069,9 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599
+        "y": 599,
+        "w": 652,
+        "h": 262
     },
     {
         "id": "61105c945b3dbdf6",
@@ -1073,7 +1101,9 @@
             "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 899
+        "y": 899,
+        "w": 792,
+        "h": 382
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1091,7 +1121,7 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 2559,
+        "y": 2659,
         "w": 632,
         "h": 142
     },
@@ -1118,7 +1148,9 @@
             "ca32242eb4379e7b"
         ],
         "x": 34,
-        "y": 1299
+        "y": 1299,
+        "w": 732,
+        "h": 282
     },
     {
         "id": "3677b0de8f5504e5",
@@ -1144,7 +1176,9 @@
             "fa56d9553cc0505f"
         ],
         "x": 34,
-        "y": 1319
+        "y": 1319,
+        "w": 792,
+        "h": 342
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -4834,8 +4868,8 @@
         "correl": "",
         "expiry": "",
         "broker": "19cf2a10.f9d4a6",
-        "x": 600,
-        "y": 2200,
+        "x": 620,
+        "y": 2240,
         "wires": []
     },
     {
@@ -4887,8 +4921,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 370,
-        "y": 2200,
+        "x": 390,
+        "y": 2240,
         "wires": [
             [
                 "d24c2a889a0623b1"
@@ -4917,8 +4951,8 @@
         "topic": "",
         "payload": "ON",
         "payloadType": "str",
-        "x": 110,
-        "y": 2180,
+        "x": 130,
+        "y": 2220,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -4947,8 +4981,8 @@
         "topic": "",
         "payload": "OFF",
         "payloadType": "str",
-        "x": 110,
-        "y": 2220,
+        "x": 130,
+        "y": 2260,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -4973,8 +5007,8 @@
         "topic": "",
         "payload": "DAY",
         "payloadType": "str",
-        "x": 110,
-        "y": 2260,
+        "x": 130,
+        "y": 2300,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -4999,8 +5033,8 @@
         "topic": "",
         "payload": "NIGHT",
         "payloadType": "str",
-        "x": 110,
-        "y": 2300,
+        "x": 130,
+        "y": 2340,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -5112,8 +5146,8 @@
         "payloadDefaultOffset": 0,
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
-        "x": 110,
-        "y": 2340,
+        "x": 130,
+        "y": 2380,
         "wires": [
             [
                 "3a8b059a72f7cdce",
@@ -5145,8 +5179,8 @@
         "links": [
             "5c01553b5435fa0a"
         ],
-        "x": 345,
-        "y": 2340,
+        "x": 365,
+        "y": 2380,
         "wires": [
             [
                 "cdb8955f52c79898"
@@ -5369,8 +5403,8 @@
         "payloadDefaultOffset": 0,
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
-        "x": 110,
-        "y": 2400,
+        "x": 130,
+        "y": 2440,
         "wires": [
             [
                 "6945deb0ca8c6b12"
@@ -5398,8 +5432,8 @@
         "max": "80",
         "step": "1",
         "className": "",
-        "x": 330,
-        "y": 2400,
+        "x": 350,
+        "y": 2440,
         "wires": [
             [
                 "cdb8955f52c79898"
@@ -5419,8 +5453,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 540,
-        "y": 2400,
+        "x": 560,
+        "y": 2440,
         "wires": [
             [
                 "b9f9373889ed3769",
@@ -5441,8 +5475,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 800,
-        "y": 2400,
+        "x": 820,
+        "y": 2440,
         "wires": [
             [
                 "4d7d2fc975c0bffa"
@@ -5464,8 +5498,8 @@
         "retentionPolicyV18Flux": "",
         "org": "organisation",
         "bucket": "bucket",
-        "x": 1050,
-        "y": 2400,
+        "x": 1070,
+        "y": 2440,
         "wires": []
     },
     {
@@ -5490,8 +5524,8 @@
         "topic": "SchlafzHumiON",
         "payload": "1",
         "payloadType": "num",
-        "x": 150,
-        "y": 2460,
+        "x": 170,
+        "y": 2500,
         "wires": [
             [
                 "359074cb91f0b627"
@@ -5511,8 +5545,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 390,
-        "y": 2460,
+        "x": 410,
+        "y": 2500,
         "wires": [
             [
                 "c003ab02fc04b33e"
@@ -5541,8 +5575,8 @@
         "topic": "ResetCounter",
         "payload": "1",
         "payloadType": "num",
-        "x": 140,
-        "y": 2500,
+        "x": 160,
+        "y": 2540,
         "wires": [
             [
                 "359074cb91f0b627"
@@ -5567,8 +5601,8 @@
         "drop": true,
         "allowrate": false,
         "outputs": 1,
-        "x": 780,
-        "y": 2460,
+        "x": 800,
+        "y": 2500,
         "wires": [
             [
                 "4d7d2fc975c0bffa"
@@ -5590,7 +5624,7 @@
         "rh": 0,
         "inputs": 0,
         "x": 100,
-        "y": 2660,
+        "y": 2760,
         "wires": [
             [
                 "936806ef9b079fa1",
@@ -5613,7 +5647,7 @@
         "statusVal": "",
         "statusType": "auto",
         "x": 300,
-        "y": 2600,
+        "y": 2700,
         "wires": []
     },
     {
@@ -5630,7 +5664,7 @@
         "finalize": "",
         "libs": [],
         "x": 320,
-        "y": 2660,
+        "y": 2760,
         "wires": [
             [
                 "07b3c0bb03bbd976"
@@ -5647,9 +5681,67 @@
         "haserroroutput": false,
         "outputs": 1,
         "x": 540,
-        "y": 2660,
+        "y": 2760,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "f708feb2895ccb02",
+        "type": "ui_button",
+        "z": "265d3756.5a1d68",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "group": "8e157408.1ce3a8",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reset Wohnz Luftbefeuchter",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "1",
+        "payloadType": "num",
+        "topic": "ResetCounter",
+        "topicType": "msg",
+        "x": 140,
+        "y": 2120,
+        "wires": [
+            [
+                "219c0a60e201da84"
+            ]
+        ]
+    },
+    {
+        "id": "a22d021ca9c10de6",
+        "type": "ui_button",
+        "z": "265d3756.5a1d68",
+        "g": "de3e2e3aac07c809",
+        "name": "",
+        "group": "8e157408.1ce3a8",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reset Schlafz Luftbefeuchter",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "1",
+        "payloadType": "str",
+        "topic": "ResetCounter",
+        "topicType": "msg",
+        "x": 160,
+        "y": 2580,
+        "wires": [
+            [
+                "359074cb91f0b627"
+            ]
         ]
     },
     {
@@ -5722,11 +5814,12 @@
         "rap": true,
         "rh": 0,
         "inputs": 0,
-        "x": 160,
+        "x": 140,
         "y": 280,
         "wires": [
             [
-                "3b94446adca5852b"
+                "3b94446adca5852b",
+                "f63261ab62c0256e"
             ]
         ]
     },
@@ -5763,7 +5856,8 @@
         "y": 280,
         "wires": [
             [
-                "eff3d9087fc6e2da"
+                "eff3d9087fc6e2da",
+                "d85a2e5e25931ae7"
             ]
         ]
     },
@@ -5808,7 +5902,8 @@
         "y": 280,
         "wires": [
             [
-                "afcd5d4ffedf15b1"
+                "afcd5d4ffedf15b1",
+                "bd08f80d795c95b4"
             ]
         ]
     },
@@ -5847,7 +5942,8 @@
         "y": 400,
         "wires": [
             [
-                "59abb635ab2fa476"
+                "59abb635ab2fa476",
+                "46b2421db8b556c4"
             ]
         ]
     },
@@ -5914,6 +6010,70 @@
         "wires": [
             []
         ]
+    },
+    {
+        "id": "f63261ab62c0256e",
+        "type": "debug",
+        "z": "faaf7464bec2d165",
+        "name": "debug 100",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 370,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "d85a2e5e25931ae7",
+        "type": "debug",
+        "z": "faaf7464bec2d165",
+        "name": "debug 101",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 630,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "bd08f80d795c95b4",
+        "type": "debug",
+        "z": "faaf7464bec2d165",
+        "name": "debug 102",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 890,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "46b2421db8b556c4",
+        "type": "debug",
+        "z": "faaf7464bec2d165",
+        "name": "debug 103",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 550,
+        "y": 460,
+        "wires": []
     },
     {
         "id": "c1e7e0f.1a2202",
@@ -14050,7 +14210,7 @@
         "z": "f9aa4d8908cf3153",
         "g": "0ac5cf038e9b4a0e",
         "name": "",
-        "topic": "ShellyPlug6/rpc",
+        "topic": "ShellyPlug10/rpc",
         "qos": "1",
         "retain": "false",
         "respTopic": "",
@@ -14059,7 +14219,7 @@
         "correl": "",
         "expiry": "",
         "broker": "19cf2a10.f9d4a6",
-        "x": 560,
+        "x": 570,
         "y": 300,
         "wires": []
     },
@@ -14400,7 +14560,9 @@
         "x": 130,
         "y": 300,
         "wires": [
-            [],
+            [
+                "37aac056560b1cc1"
+            ],
             []
         ]
     },
@@ -16004,6 +16166,91 @@
                 "0846174b77afdb8a"
             ]
         ]
+    },
+    {
+        "id": "7ced5463855ac4b4",
+        "type": "mqtt out",
+        "z": "f9aa4d8908cf3153",
+        "name": "",
+        "topic": "ShellyPlug6/rpc",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 1040,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "29e7b6098800ba2e",
+        "type": "inject",
+        "z": "f9aa4d8908cf3153",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"id\":1,\"src\":\"nodered\",\"method\":\"WiFi.GetStatus\"}",
+        "payloadType": "json",
+        "x": 850,
+        "y": 540,
+        "wires": [
+            [
+                "7ced5463855ac4b4"
+            ]
+        ]
+    },
+    {
+        "id": "fefbcb270a7f31f4",
+        "type": "mqtt in",
+        "z": "f9aa4d8908cf3153",
+        "name": "",
+        "topic": "nodered/rpc",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "19cf2a10.f9d4a6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 850,
+        "y": 620,
+        "wires": [
+            [
+                "a0013c5dfd8869b8"
+            ]
+        ]
+    },
+    {
+        "id": "a0013c5dfd8869b8",
+        "type": "debug",
+        "z": "f9aa4d8908cf3153",
+        "name": "debug 99",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1000,
+        "y": 620,
+        "wires": []
     },
     {
         "id": "932446c71fa5d2ea",
