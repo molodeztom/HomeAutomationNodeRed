@@ -25,7 +25,7 @@
         "id": "9963931.9232c7",
         "type": "tab",
         "label": "Power Measurement",
-        "disabled": false,
+        "disabled": true,
         "info": ""
     },
     {
@@ -220,9 +220,7 @@
             "4ac50b4bf245173f"
         ],
         "x": 34,
-        "y": 19,
-        "w": 1002,
-        "h": 582
+        "y": 19
     },
     {
         "id": "2f27dc68.9ff574",
@@ -241,9 +239,7 @@
             "64c76441.d5f36c"
         ],
         "x": 54,
-        "y": 759,
-        "w": 432,
-        "h": 142
+        "y": 759
     },
     {
         "id": "5c041b39.d836b4",
@@ -275,7 +271,9 @@
             "a30d9009.4e13b"
         ],
         "x": 54,
-        "y": -1
+        "y": -1,
+        "w": 1182,
+        "h": 502
     },
     {
         "id": "18ca9346.bdbedd",
@@ -319,7 +317,9 @@
             "61b9f71.7b9bb08"
         ],
         "x": 54,
-        "y": 516.5
+        "y": 516.5,
+        "w": 1652,
+        "h": 604.5
     },
     {
         "id": "73d12632.94b388",
@@ -340,9 +340,7 @@
             "541cf4bd.ec76dc"
         ],
         "x": 514,
-        "y": 759,
-        "w": 572,
-        "h": 182
+        "y": 759
     },
     {
         "id": "1b82c7fb.e55448",
@@ -365,9 +363,7 @@
             "89de660e.32b288"
         ],
         "x": 34,
-        "y": 299,
-        "w": 992,
-        "h": 162
+        "y": 299
     },
     {
         "id": "25c55a9c.73b9c6",
@@ -391,9 +387,7 @@
             "d5fc8000.9e0ab"
         ],
         "x": 34,
-        "y": 19,
-        "w": 752,
-        "h": 262
+        "y": 19
     },
     {
         "id": "b9a71c35.b8ccf",
@@ -415,9 +409,7 @@
             "ae0f7157.7d2e7"
         ],
         "x": 14,
-        "y": 759,
-        "w": 852,
-        "h": 162
+        "y": 759
     },
     {
         "id": "40936a6d.e4bc64",
@@ -437,9 +429,7 @@
             "e1622e38.47b46"
         ],
         "x": 14,
-        "y": 599,
-        "w": 712,
-        "h": 142
+        "y": 599
     },
     {
         "id": "3644af6d.d42f6",
@@ -473,9 +463,7 @@
             "1bd2faf182fb3f8a"
         ],
         "x": 14,
-        "y": 19,
-        "w": 772,
-        "h": 522
+        "y": 19
     },
     {
         "id": "5e94d88a.fb01e8",
@@ -498,9 +486,7 @@
             "5b9db628891c8ab5"
         ],
         "x": 14,
-        "y": 1519,
-        "w": 1072,
-        "h": 162
+        "y": 1519
     },
     {
         "id": "bec8f6bc.d0d348",
@@ -701,9 +687,7 @@
             "77d544823668d60d"
         ],
         "x": 34,
-        "y": 559,
-        "w": 1212,
-        "h": 422
+        "y": 559
     },
     {
         "id": "5d7bb23e.6c04ec",
@@ -736,9 +720,7 @@
             "bdbb365a.74cc18"
         ],
         "x": 44,
-        "y": 959,
-        "w": 852,
-        "h": 642
+        "y": 959
     },
     {
         "id": "48598788.77a428",
@@ -768,9 +750,7 @@
             "9450f1731fc4de3d"
         ],
         "x": 34,
-        "y": 979,
-        "w": 1212,
-        "h": 322
+        "y": 979
     },
     {
         "id": "40f7136f.c806bc",
@@ -824,9 +804,7 @@
             "54e47a03f8e6baba"
         ],
         "x": 14,
-        "y": 939,
-        "w": 892,
-        "h": 142
+        "y": 939
     },
     {
         "id": "492449f2a284d6d7",
@@ -851,9 +829,7 @@
             "5c01553b5435fa0a"
         ],
         "x": 14,
-        "y": 1099,
-        "w": 772,
-        "h": 262
+        "y": 1099
     },
     {
         "id": "ba622014ba4332d1",
@@ -871,9 +847,7 @@
             "28e6fe851aacfbc8"
         ],
         "x": 34,
-        "y": 19,
-        "w": 492,
-        "h": 202
+        "y": 19
     },
     {
         "id": "0ac5cf038e9b4a0e",
@@ -894,9 +868,7 @@
             "d8e0365a68890c54"
         ],
         "x": 34,
-        "y": 219,
-        "w": 652,
-        "h": 122
+        "y": 219
     },
     {
         "id": "32340ff2f48f54cf",
@@ -922,9 +894,7 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359,
-        "w": 672,
-        "h": 242
+        "y": 359
     },
     {
         "id": "4b345f34f7b4d8e1",
@@ -942,9 +912,7 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139,
-        "w": 572,
-        "h": 202
+        "y": 1139
     },
     {
         "id": "bc3df6523c98c42b",
@@ -976,9 +944,7 @@
             "f708feb2895ccb02"
         ],
         "x": -6,
-        "y": 1719,
-        "w": 1072,
-        "h": 442
+        "y": 1719
     },
     {
         "id": "de3e2e3aac07c809",
@@ -1008,12 +974,11 @@
             "359074cb91f0b627",
             "ef2887267666e30e",
             "c003ab02fc04b33e",
-            "a22d021ca9c10de6"
+            "a22d021ca9c10de6",
+            "b9240fac0df3187f"
         ],
         "x": 14,
-        "y": 2179,
-        "w": 1172,
-        "h": 442
+        "y": 2179
     },
     {
         "id": "f65918f1b4342953",
@@ -1069,9 +1034,7 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599,
-        "w": 652,
-        "h": 262
+        "y": 599
     },
     {
         "id": "61105c945b3dbdf6",
@@ -1101,9 +1064,7 @@
             "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 899,
-        "w": 792,
-        "h": 382
+        "y": 899
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1121,9 +1082,7 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 2659,
-        "w": 632,
-        "h": 142
+        "y": 2659
     },
     {
         "id": "bd34a3668ff55b36",
@@ -1148,9 +1107,7 @@
             "ca32242eb4379e7b"
         ],
         "x": 34,
-        "y": 1299,
-        "w": 732,
-        "h": 282
+        "y": 1299
     },
     {
         "id": "3677b0de8f5504e5",
@@ -1176,9 +1133,7 @@
             "fa56d9553cc0505f"
         ],
         "x": 34,
-        "y": 1319,
-        "w": 792,
-        "h": 342
+        "y": 1319
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -3916,7 +3871,7 @@
         "label": "Tom",
         "tooltip": "",
         "group": "5b512b5d.99aec4",
-        "order": 2,
+        "order": 3,
         "width": 0,
         "height": 0,
         "passthru": false,
@@ -4002,7 +3957,7 @@
         "label": "Schlafzi",
         "tooltip": "",
         "group": "5b512b5d.99aec4",
-        "order": 4,
+        "order": 5,
         "width": 0,
         "height": 0,
         "passthru": false,
@@ -4436,7 +4391,7 @@
         "label": "Wohnz Humi",
         "tooltip": "Luftfeuchtigkeit Wohnzimmer",
         "group": "5b512b5d.99aec4",
-        "order": 4,
+        "order": 6,
         "width": 0,
         "height": 0,
         "passthru": false,
@@ -5421,7 +5376,7 @@
         "label": "Schlafz Humi",
         "tooltip": "Luftfeuchtigkeit Schlafzimmer",
         "group": "5b512b5d.99aec4",
-        "order": 4,
+        "order": 7,
         "width": 0,
         "height": 0,
         "passthru": true,
@@ -5579,7 +5534,8 @@
         "y": 2540,
         "wires": [
             [
-                "359074cb91f0b627"
+                "359074cb91f0b627",
+                "b9240fac0df3187f"
             ]
         ]
     },
@@ -5692,8 +5648,8 @@
         "z": "265d3756.5a1d68",
         "g": "bc3df6523c98c42b",
         "name": "",
-        "group": "8e157408.1ce3a8",
-        "order": 6,
+        "group": "5b512b5d.99aec4",
+        "order": 8,
         "width": 0,
         "height": 0,
         "passthru": false,
@@ -5706,7 +5662,7 @@
         "payload": "1",
         "payloadType": "num",
         "topic": "ResetCounter",
-        "topicType": "msg",
+        "topicType": "str",
         "x": 140,
         "y": 2120,
         "wires": [
@@ -5721,8 +5677,8 @@
         "z": "265d3756.5a1d68",
         "g": "de3e2e3aac07c809",
         "name": "",
-        "group": "8e157408.1ce3a8",
-        "order": 7,
+        "group": "5b512b5d.99aec4",
+        "order": 9,
         "width": 0,
         "height": 0,
         "passthru": false,
@@ -5735,14 +5691,33 @@
         "payload": "1",
         "payloadType": "str",
         "topic": "ResetCounter",
-        "topicType": "msg",
+        "topicType": "str",
         "x": 160,
         "y": 2580,
         "wires": [
             [
-                "359074cb91f0b627"
+                "359074cb91f0b627",
+                "b9240fac0df3187f"
             ]
         ]
+    },
+    {
+        "id": "b9240fac0df3187f",
+        "type": "debug",
+        "z": "265d3756.5a1d68",
+        "g": "de3e2e3aac07c809",
+        "name": "debug 104",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 490,
+        "y": 2560,
+        "wires": []
     },
     {
         "id": "702d1083dcc2a424",
@@ -10928,7 +10903,7 @@
         "z": "7e5a345d.05161c",
         "g": "4cff6fb8.ecd81",
         "group": "8e157408.1ce3a8",
-        "order": 4,
+        "order": 5,
         "width": 0,
         "height": 0,
         "name": "",
@@ -11006,7 +10981,7 @@
         "z": "7e5a345d.05161c",
         "g": "4cff6fb8.ecd81",
         "group": "8e157408.1ce3a8",
-        "order": 5,
+        "order": 6,
         "width": 0,
         "height": 0,
         "name": "",
@@ -15783,7 +15758,7 @@
         "z": "f9aa4d8908cf3153",
         "g": "bd34a3668ff55b36",
         "name": "debug 96",
-        "active": false,
+        "active": true,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
@@ -15858,10 +15833,10 @@
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*",
-                    "dateStart": "2025-12-01",
-                    "dateEnd": "2026-01-25"
+                    "dateStart": "2026-11-11",
+                    "dateEnd": "2027-01-25"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:00<div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-01</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:00<div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>11-11</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
             },
             {
                 "index": 1,
@@ -15891,10 +15866,10 @@
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*",
-                    "dateStart": "2025-12-01",
-                    "dateEnd": "2026-01-25"
+                    "dateStart": "2026-11-12",
+                    "dateEnd": "2027-01-25"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>23:00</var><div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-01</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"OFF\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>23:00</var><div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>11-12</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"OFF\"</var></div></div>"
             }
         ],
         "payloadDefault": "OFF",
@@ -16955,7 +16930,7 @@
         "type": "function",
         "z": "8f72b5a612d88010",
         "name": "Quelle prüfen / Rufnummer verwerfen",
-        "func": "const peer = (msg.req.socket.remoteAddress || \"\").replace(/^::ffff:/, \"\");\nif (peer !== \"192.168.178.107\") {\n    msg.statusCode = 403;\n    msg.payload = \"\";\n    return [msg, null];\n}\nconst call = msg.payload;\nif (!call || typeof call !== \"object\" || Array.isArray(call)) {\n    msg.statusCode = 400;\n    msg.payload = \"\";\n    return [msg, null];\n}\nmsg.statusCode = 204;\nmsg.payload = \"\";\nreturn [msg, { payload: {\n    einstufung: call.assessment,\n    zeitpunkt: Number.isFinite(call.epoch_s) && call.epoch_s > 0 ? call.epoch_s : null,\n    dauerSekunden: Number.isFinite(call.duration_s) ? call.duration_s : null,\n    empfangeneFelder: Object.keys(call)\n} }];",
+        "func": "const peer = (msg.req.socket.remoteAddress || \"\").replace(/^::ffff:/, \"\");\nif (peer !== \"192.168.178.143\") {\n    msg.statusCode = 403;\n    msg.payload = \"\";\n    return [msg, null];\n}\nconst call = msg.payload;\nif (!call || typeof call !== \"object\" || Array.isArray(call)) {\n    msg.statusCode = 400;\n    msg.payload = \"\";\n    return [msg, null];\n}\nmsg.statusCode = 204;\nmsg.payload = \"\";\nreturn [msg, { payload: {\n    einstufung: call.assessment,\n    zeitpunkt: Number.isFinite(call.epoch_s) && call.epoch_s > 0 ? call.epoch_s : null,\n    dauerSekunden: Number.isFinite(call.duration_s) ? call.duration_s : null,\n    empfangeneFelder: Object.keys(call)\n} }];",
         "outputs": 2,
         "timeout": "",
         "noerr": 0,
@@ -19950,7 +19925,7 @@
         "label": "Zuhause",
         "tooltip": "",
         "group": "8e157408.1ce3a8",
-        "order": 3,
+        "order": 4,
         "width": 0,
         "height": 0,
         "passthru": true,
