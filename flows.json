@@ -9,9 +9,17 @@
     {
         "id": "265d3756.5a1d68",
         "type": "tab",
-        "label": "Homematic",
+        "label": "Homematic Heizung",
         "disabled": false,
         "info": ""
+    },
+    {
+        "id": "91664054ca0d678e",
+        "type": "tab",
+        "label": "Luftfeuchte",
+        "disabled": false,
+        "info": "",
+        "env": []
     },
     {
         "id": "faaf7464bec2d165",
@@ -409,7 +417,9 @@
             "ae0f7157.7d2e7"
         ],
         "x": 14,
-        "y": 759
+        "y": 759,
+        "w": 852,
+        "h": 162
     },
     {
         "id": "40936a6d.e4bc64",
@@ -429,7 +439,9 @@
             "e1622e38.47b46"
         ],
         "x": 14,
-        "y": 599
+        "y": 599,
+        "w": 712,
+        "h": 142
     },
     {
         "id": "3644af6d.d42f6",
@@ -463,7 +475,9 @@
             "1bd2faf182fb3f8a"
         ],
         "x": 14,
-        "y": 19
+        "y": 19,
+        "w": 772,
+        "h": 522
     },
     {
         "id": "5e94d88a.fb01e8",
@@ -486,7 +500,9 @@
             "5b9db628891c8ab5"
         ],
         "x": 14,
-        "y": 1519
+        "y": 1519,
+        "w": 1072,
+        "h": 162
     },
     {
         "id": "bec8f6bc.d0d348",
@@ -506,7 +522,9 @@
             "dfcc41b0.b3ad2"
         ],
         "x": 34,
-        "y": 59
+        "y": 59,
+        "w": 642,
+        "h": 142
     },
     {
         "id": "7ce4548d.b8ed0c",
@@ -527,7 +545,9 @@
             "77bd98f3.c0e8c8"
         ],
         "x": 54,
-        "y": 1659
+        "y": 1659,
+        "w": 852,
+        "h": 142
     },
     {
         "id": "4cff6fb8.ecd81",
@@ -566,7 +586,9 @@
             "59131d0b27cb4454"
         ],
         "x": 34,
-        "y": 219
+        "y": 219,
+        "w": 1132,
+        "h": 502
     },
     {
         "id": "6666fbc0.896914",
@@ -592,7 +614,9 @@
             "20e6409a.ffe67"
         ],
         "x": 44,
-        "y": 799
+        "y": 799,
+        "w": 962,
+        "h": 282
     },
     {
         "id": "3f11d194.8d04ee",
@@ -617,7 +641,9 @@
             "1f2409.3d5e7bf8"
         ],
         "x": 54,
-        "y": 1079
+        "y": 1079,
+        "w": 952,
+        "h": 262
     },
     {
         "id": "c87697c7.9b9e58",
@@ -643,7 +669,9 @@
             "3adbcc4a84edfcd0"
         ],
         "x": 54,
-        "y": 1419
+        "y": 1419,
+        "w": 952,
+        "h": 202
     },
     {
         "id": "d8d1de94.dfe9",
@@ -782,7 +810,9 @@
             "7a6e01ce32748004"
         ],
         "x": 54,
-        "y": 2239
+        "y": 2239,
+        "w": 1152,
+        "h": 362
     },
     {
         "id": "9632f8fb2bd4fa59",
@@ -804,7 +834,9 @@
             "54e47a03f8e6baba"
         ],
         "x": 14,
-        "y": 939
+        "y": 939,
+        "w": 892,
+        "h": 142
     },
     {
         "id": "492449f2a284d6d7",
@@ -829,7 +861,9 @@
             "5c01553b5435fa0a"
         ],
         "x": 14,
-        "y": 1099
+        "y": 1099,
+        "w": 772,
+        "h": 262
     },
     {
         "id": "ba622014ba4332d1",
@@ -915,72 +949,6 @@
         "y": 1139
     },
     {
-        "id": "bc3df6523c98c42b",
-        "type": "group",
-        "z": "265d3756.5a1d68",
-        "name": "Luftbefeuchter Wohnzimmer",
-        "style": {
-            "stroke": "#7fb7df",
-            "label": true,
-            "fill": "#bfdbef"
-        },
-        "nodes": [
-            "f79803a413570de7",
-            "1b7db04087fe86cc",
-            "d5599294c6dead65",
-            "888771d5bf10f2ab",
-            "a8369be11ebe74cf",
-            "96617e9bd5cb6c1a",
-            "811a782081f4dc3c",
-            "ba0eeb88b7307863",
-            "62ede9f4a383c58d",
-            "3efd33a2052e6525",
-            "219c0a60e201da84",
-            "1a94b389528b9aaf",
-            "ec6ca311df51353b",
-            "5bf0eb292dccd4db",
-            "5546a3e921f1ef52",
-            "dc12148c24f84fe9",
-            "f708feb2895ccb02"
-        ],
-        "x": -6,
-        "y": 1719
-    },
-    {
-        "id": "de3e2e3aac07c809",
-        "type": "group",
-        "z": "265d3756.5a1d68",
-        "name": "Luftbefeuchter Schlafzimmer",
-        "style": {
-            "stroke": "#3f93cf",
-            "fill": "#3f93cf",
-            "label": true
-        },
-        "nodes": [
-            "d24c2a889a0623b1",
-            "3a8b059a72f7cdce",
-            "47d6882d43086e7b",
-            "b52d2f3e354ce7e4",
-            "3ee4b32e43d0f544",
-            "3f88b754145efcb3",
-            "6b772c7790f8c758",
-            "63822450abd8c825",
-            "78a32c783a9b1402",
-            "6945deb0ca8c6b12",
-            "cdb8955f52c79898",
-            "b9f9373889ed3769",
-            "4d7d2fc975c0bffa",
-            "347e58777872f0ac",
-            "359074cb91f0b627",
-            "ef2887267666e30e",
-            "c003ab02fc04b33e",
-            "a22d021ca9c10de6",
-            "b9240fac0df3187f"
-        ],
-        "x": 14,
-        "y": 2179
-    },
-    {
         "id": "f65918f1b4342953",
         "type": "group",
         "z": "7e5a345d.05161c",
@@ -1010,7 +978,9 @@
             "a83aef368b05cde1"
         ],
         "x": 54,
-        "y": 1859
+        "y": 1859,
+        "w": 1092,
+        "h": 362
     },
     {
         "id": "6cbee2f8d8c21bd4",
@@ -1082,7 +1052,9 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 2659
+        "y": 1719,
+        "w": 632,
+        "h": 142
     },
     {
         "id": "bd34a3668ff55b36",
@@ -1134,6 +1106,107 @@
         ],
         "x": 34,
         "y": 1319
+    },
+    {
+        "id": "bc3df6523c98c42b",
+        "type": "group",
+        "z": "91664054ca0d678e",
+        "name": "Luftbefeuchter Wohnzimmer",
+        "style": {
+            "stroke": "#7fb7df",
+            "label": true,
+            "fill": "#bfdbef"
+        },
+        "nodes": [
+            "f79803a413570de7",
+            "1b7db04087fe86cc",
+            "d5599294c6dead65",
+            "888771d5bf10f2ab",
+            "a8369be11ebe74cf",
+            "96617e9bd5cb6c1a",
+            "811a782081f4dc3c",
+            "ba0eeb88b7307863",
+            "62ede9f4a383c58d",
+            "3efd33a2052e6525",
+            "219c0a60e201da84",
+            "1a94b389528b9aaf",
+            "ec6ca311df51353b",
+            "5bf0eb292dccd4db",
+            "5546a3e921f1ef52",
+            "dc12148c24f84fe9",
+            "f708feb2895ccb02",
+            "686e6c79fd2021ef",
+            "5f2e8f5c28f01832"
+        ],
+        "x": 14,
+        "y": 39,
+        "w": 1072,
+        "h": 442
+    },
+    {
+        "id": "de3e2e3aac07c809",
+        "type": "group",
+        "z": "91664054ca0d678e",
+        "name": "Luftbefeuchter Schlafzimmer",
+        "style": {
+            "stroke": "#3f93cf",
+            "fill": "#3f93cf",
+            "label": true
+        },
+        "nodes": [
+            "d24c2a889a0623b1",
+            "3a8b059a72f7cdce",
+            "47d6882d43086e7b",
+            "b52d2f3e354ce7e4",
+            "3ee4b32e43d0f544",
+            "3f88b754145efcb3",
+            "6b772c7790f8c758",
+            "63822450abd8c825",
+            "78a32c783a9b1402",
+            "6945deb0ca8c6b12",
+            "cdb8955f52c79898",
+            "b9f9373889ed3769",
+            "4d7d2fc975c0bffa",
+            "347e58777872f0ac",
+            "359074cb91f0b627",
+            "ef2887267666e30e",
+            "c003ab02fc04b33e",
+            "a22d021ca9c10de6",
+            "b9240fac0df3187f",
+            "9e09f0bb43d8e9b1",
+            "af63ff163884c9d1"
+        ],
+        "x": 34,
+        "y": 539,
+        "w": 1172,
+        "h": 562
+    },
+    {
+        "id": "64e76956dc73e23d",
+        "type": "group",
+        "z": "faaf7464bec2d165",
+        "name": "Überwachung CCU",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "65ef9839acec0d30",
+            "eff3d9087fc6e2da",
+            "afcd5d4ffedf15b1",
+            "3d940a55d342c12a",
+            "59abb635ab2fa476",
+            "572d8354e730ef1f",
+            "d98d42b5cf40fdfb",
+            "c3a435d861177eb2",
+            "b64ff3f3c20d4d48",
+            "bfc1007d15bdde75",
+            "6352f463cb941465",
+            "f1c033c4a7409949"
+        ],
+        "x": 14,
+        "y": 79,
+        "w": 1052,
+        "h": 422
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -3994,381 +4067,6 @@
         "wires": []
     },
     {
-        "id": "f79803a413570de7",
-        "type": "mqtt out",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "Wohnz Luftbefeuchter",
-        "topic": "ShellyPlug1/rpc",
-        "qos": "1",
-        "retain": "false",
-        "respTopic": "",
-        "contentType": "",
-        "userProps": "",
-        "correl": "",
-        "expiry": "",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 600,
-        "y": 1820,
-        "wires": []
-    },
-    {
-        "id": "1b7db04087fe86cc",
-        "type": "change",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "rules": [
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "ON",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":true}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "OFF",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "DAY",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,0],\"brightness\":100},\"off\":{\"rgb\":[100,0,0],\"brightness\":100}}}}}}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "NIGHT",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,100],\"brightness\":30},\"off\":{\"rgb\":[0,0,100],\"brightness\":30}}}}}}}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 360,
-        "y": 1820,
-        "wires": [
-            [
-                "f79803a413570de7"
-            ]
-        ]
-    },
-    {
-        "id": "d5599294c6dead65",
-        "type": "inject",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "NIGHT",
-        "payloadType": "str",
-        "x": 110,
-        "y": 1920,
-        "wires": [
-            [
-                "1b7db04087fe86cc"
-            ]
-        ]
-    },
-    {
-        "id": "888771d5bf10f2ab",
-        "type": "inject",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "DAY",
-        "payloadType": "str",
-        "x": 110,
-        "y": 1880,
-        "wires": [
-            [
-                "1b7db04087fe86cc"
-            ]
-        ]
-    },
-    {
-        "id": "a8369be11ebe74cf",
-        "type": "clock-timer",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "topic": "",
-        "addIdType": "none",
-        "addId": "",
-        "positionConfig": "9a5a8534.25d4d8",
-        "autoTrigger": true,
-        "autoTriggerTime": "60000",
-        "startDelayTime": 10000,
-        "contextStore": "",
-        "results": [
-            {
-                "p": "",
-                "pt": "msgTopic",
-                "v": "",
-                "vt": "topic"
-            },
-            {
-                "p": "",
-                "pt": "msgPayload",
-                "v": "",
-                "vt": "payload"
-            },
-            {
-                "p": "timeCtrl",
-                "pt": "msg",
-                "v": "",
-                "vt": "ctrlObj"
-            }
-        ],
-        "overwriteExpire": "",
-        "rules": [
-            {
-                "index": 0,
-                "name": "Weihnachststern ein",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "ON",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "pdsTime",
-                    "value": "sunsetStart",
-                    "operator": 1,
-                    "operatorText": "↧ from",
-                    "offsetType": "num",
-                    "offset": "-10",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>sunset start</var> - 00:10</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"ON\"</var></div></div>"
-            },
-            {
-                "index": 1,
-                "name": "",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "OFF",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "23:00",
-                    "operator": 1,
-                    "operatorText": "↧ from",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>23:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"OFF\"</var></div></div>"
-            }
-        ],
-        "payloadDefault": "OFF",
-        "payloadDefaultType": "str",
-        "payloadDefaultTimeFormat": 0,
-        "payloadDefaultOffset": 0,
-        "payloadDefaultOffsetType": "none",
-        "payloadDefaultOffsetMultiplier": 60000,
-        "x": 110,
-        "y": 1760,
-        "wires": [
-            [
-                "1b7db04087fe86cc",
-                "dc12148c24f84fe9"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "96617e9bd5cb6c1a",
-        "type": "clock-timer",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "Night Mode",
-        "topic": "",
-        "addIdType": "none",
-        "addId": "",
-        "positionConfig": "9a5a8534.25d4d8",
-        "autoTrigger": true,
-        "autoTriggerTime": "60000",
-        "startDelayTime": 10000,
-        "contextStore": "",
-        "results": [
-            {
-                "p": "",
-                "pt": "msgTopic",
-                "v": "",
-                "vt": "topic"
-            },
-            {
-                "p": "",
-                "pt": "msgPayload",
-                "v": "",
-                "vt": "payload"
-            },
-            {
-                "p": "timeCtrl",
-                "pt": "msg",
-                "v": "",
-                "vt": "ctrlObj"
-            }
-        ],
-        "overwriteExpire": "",
-        "rules": [
-            {
-                "index": 0,
-                "name": "Day",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "DAY",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "9:05",
-                    "operator": 1,
-                    "operatorText": "↧ from",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>9:05</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"DAY\"</var></div></div>"
-            },
-            {
-                "index": 1,
-                "name": "NIGHT",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "NIGHT",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "18:45",
-                    "operator": 1,
-                    "operatorText": "↧ from",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>18:45</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"NIGHT\"</var></div></div>",
-                "timeData": 0
-            }
-        ],
-        "payloadDefault": "NIGHT",
-        "payloadDefaultType": "str",
-        "payloadDefaultTimeFormat": 0,
-        "payloadDefaultOffset": 0,
-        "payloadDefaultOffsetType": "none",
-        "payloadDefaultOffsetMultiplier": 60000,
-        "x": 110,
-        "y": 1820,
-        "wires": [
-            [
-                "1b7db04087fe86cc"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "811a782081f4dc3c",
-        "type": "link in",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "Wohnz Luftbefeuchter",
-        "links": [
-            "1bd2faf182fb3f8a"
-        ],
-        "x": 55,
-        "y": 1960,
-        "wires": [
-            [
-                "62ede9f4a383c58d"
-            ]
-        ]
-    },
-    {
         "id": "1bd2faf182fb3f8a",
         "type": "link out",
         "z": "265d3756.5a1d68",
@@ -4381,203 +4079,6 @@
         "x": 535,
         "y": 100,
         "wires": []
-    },
-    {
-        "id": "ba0eeb88b7307863",
-        "type": "ui_slider",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "label": "Wohnz Humi",
-        "tooltip": "Luftfeuchtigkeit Wohnzimmer",
-        "group": "5b512b5d.99aec4",
-        "order": 6,
-        "width": 0,
-        "height": 0,
-        "passthru": false,
-        "outs": "end",
-        "topic": "Hom//Wohnz/iSetHumi",
-        "topicType": "str",
-        "min": "30",
-        "max": "70",
-        "step": "5",
-        "className": "",
-        "x": 190,
-        "y": 1960,
-        "wires": [
-            [
-                "62ede9f4a383c58d"
-            ]
-        ]
-    },
-    {
-        "id": "62ede9f4a383c58d",
-        "type": "function",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "Luftbefeuchter needed",
-        "func": "var topic=msg.topic;\nvar set = 0;\nvar act = 0;\nswitch(topic){\n    case \"Hom//Wohnz/iSetHumi\":\n        set = Number(msg.payload);\n        act = flow.get(\"iWohnzActHumi\", \"file\");\n        flow.set(\"iWohnzSetHumi\",set, \"file\");\n       break;\n        \n   case \"Hom/stat/Wohnz/iActHumi\":\n        act = Number(msg.payload.iActHumi);\n        set = flow.get(\"iWohnzSetHumi\", \"file\");\n        flow.set(\"iWohnzActHumi\",act, \"file\");\n       break;\n    }\n    msg.act = act;\n    msg.set = set;\n    if ((set <= act)|| ((global.get(\"BalkonOffen\", \"file\")) == \"true\")){ \n        flow.set(\"HumiStat\", \"OFF\", \"file\");\n        msg.payload= \"OFF\";    \n        node.status({fill:\"red\",shape:\"ring\",text: \"Off\"});      \n            }\n    else {\n        flow.set(\"HumiStat\", \"ON\", \"file\");\n        msg.payload = \"ON\";\n        node.status({fill:\"green\",shape:\"ring\",text: \"ON\"});  \n    }\n    return msg;",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 380,
-        "y": 1960,
-        "wires": [
-            [
-                "1b7db04087fe86cc",
-                "5546a3e921f1ef52"
-            ]
-        ]
-    },
-    {
-        "id": "3efd33a2052e6525",
-        "type": "inject",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "600",
-        "crontab": "",
-        "once": true,
-        "onceDelay": 0.1,
-        "topic": "WohnzHumiON",
-        "payload": "1",
-        "payloadType": "num",
-        "x": 150,
-        "y": 2040,
-        "wires": [
-            [
-                "219c0a60e201da84"
-            ]
-        ]
-    },
-    {
-        "id": "219c0a60e201da84",
-        "type": "function",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "Humi h counter",
-        "func": "var status = flow.get(\"HumiStat\",\"file\");\nvar humicount = flow.get(\"HumiCount\", \"file\");\nvar topic=msg.topic;\n\nswitch(topic){\n    case \"WohnzHumiON\":\n      if (status == \"ON\"){\n        humicount = humicount +1;\n        flow.set(\"HumiCount\", humicount, \"file\");\n        msg.mystatus = status;\n        msg.payload = {\n          iHumiStat: Number(humicount)\n          }\n        node.status({fill:\"green\",shape:\"ring\",text: status});\n        return msg;\n      }\n      else node.status({fill:\"red\",shape:\"ring\",text: status});\n      return;\n    case \"ResetCounter\":\n      \tflow.set(\"HumiCount\", 0, \"file\");\n         msg.payload = {\n          iHumiStat: Number(0)\n          }\n        node.status({fill:\"yellow\",shape:\"ring\",text: \"reset\"});\n        return msg;\n}\n      \n\n\n",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 360,
-        "y": 2020,
-        "wires": [
-            [
-                "5bf0eb292dccd4db"
-            ]
-        ]
-    },
-    {
-        "id": "1a94b389528b9aaf",
-        "type": "influxdb out",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "influxdb": "e3f4c3e8.b52ee",
-        "name": "Homematic Wohnzimmer",
-        "measurement": "Wohnz",
-        "precision": "",
-        "retentionPolicy": "two_month",
-        "database": "database",
-        "precisionV18FluxV20": "ms",
-        "retentionPolicyV18Flux": "",
-        "org": "organisation",
-        "bucket": "bucket",
-        "x": 930,
-        "y": 1960,
-        "wires": []
-    },
-    {
-        "id": "ec6ca311df51353b",
-        "type": "inject",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "ResetCounter",
-        "payload": "1",
-        "payloadType": "num",
-        "x": 140,
-        "y": 2080,
-        "wires": [
-            [
-                "219c0a60e201da84"
-            ]
-        ]
-    },
-    {
-        "id": "5bf0eb292dccd4db",
-        "type": "delay",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "pauseType": "rate",
-        "timeout": "5",
-        "timeoutUnits": "seconds",
-        "rate": "4",
-        "nbRateUnits": "1",
-        "rateUnits": "hour",
-        "randomFirst": "1",
-        "randomLast": "5",
-        "randomUnits": "seconds",
-        "drop": true,
-        "allowrate": false,
-        "outputs": 1,
-        "x": 640,
-        "y": 2020,
-        "wires": [
-            [
-                "1a94b389528b9aaf"
-            ]
-        ]
-    },
-    {
-        "id": "5546a3e921f1ef52",
-        "type": "function",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "Luftbefeuchter Status in DB",
-        "func": "var payload = msg.payload;\nif (payload == \"ON\")\n         msg.payload = {\n          bHumiON: 1\n          }\nelse\n msg.payload = {\n          bHumiON: 0\n          }\n\n\nreturn msg;",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 660,
-        "y": 1960,
-        "wires": [
-            [
-                "1a94b389528b9aaf"
-            ]
-        ]
     },
     {
         "id": "bec11c3a8731a1ef",
@@ -4792,9 +4293,672 @@
         ]
     },
     {
-        "id": "dc12148c24f84fe9",
+        "id": "5c01553b5435fa0a",
+        "type": "link out",
+        "z": "265d3756.5a1d68",
+        "g": "492449f2a284d6d7",
+        "name": "Schlafz Values",
+        "mode": "link",
+        "links": [
+            "63822450abd8c825"
+        ],
+        "x": 545,
+        "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "85420c4cf1a56911",
+        "type": "mqtt in",
+        "z": "265d3756.5a1d68",
+        "g": "dc25bf4967e950a5",
+        "name": "CCU Warn",
+        "topic": "Hom/stat/CCU/Warn/#",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "19cf2a10.f9d4a6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 100,
+        "y": 1820,
+        "wires": [
+            [
+                "936806ef9b079fa1",
+                "9938609afa841d09"
+            ]
+        ]
+    },
+    {
+        "id": "936806ef9b079fa1",
         "type": "debug",
         "z": "265d3756.5a1d68",
+        "g": "dc25bf4967e950a5",
+        "name": "debug 89",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 300,
+        "y": 1760,
+        "wires": []
+    },
+    {
+        "id": "9938609afa841d09",
+        "type": "function",
+        "z": "265d3756.5a1d68",
+        "g": "dc25bf4967e950a5",
+        "name": "Generate text",
+        "func": "\n// Erstellt ein neues msg-Objekt mit dem Original als payload\nvar text = `Gerät ${msg.payload.DeviceName}: Fehler: ${msg.payload.ErrorType}`;\nreturn { payload: { chatId: -4054485106, type: 'message', content: text } };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 1820,
+        "wires": [
+            [
+                "07b3c0bb03bbd976"
+            ]
+        ]
+    },
+    {
+        "id": "07b3c0bb03bbd976",
+        "type": "telegram sender",
+        "z": "265d3756.5a1d68",
+        "g": "dc25bf4967e950a5",
+        "name": "Telegram Send",
+        "bot": "79ccd59a.7479ec",
+        "haserroroutput": false,
+        "outputs": 1,
+        "x": 540,
+        "y": 1820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f79803a413570de7",
+        "type": "mqtt out",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Wohnz Luftbefeuchter",
+        "topic": "ShellyPlug1/rpc",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 620,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "1b7db04087fe86cc",
+        "type": "change",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "ON",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":true}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "OFF",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "DAY",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,0],\"brightness\":100},\"off\":{\"rgb\":[100,0,0],\"brightness\":100}}}}}}}",
+                "tot": "json"
+            },
+            {
+                "t": "change",
+                "p": "payload",
+                "pt": "msg",
+                "from": "NIGHT",
+                "fromt": "str",
+                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,100],\"brightness\":30},\"off\":{\"rgb\":[0,0,100],\"brightness\":30}}}}}}}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 140,
+        "wires": [
+            [
+                "f79803a413570de7"
+            ]
+        ]
+    },
+    {
+        "id": "d5599294c6dead65",
+        "type": "inject",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "NIGHT",
+        "payloadType": "str",
+        "x": 130,
+        "y": 240,
+        "wires": [
+            [
+                "1b7db04087fe86cc"
+            ]
+        ]
+    },
+    {
+        "id": "888771d5bf10f2ab",
+        "type": "inject",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "DAY",
+        "payloadType": "str",
+        "x": 130,
+        "y": 200,
+        "wires": [
+            [
+                "1b7db04087fe86cc"
+            ]
+        ]
+    },
+    {
+        "id": "a8369be11ebe74cf",
+        "type": "clock-timer",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "topic": "",
+        "addIdType": "none",
+        "addId": "",
+        "positionConfig": "9a5a8534.25d4d8",
+        "autoTrigger": true,
+        "autoTriggerTime": "60000",
+        "startDelayTime": 10000,
+        "contextStore": "",
+        "results": [
+            {
+                "p": "",
+                "pt": "msgTopic",
+                "v": "",
+                "vt": "topic"
+            },
+            {
+                "p": "",
+                "pt": "msgPayload",
+                "v": "",
+                "vt": "payload"
+            },
+            {
+                "p": "timeCtrl",
+                "pt": "msg",
+                "v": "",
+                "vt": "ctrlObj"
+            }
+        ],
+        "overwriteExpire": "",
+        "rules": [
+            {
+                "index": 0,
+                "name": "Weihnachststern ein",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "ON",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "pdsTime",
+                    "value": "sunsetStart",
+                    "operator": 1,
+                    "operatorText": "↧ from",
+                    "offsetType": "num",
+                    "offset": "-10",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>sunset start</var> - 00:10</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"ON\"</var></div></div>"
+            },
+            {
+                "index": 1,
+                "name": "",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "OFF",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "entered",
+                    "value": "23:00",
+                    "operator": 1,
+                    "operatorText": "↧ from",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>23:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"OFF\"</var></div></div>"
+            }
+        ],
+        "payloadDefault": "OFF",
+        "payloadDefaultType": "str",
+        "payloadDefaultTimeFormat": 0,
+        "payloadDefaultOffset": 0,
+        "payloadDefaultOffsetType": "none",
+        "payloadDefaultOffsetMultiplier": 60000,
+        "x": 130,
+        "y": 80,
+        "wires": [
+            [
+                "1b7db04087fe86cc",
+                "dc12148c24f84fe9"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "96617e9bd5cb6c1a",
+        "type": "clock-timer",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Night Mode",
+        "topic": "",
+        "addIdType": "none",
+        "addId": "",
+        "positionConfig": "9a5a8534.25d4d8",
+        "autoTrigger": true,
+        "autoTriggerTime": "60000",
+        "startDelayTime": 10000,
+        "contextStore": "",
+        "results": [
+            {
+                "p": "",
+                "pt": "msgTopic",
+                "v": "",
+                "vt": "topic"
+            },
+            {
+                "p": "",
+                "pt": "msgPayload",
+                "v": "",
+                "vt": "payload"
+            },
+            {
+                "p": "timeCtrl",
+                "pt": "msg",
+                "v": "",
+                "vt": "ctrlObj"
+            }
+        ],
+        "overwriteExpire": "",
+        "rules": [
+            {
+                "index": 0,
+                "name": "Day",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "DAY",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "entered",
+                    "value": "9:05",
+                    "operator": 1,
+                    "operatorText": "↧ from",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>9:05</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"DAY\"</var></div></div>"
+            },
+            {
+                "index": 1,
+                "name": "NIGHT",
+                "version": 3,
+                "enabled": true,
+                "isValid": true,
+                "conditions": [],
+                "payload": {
+                    "type": "str",
+                    "value": "NIGHT",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "format": ""
+                },
+                "topic": "",
+                "importance": 0,
+                "resetOverwrite": false,
+                "time": {
+                    "type": "entered",
+                    "value": "18:45",
+                    "operator": 1,
+                    "operatorText": "↧ from",
+                    "offsetType": "none",
+                    "offset": "1",
+                    "multiplier": 60000,
+                    "days": "*",
+                    "months": "*"
+                },
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>18:45</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"NIGHT\"</var></div></div>",
+                "timeData": 0
+            }
+        ],
+        "payloadDefault": "NIGHT",
+        "payloadDefaultType": "str",
+        "payloadDefaultTimeFormat": 0,
+        "payloadDefaultOffset": 0,
+        "payloadDefaultOffsetType": "none",
+        "payloadDefaultOffsetMultiplier": 60000,
+        "x": 130,
+        "y": 140,
+        "wires": [
+            [
+                "1b7db04087fe86cc"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "811a782081f4dc3c",
+        "type": "link in",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Wohnz Luftbefeuchter",
+        "links": [
+            "1bd2faf182fb3f8a"
+        ],
+        "x": 75,
+        "y": 280,
+        "wires": [
+            [
+                "62ede9f4a383c58d"
+            ]
+        ]
+    },
+    {
+        "id": "ba0eeb88b7307863",
+        "type": "ui_slider",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "label": "Wohnz Humi",
+        "tooltip": "Luftfeuchtigkeit Wohnzimmer",
+        "group": "5b512b5d.99aec4",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "end",
+        "topic": "Hom//Wohnz/iSetHumi",
+        "topicType": "str",
+        "min": "30",
+        "max": "70",
+        "step": "5",
+        "className": "",
+        "x": 210,
+        "y": 280,
+        "wires": [
+            [
+                "62ede9f4a383c58d"
+            ]
+        ]
+    },
+    {
+        "id": "62ede9f4a383c58d",
+        "type": "function",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Luftbefeuchter needed",
+        "func": "var topic=msg.topic;\nvar set = 0;\nvar act = 0;\nswitch(topic){\n    case \"Hom//Wohnz/iSetHumi\":\n        set = Number(msg.payload);\n        act = flow.get(\"iWohnzActHumi\", \"file\");\n        flow.set(\"iWohnzSetHumi\",set, \"file\");\n       break;\n        \n   case \"Hom/stat/Wohnz/iActHumi\":\n        act = Number(msg.payload.iActHumi);\n        set = flow.get(\"iWohnzSetHumi\", \"file\");\n        flow.set(\"iWohnzActHumi\",act, \"file\");\n       break;\n    }\n    msg.act = act;\n    msg.set = set;\n    if ((set <= act)|| ((global.get(\"BalkonOffen\", \"file\")) == \"true\")){ \n        flow.set(\"HumiStat\", \"OFF\", \"file\");\n        msg.payload= \"OFF\";    \n        node.status({fill:\"red\",shape:\"ring\",text: \"Off\"});      \n            }\n    else {\n        flow.set(\"HumiStat\", \"ON\", \"file\");\n        msg.payload = \"ON\";\n        node.status({fill:\"green\",shape:\"ring\",text: \"ON\"});  \n    }\n    return msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 280,
+        "wires": [
+            [
+                "1b7db04087fe86cc",
+                "5546a3e921f1ef52"
+            ]
+        ]
+    },
+    {
+        "id": "3efd33a2052e6525",
+        "type": "inject",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "600",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "WohnzHumiON",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 360,
+        "wires": [
+            [
+                "219c0a60e201da84"
+            ]
+        ]
+    },
+    {
+        "id": "219c0a60e201da84",
+        "type": "function",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Humi h counter",
+        "func": "var relay = flow.get(\"WohnzHumiRelayON\", \"file\");\nvar power = flow.get(\"WohnzHumiPower\", \"file\");\nvar topic = msg.topic;\n\nvar humicount = Number(flow.get(\"HumiCount\", \"file\"));\n\nif (!Number.isFinite(humicount)) {\n  humicount = 0;\n  flow.set(\"HumiCount\", 0, \"file\");\n}\n\nswitch (topic) {\n\n  case \"WohnzHumiON\":\n\n    if (typeof relay !== \"boolean\" ||\n      !Number.isFinite(power)) {\n\n      node.status({\n        fill: \"grey\",\n        shape: \"ring\",\n        text: \"Keine Messwerte\"\n      });\n\n    } else if (relay && power >= 2.0) {\n\n      humicount = humicount + 1;\n      flow.set(\"HumiCount\", humicount, \"file\");\n\n      msg.payload = {\n        iHumiStat: humicount\n      };\n\n      node.status({\n        fill: \"green\",\n        shape: \"ring\",\n        text: \"ON\"\n      });\n\n      return msg;\n\n    } else if (relay) {\n\n      node.status({\n        fill: \"yellow\",\n        shape: \"ring\",\n        text: \"Standby\"\n      });\n\n    } else {\n\n      node.status({\n        fill: \"red\",\n        shape: \"ring\",\n        text: \"OFF\"\n      });\n    }\n\n    return null;\n\n  case \"ResetCounter\":\n\n    flow.set(\"HumiCount\", 0, \"file\");\n\n    msg.payload = {\n      iHumiStat: 0\n    };\n\n    node.status({\n      fill: \"yellow\",\n      shape: \"ring\",\n      text: \"Reset\"\n    });\n\n    return msg;\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 340,
+        "wires": [
+            [
+                "5bf0eb292dccd4db"
+            ]
+        ]
+    },
+    {
+        "id": "1a94b389528b9aaf",
+        "type": "influxdb out",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "influxdb": "e3f4c3e8.b52ee",
+        "name": "Homematic Wohnzimmer",
+        "measurement": "Wohnz",
+        "precision": "",
+        "retentionPolicy": "two_month",
+        "database": "database",
+        "precisionV18FluxV20": "ms",
+        "retentionPolicyV18Flux": "",
+        "org": "organisation",
+        "bucket": "bucket",
+        "x": 950,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "ec6ca311df51353b",
+        "type": "inject",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "ResetCounter",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 160,
+        "y": 400,
+        "wires": [
+            [
+                "219c0a60e201da84"
+            ]
+        ]
+    },
+    {
+        "id": "5bf0eb292dccd4db",
+        "type": "delay",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "4",
+        "nbRateUnits": "1",
+        "rateUnits": "hour",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 660,
+        "y": 340,
+        "wires": [
+            [
+                "1a94b389528b9aaf"
+            ]
+        ]
+    },
+    {
+        "id": "5546a3e921f1ef52",
+        "type": "function",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Luftbefeuchter Status in DB",
+        "func": "var payload = msg.payload;\n\n// Sollzustand aus der Luftfeuchteregelung\nif (payload === \"ON\" || payload === \"OFF\") {\n    msg.payload = {\n        bHumiON: payload === \"ON\" ? 1 : 0\n    };\n    return msg;\n}\n\n// MQTT-Status gegebenenfalls dekodieren\nif (typeof payload === \"string\") {\n    try {\n        payload = JSON.parse(payload);\n    } catch (e) {\n        return null;\n    }\n}\n\n// Messwerte vom Shelly\nif (payload && typeof payload === \"object\") {\n\n    var fields = {};\n\n    if (typeof payload.apower === \"number\")\n        fields.fHumiPower = payload.apower;\n\n    if (typeof payload.current === \"number\")\n        fields.fHumiCurrent = payload.current;\n\n    if (typeof payload.voltage === \"number\")\n        fields.fHumiVoltage = payload.voltage;\n\n    if (typeof payload.output === \"boolean\") {\n        fields.bHumiRelayON = payload.output ? 1 : 0;\n\n        // Statusanzeige am Function-Node\n        var text = payload.output ? \"ON\" : \"OFF\";\n\n        if (typeof payload.apower === \"number\") {\n            text += \" | \" + payload.apower.toFixed(1) + \" W\";\n        }\n\n        node.status({\n            fill: payload.output ? \"green\" : \"red\",\n            shape: \"ring\",\n            text: text\n        });\n    }\n    if (typeof payload.output === \"boolean\") {\n        flow.set(\"WohnzHumiRelayON\", payload.output, \"file\");\n    }\n\n    if (typeof payload.apower === \"number\") {\n        flow.set(\"WohnzHumiPower\", payload.apower, \"file\");\n    }\n    if (Object.keys(fields).length === 0)\n        return null;\n\n    msg.payload = fields;\n    return msg;\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 680,
+        "y": 280,
+        "wires": [
+            [
+                "1a94b389528b9aaf"
+            ]
+        ]
+    },
+    {
+        "id": "dc12148c24f84fe9",
+        "type": "debug",
+        "z": "91664054ca0d678e",
         "g": "bc3df6523c98c42b",
         "name": "debug 69",
         "active": false,
@@ -4804,14 +4968,43 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 340,
-        "y": 1760,
+        "x": 360,
+        "y": 80,
         "wires": []
+    },
+    {
+        "id": "f708feb2895ccb02",
+        "type": "ui_button",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "",
+        "group": "5b512b5d.99aec4",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reset Wohnz Luftbefeuchter",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "1",
+        "payloadType": "num",
+        "topic": "ResetCounter",
+        "topicType": "str",
+        "x": 160,
+        "y": 440,
+        "wires": [
+            [
+                "219c0a60e201da84"
+            ]
+        ]
     },
     {
         "id": "d24c2a889a0623b1",
         "type": "mqtt out",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "Schlafz Luftbefeuchter",
         "topic": "ShellyPlug4/rpc",
@@ -4824,13 +5017,13 @@
         "expiry": "",
         "broker": "19cf2a10.f9d4a6",
         "x": 620,
-        "y": 2240,
+        "y": 600,
         "wires": []
     },
     {
         "id": "3a8b059a72f7cdce",
         "type": "change",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "rules": [
@@ -4877,7 +5070,7 @@
         "to": "",
         "reg": false,
         "x": 390,
-        "y": 2240,
+        "y": 600,
         "wires": [
             [
                 "d24c2a889a0623b1"
@@ -4887,7 +5080,7 @@
     {
         "id": "47d6882d43086e7b",
         "type": "inject",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "props": [
@@ -4907,7 +5100,7 @@
         "payload": "ON",
         "payloadType": "str",
         "x": 130,
-        "y": 2220,
+        "y": 580,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -4917,7 +5110,7 @@
     {
         "id": "b52d2f3e354ce7e4",
         "type": "inject",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "props": [
@@ -4937,7 +5130,7 @@
         "payload": "OFF",
         "payloadType": "str",
         "x": 130,
-        "y": 2260,
+        "y": 620,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -4947,7 +5140,7 @@
     {
         "id": "3ee4b32e43d0f544",
         "type": "inject",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "props": [
@@ -4963,7 +5156,7 @@
         "payload": "DAY",
         "payloadType": "str",
         "x": 130,
-        "y": 2300,
+        "y": 660,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -4973,7 +5166,7 @@
     {
         "id": "3f88b754145efcb3",
         "type": "inject",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "props": [
@@ -4989,7 +5182,7 @@
         "payload": "NIGHT",
         "payloadType": "str",
         "x": 130,
-        "y": 2340,
+        "y": 700,
         "wires": [
             [
                 "3a8b059a72f7cdce"
@@ -4999,7 +5192,7 @@
     {
         "id": "6b772c7790f8c758",
         "type": "clock-timer",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "Light Mode",
         "topic": "",
@@ -5102,7 +5295,7 @@
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
         "x": 130,
-        "y": 2380,
+        "y": 740,
         "wires": [
             [
                 "3a8b059a72f7cdce",
@@ -5112,30 +5305,16 @@
         ]
     },
     {
-        "id": "5c01553b5435fa0a",
-        "type": "link out",
-        "z": "265d3756.5a1d68",
-        "g": "492449f2a284d6d7",
-        "name": "Schlafz Values",
-        "mode": "link",
-        "links": [
-            "63822450abd8c825"
-        ],
-        "x": 545,
-        "y": 1180,
-        "wires": []
-    },
-    {
         "id": "63822450abd8c825",
         "type": "link in",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "Schlafz Values",
         "links": [
             "5c01553b5435fa0a"
         ],
-        "x": 365,
-        "y": 2380,
+        "x": 385,
+        "y": 720,
         "wires": [
             [
                 "cdb8955f52c79898"
@@ -5145,7 +5324,7 @@
     {
         "id": "78a32c783a9b1402",
         "type": "clock-timer",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "Humi Mode",
         "topic": "",
@@ -5359,7 +5538,7 @@
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
         "x": 130,
-        "y": 2440,
+        "y": 800,
         "wires": [
             [
                 "6945deb0ca8c6b12"
@@ -5370,7 +5549,7 @@
     {
         "id": "6945deb0ca8c6b12",
         "type": "ui_slider",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "label": "Schlafz Humi",
@@ -5388,7 +5567,7 @@
         "step": "1",
         "className": "",
         "x": 350,
-        "y": 2440,
+        "y": 840,
         "wires": [
             [
                 "cdb8955f52c79898"
@@ -5398,7 +5577,7 @@
     {
         "id": "cdb8955f52c79898",
         "type": "function",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "Luftbefeuchter needed",
         "func": "var topic=msg.topic;\nvar set = 0;\nvar act = 0;\nswitch(topic){\n    case \"Hom//Schlafz/iSetHumi\":\n        set = Number(msg.payload);\n        act = flow.get(\"iSchlafzActHumi\", \"file\");\n        flow.set(\"iSchlafzSetHumi\",set, \"file\");\n       break;\n        \n   case \"Hom/stat/Schlafz/iActHumi\":\n        act = Number(msg.payload.iActHumi);\n        set = flow.get(\"iSchlafzSetHumi\", \"file\");\n        flow.set(\"iSchlafzActHumi\",act, \"file\");\n       break;\n    \n    case \"NightMode\":\n        flow.set(\"iSchlafzHumiMode\", msg.payload, \"file\");\n        break;\n    }\n    msg.act = act;\n    msg.set = set;\n    if ((set <= act) || ((flow.get(\"iSchlafzHumiMode\") == \"NIGHT\"))){ \n        flow.set(\"SchlafzHumiStat\", \"OFF\", \"file\");\n        msg.payload= \"OFF\";    \n        node.status({fill:\"red\",shape:\"ring\",text: \"Off\"});      \n            }\n    else {\n        flow.set(\"SchlafzHumiStat\", \"ON\", \"file\");\n        msg.payload = \"ON\";\n        node.status({fill:\"green\",shape:\"ring\",text: \"ON\"});  \n    }\n    return msg;",
@@ -5408,8 +5587,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 560,
-        "y": 2440,
+        "x": 620,
+        "y": 800,
         "wires": [
             [
                 "b9f9373889ed3769",
@@ -5420,18 +5599,18 @@
     {
         "id": "b9f9373889ed3769",
         "type": "function",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "Luftbefeuchter Status in DB",
-        "func": "var payload = msg.payload;\nif (payload == \"ON\"){\n         msg.payload = {\n          bHumiON: 1\n          };\n         node.status({fill:\"green\",shape:\"ring\",text: \"ON\"});\n}\nelse\n{\n msg.payload = {\n          bHumiON: 0\n          };\n         node.status({fill:\"red\",shape:\"ring\",text: \"OFF\"});\n\n}\n\n\nreturn msg;",
+        "func": "var payload = msg.payload;\n\n// Sollzustand aus der Luftfeuchteregelung\nif (payload === \"ON\" || payload === \"OFF\") {\n    msg.payload = {\n        bHumiON: payload === \"ON\" ? 1 : 0\n    };\n    return msg;\n}\n\n// MQTT-Status gegebenenfalls dekodieren\nif (typeof payload === \"string\") {\n    try {\n        payload = JSON.parse(payload);\n    } catch (e) {\n        return null;\n    }\n}\n\n// Messwerte vom Shelly\nif (payload && typeof payload === \"object\") {\n\n    var fields = {};\n\n    if (typeof payload.apower === \"number\")\n        fields.fHumiPower = payload.apower;\n\n    if (typeof payload.current === \"number\")\n        fields.fHumiCurrent = payload.current;\n\n    if (typeof payload.voltage === \"number\")\n        fields.fHumiVoltage = payload.voltage;\n\n    if (typeof payload.output === \"boolean\") {\n        fields.bHumiRelayON = payload.output ? 1 : 0;\n\n        // Statusanzeige am Function-Node\n        var text = payload.output ? \"ON\" : \"OFF\";\n\n        if (typeof payload.apower === \"number\") {\n            text += \" | \" + payload.apower.toFixed(1) + \" W\";\n        }\n\n        node.status({\n            fill: payload.output ? \"green\" : \"red\",\n            shape: \"ring\",\n            text: text\n        });\n    }\n\n    if (Object.keys(fields).length === 0)\n        return null;\n\n    msg.payload = fields;\n    return msg;\n}\n\nreturn null;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 820,
-        "y": 2440,
+        "x": 900,
+        "y": 800,
         "wires": [
             [
                 "4d7d2fc975c0bffa"
@@ -5441,7 +5620,7 @@
     {
         "id": "4d7d2fc975c0bffa",
         "type": "influxdb out",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "influxdb": "e3f4c3e8.b52ee",
         "name": "HomeMatic Schlafz",
@@ -5453,14 +5632,14 @@
         "retentionPolicyV18Flux": "",
         "org": "organisation",
         "bucket": "bucket",
-        "x": 1070,
-        "y": 2440,
+        "x": 1090,
+        "y": 920,
         "wires": []
     },
     {
         "id": "347e58777872f0ac",
         "type": "inject",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "props": [
@@ -5479,8 +5658,8 @@
         "topic": "SchlafzHumiON",
         "payload": "1",
         "payloadType": "num",
-        "x": 170,
-        "y": 2500,
+        "x": 190,
+        "y": 980,
         "wires": [
             [
                 "359074cb91f0b627"
@@ -5490,18 +5669,18 @@
     {
         "id": "359074cb91f0b627",
         "type": "function",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "Schlafz Humi h counter",
-        "func": "var status = flow.get(\"SchlafzHumiStat\",\"file\");\nvar humicount = flow.get(\"SchlafzHumiCount\", \"file\");\nvar topic=msg.topic;\n\nswitch(topic){\n    case \"SchlafzHumiON\":\n      if (status == \"ON\"){\n        humicount = humicount +1;\n        flow.set(\"SchlafzHumiCount\", humicount, \"file\");\n        msg.mystatus = status;\n        msg.payload = {\n          iHumiStat: Number(humicount)\n          }\n        node.status({fill:\"green\",shape:\"ring\",text: status});\n        return msg;\n      }\n      else node.status({fill:\"red\",shape:\"ring\",text: status});\n      return;\n    case \"ResetCounter\":\n      \tflow.set(\"SchlafzHumiCount\", 0, \"file\");\n         msg.payload = {\n          iHumiStat: Number(0)\n          }\n        node.status({fill:\"yellow\",shape:\"ring\",text: \"reset\"});\n        return msg;\n}\n      \n\n\n",
+        "func": "var status = flow.get(\"SchlafzHumiStat\",\"file\");\nvar topic=msg.topic;\n\nvar humicount = Number(flow.get(\"SchlafzHumiCount\", \"file\"));\n\n\nif (!Number.isFinite(humicount)) {\n  humicount = 0;\n  flow.set(\"SchlafzHumiCount\", humicount, \"file\");\n}\n\n\n\nswitch(topic){\n    case \"SchlafzHumiON\":\n      if (status == \"ON\"){\n        humicount = humicount +1;\n        flow.set(\"SchlafzHumiCount\", humicount, \"file\");\n        msg.mystatus = status;\n        msg.payload = {\n          iHumiStat: Number(humicount)\n          }\n        node.status({fill:\"green\",shape:\"ring\",text: status});\n        return msg;\n      }\n      else node.status({fill:\"red\",shape:\"ring\",text: status});\n      return;\n    case \"ResetCounter\":\n      \tflow.set(\"SchlafzHumiCount\", 0, \"file\");\n         msg.payload = {\n          iHumiStat: Number(0)\n          }\n        node.status({fill:\"yellow\",shape:\"ring\",text: \"reset\"});\n        return msg;\n}\n      \n\n\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 410,
-        "y": 2500,
+        "x": 550,
+        "y": 980,
         "wires": [
             [
                 "c003ab02fc04b33e"
@@ -5511,7 +5690,7 @@
     {
         "id": "ef2887267666e30e",
         "type": "inject",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "props": [
@@ -5530,8 +5709,8 @@
         "topic": "ResetCounter",
         "payload": "1",
         "payloadType": "num",
-        "x": 160,
-        "y": 2540,
+        "x": 180,
+        "y": 1020,
         "wires": [
             [
                 "359074cb91f0b627",
@@ -5542,7 +5721,7 @@
     {
         "id": "c003ab02fc04b33e",
         "type": "delay",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "pauseType": "rate",
@@ -5557,8 +5736,8 @@
         "drop": true,
         "allowrate": false,
         "outputs": 1,
-        "x": 800,
-        "y": 2500,
+        "x": 820,
+        "y": 980,
         "wires": [
             [
                 "4d7d2fc975c0bffa"
@@ -5566,115 +5745,9 @@
         ]
     },
     {
-        "id": "85420c4cf1a56911",
-        "type": "mqtt in",
-        "z": "265d3756.5a1d68",
-        "g": "dc25bf4967e950a5",
-        "name": "CCU Warn",
-        "topic": "Hom/stat/CCU/Warn/#",
-        "qos": "0",
-        "datatype": "auto-detect",
-        "broker": "19cf2a10.f9d4a6",
-        "nl": false,
-        "rap": true,
-        "rh": 0,
-        "inputs": 0,
-        "x": 100,
-        "y": 2760,
-        "wires": [
-            [
-                "936806ef9b079fa1",
-                "9938609afa841d09"
-            ]
-        ]
-    },
-    {
-        "id": "936806ef9b079fa1",
-        "type": "debug",
-        "z": "265d3756.5a1d68",
-        "g": "dc25bf4967e950a5",
-        "name": "debug 89",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 300,
-        "y": 2700,
-        "wires": []
-    },
-    {
-        "id": "9938609afa841d09",
-        "type": "function",
-        "z": "265d3756.5a1d68",
-        "g": "dc25bf4967e950a5",
-        "name": "Generate text",
-        "func": "\n// Erstellt ein neues msg-Objekt mit dem Original als payload\nvar text = `Gerät ${msg.payload.DeviceName}: Fehler: ${msg.payload.ErrorType}`;\nreturn { payload: { chatId: -4054485106, type: 'message', content: text } };\n",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 320,
-        "y": 2760,
-        "wires": [
-            [
-                "07b3c0bb03bbd976"
-            ]
-        ]
-    },
-    {
-        "id": "07b3c0bb03bbd976",
-        "type": "telegram sender",
-        "z": "265d3756.5a1d68",
-        "g": "dc25bf4967e950a5",
-        "name": "Telegram Send",
-        "bot": "79ccd59a.7479ec",
-        "haserroroutput": false,
-        "outputs": 1,
-        "x": 540,
-        "y": 2760,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "f708feb2895ccb02",
-        "type": "ui_button",
-        "z": "265d3756.5a1d68",
-        "g": "bc3df6523c98c42b",
-        "name": "",
-        "group": "5b512b5d.99aec4",
-        "order": 8,
-        "width": 0,
-        "height": 0,
-        "passthru": false,
-        "label": "Reset Wohnz Luftbefeuchter",
-        "tooltip": "",
-        "color": "",
-        "bgcolor": "",
-        "className": "",
-        "icon": "",
-        "payload": "1",
-        "payloadType": "num",
-        "topic": "ResetCounter",
-        "topicType": "str",
-        "x": 140,
-        "y": 2120,
-        "wires": [
-            [
-                "219c0a60e201da84"
-            ]
-        ]
-    },
-    {
         "id": "a22d021ca9c10de6",
         "type": "ui_button",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "",
         "group": "5b512b5d.99aec4",
@@ -5692,8 +5765,8 @@
         "payloadType": "str",
         "topic": "ResetCounter",
         "topicType": "str",
-        "x": 160,
-        "y": 2580,
+        "x": 180,
+        "y": 1060,
         "wires": [
             [
                 "359074cb91f0b627",
@@ -5704,10 +5777,10 @@
     {
         "id": "b9240fac0df3187f",
         "type": "debug",
-        "z": "265d3756.5a1d68",
+        "z": "91664054ca0d678e",
         "g": "de3e2e3aac07c809",
         "name": "debug 104",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
@@ -5715,71 +5788,95 @@
         "targetType": "full",
         "statusVal": "",
         "statusType": "auto",
-        "x": 490,
-        "y": 2560,
+        "x": 530,
+        "y": 1040,
         "wires": []
     },
     {
-        "id": "702d1083dcc2a424",
+        "id": "686e6c79fd2021ef",
         "type": "mqtt in",
-        "z": "faaf7464bec2d165",
-        "name": "CCU Geräteliste",
-        "topic": "Hom/stat/CCU/DeviceList",
-        "qos": "1",
-        "datatype": "utf8",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Luftf. Wohnz. Status",
+        "topic": "ShellyPlug1/status/switch:0",
+        "qos": "0",
+        "datatype": "auto-detect",
         "broker": "19cf2a10.f9d4a6",
         "nl": false,
         "rap": true,
         "rh": 0,
         "inputs": 0,
-        "x": 120,
-        "y": 180,
+        "x": 410,
+        "y": 440,
         "wires": [
             [
-                "d7ed63df64cfd774"
+                "5f2e8f5c28f01832",
+                "5546a3e921f1ef52"
             ]
         ]
     },
     {
-        "id": "d7ed63df64cfd774",
-        "type": "function",
-        "z": "faaf7464bec2d165",
-        "name": "Geräteverzeichnis",
-        "func": "\n// Leeres Geräteverzeichnis erstellen\nvar devices = {};\n\n// String in einzelne Zeilen zerlegen\nvar lines = msg.payload.split(/\\r?\\n/);\n\n// Alle Zeilen durchlaufen\nfor (var line of lines) {\n\n    var parts = line.split(\";\");\n    var address = parts[0].trim();\n    var name = parts.slice(1).join(\";\").trim();\n\n    // Ungültige Einträge überspringen\n    if (!address || !name) {\n        continue;\n    }\n\n    devices[address] = name;\n}\n\n// Verzeichnis im Flow-Context speichern\nflow.set(\"HM_Devices\", devices);\n\n// Verzeichnis zur Kontrolle ausgeben\nmsg.payload = devices;\n\nreturn msg;\n\n",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 350,
-        "y": 180,
-        "wires": [
-            [
-                "170684b63e8fd311"
-            ]
-        ]
-    },
-    {
-        "id": "170684b63e8fd311",
+        "id": "5f2e8f5c28f01832",
         "type": "debug",
-        "z": "faaf7464bec2d165",
-        "name": "debug 97",
-        "active": true,
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "debug 105",
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 540,
-        "y": 180,
+        "x": 630,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "9e09f0bb43d8e9b1",
+        "type": "mqtt in",
+        "z": "91664054ca0d678e",
+        "g": "de3e2e3aac07c809",
+        "name": "Luftf. Schlafz. Status",
+        "topic": "ShellyPlug4/status/switch:0",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "19cf2a10.f9d4a6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 570,
+        "y": 920,
+        "wires": [
+            [
+                "af63ff163884c9d1",
+                "b9f9373889ed3769"
+            ]
+        ]
+    },
+    {
+        "id": "af63ff163884c9d1",
+        "type": "debug",
+        "z": "91664054ca0d678e",
+        "g": "de3e2e3aac07c809",
+        "name": "debug 106",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 830,
+        "y": 920,
         "wires": []
     },
     {
         "id": "65ef9839acec0d30",
         "type": "mqtt in",
         "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
         "name": "CCU Servicemeldungen",
         "topic": "Hom/stat/CCU/ServiceMessages",
         "qos": "1",
@@ -5793,71 +5890,8 @@
         "y": 280,
         "wires": [
             [
-                "3b94446adca5852b",
-                "f63261ab62c0256e"
-            ]
-        ]
-    },
-    {
-        "id": "169ba45953c23d9b",
-        "type": "debug",
-        "z": "faaf7464bec2d165",
-        "name": "debug 98",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "payload",
-        "targetType": "jsonata",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 780,
-        "y": 360,
-        "wires": []
-    },
-    {
-        "id": "3b94446adca5852b",
-        "type": "function",
-        "z": "faaf7464bec2d165",
-        "name": "Gerätenamen zuordnen",
-        "func": "\n// Gespeichertes Geräteverzeichnis laden\nvar devices = flow.get(\"HM_Devices\") || {};\n\n// Prüfen, ob ein Array empfangen wurde\nif (!Array.isArray(msg.payload)) {\n    node.warn(\"Ungültige Servicemeldungen\");\n    return null;\n}\n\n// Alle Störungen durchlaufen\nfor (var error of msg.payload) {\n\n    // Seriennummer vom Kanal trennen\n    var serial = error.Address.split(\":\")[0];\n\n    // Gerätenamen nachschlagen\n    error.DeviceName = devices[serial] || serial;\n}\n\nreturn msg;\n",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 410,
-        "y": 280,
-        "wires": [
-            [
-                "eff3d9087fc6e2da",
-                "d85a2e5e25931ae7"
-            ]
-        ]
-    },
-    {
-        "id": "18ae1c6df5c66686",
-        "type": "inject",
-        "z": "faaf7464bec2d165",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "[{\"Address\":\"KEQ0959736:0\",\"ErrorType\":\"UNREACH\",\"Value\":true}]",
-        "payloadType": "json",
-        "x": 130,
-        "y": 380,
-        "wires": [
-            [
-                "3b94446adca5852b"
+                "d98d42b5cf40fdfb",
+                "eff3d9087fc6e2da"
             ]
         ]
     },
@@ -5865,20 +5899,20 @@
         "id": "eff3d9087fc6e2da",
         "type": "function",
         "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
         "name": "Fehlerklassifizierung",
-        "func": "\n// Fehlerdefinitionen\n// Delay = Verzögerung in Minuten\n\nvar definitions = {\n    LOWBAT: {\n        text: \"Batterie schwach\",\n        delay: 0\n    },\n    LOW_BAT: {\n        text: \"Batterie schwach\",\n        delay: 0\n    },\n    UNREACH: {\n        text: \"Gerät nicht erreichbar\",\n        delay: 30\n    },\n    CONFIG_PENDING: {\n        text: \"Konfigurationsübertragung ausstehend\",\n        delay: 1440\n    },\n    SABOTAGE: {\n        text: \"Sabotagekontakt ausgelöst\",\n        delay: 0\n    },\n    ERROR: {\n        text: \"Gerätefehler\",\n        delay: 0\n    },\n    FAULT_REPORTING: {\n        text: \"Gerätestörung\",\n        delay: 0\n    }\n};\n\nvar errors = [];\n\nfor (var error of msg.payload) {\n\n    // Gespeicherte Kommunikationsfehler ignorieren\n    if (error.ErrorType === \"STICKY_UNREACH\") {\n        continue;\n    }\n\n    var definition = definitions[error.ErrorType];\n\n    if (definition) {\n        error.ErrorText = definition.text;\n        error.Delay = definition.delay;\n    } else {\n        error.ErrorText = \"Unbekannte Störung: \"\n            + error.ErrorType;\n        error.Delay = 0;\n    }\n\n    errors.push(error);\n}\n\nmsg.payload = errors;\n\nreturn msg;\n",
+        "func": "if (!Array.isArray(msg.payload)) {\n    return null;\n}\n\n// Verzögerungen in Minuten\nvar delays = {\n    UNREACH: 30,\n    COMMUNICATION_ERROR: 30,\n    COMMUNICATION_REPORTING: 30,\n    CONFIG_PENDING: 1440\n};\n\nvar errors = [];\n\nfor (var error of msg.payload) {\n\n    if (error.ErrorType === \"STICKY_UNREACH\") {\n        continue;\n    }\n\n    var code = error.ErrorCode || error.ErrorType;\n\n    error.ErrorText = code;\n\n    error.Delay = delays[code] !== undefined\n        ? delays[code]\n        : 0;\n\n    errors.push(error);\n}\n\nmsg.payload = errors;\nvar delayed = errors.filter(e => e.Delay > 0).length;\n\nnode.status({\n    fill: errors.length > 0 ? \"yellow\" : \"green\",\n    shape: \"dot\",\n    text: errors.length + \" Störungen | \" +\n        delayed + \" verzögert | \" +\n        new Date().toLocaleTimeString(\"de-DE\")\n});\n\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 660,
+        "x": 400,
         "y": 280,
         "wires": [
             [
-                "afcd5d4ffedf15b1",
-                "bd08f80d795c95b4"
+                "afcd5d4ffedf15b1"
             ]
         ]
     },
@@ -5886,15 +5920,16 @@
         "id": "afcd5d4ffedf15b1",
         "type": "function",
         "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
         "name": "Zustandsüberwachung",
-        "func": "\n// Nur gültige Fehlerlisten verarbeiten\nif (!Array.isArray(msg.payload)) {\n    return null;\n}\n\n// Bisherige Fehlerzustände laden\nvar states = context.get(\"states\") || {};\n\n// Aktuelle Uhrzeit in Millisekunden\nvar now = Date.now();\n\n// Listen für aktuelle Fehler und Meldungen\nvar active = {};\nvar notifications = [];\n\n// Aktuelle Fehler durchlaufen\nfor (var error of msg.payload) {\n\n    // Eindeutigen Schlüssel bilden\n    var key = error.Address + \"/\" + error.ErrorType;\n\n    active[key] = true;\n\n    // Neu aufgetretenen Fehler speichern\n    if (!states[key]) {\n        states[key] = {\n            firstSeen: now,\n            notified: false,\n            error: error\n        };\n    }\n\n    var state = states[key];\n    state.error = error;\n\n    // Dauer der Störung in Minuten\n    var duration = (now - state.firstSeen) / 60000;\n\n    // Prüfen, ob eine Meldung notwendig ist\n    if (!state.notified && duration >= error.Delay) {\n\n        notifications.push({\n            Status: \"ERROR\",\n            DeviceName: error.DeviceName,\n            Address: error.Address,\n            ErrorType: error.ErrorType,\n            ErrorText: error.ErrorText,\n            Value: error.Value,\n            Duration: Math.floor(duration)\n        });\n\n        state.notified = true;\n    }\n}\n\n// Prüfen, welche Störungen behoben wurden\nfor (var key of Object.keys(states)) {\n\n    if (!active[key]) {\n\n        var state = states[key];\n\n        // Entwarnung nur bei zuvor gemeldeten Fehlern\n        if (state.notified) {\n            notifications.push({\n                Status: \"OK\",\n                DeviceName: state.error.DeviceName,\n                Address: state.error.Address,\n                ErrorType: state.error.ErrorType,\n                ErrorText: state.error.ErrorText,\n                Duration: Math.floor(\n                    (now - state.firstSeen) / 60000\n                )\n            });\n        }\n\n        // Behobenen Fehler aus Speicher entfernen\n        delete states[key];\n    }\n}\n\n// Fehlerzustände für nächste Abfrage speichern\ncontext.set(\"states\", states);\n\n// Nur neue Meldungen weitergeben\nif (notifications.length === 0) {\n    return null;\n}\n\nmsg.payload = notifications;\n\nreturn msg;\n",
+        "func": "\n// Nur gültige Fehlerlisten verarbeiten\nif (!Array.isArray(msg.payload)) {\n    return null;\n}\n\n// Bisherige Fehlerzustände laden\nvar states = context.get(\"states\") || {};\n\n// Aktuelle Uhrzeit in Millisekunden\nvar now = Date.now();\n\n// Listen für aktuelle Fehler und Meldungen\nvar active = {};\nvar notifications = [];\n\n// Aktuelle Fehler durchlaufen\nfor (var error of msg.payload) {\n\n    // Eindeutigen Schlüssel bilden\n    var key = error.Address + \"/\" + error.ErrorType;\n\n    active[key] = true;\n\n    // Neu aufgetretenen Fehler speichern\n    if (!states[key]) {\n        states[key] = {\n            firstSeen: now,\n            notified: false,\n            error: error\n        };\n    }\n\n    var state = states[key];\n    state.error = error;\n\n    // Dauer der Störung in Minuten\n    var duration = (now - state.firstSeen) / 60000;\n\n    // Prüfen, ob eine Meldung notwendig ist\n    if (!state.notified && duration >= error.Delay) {\n\n        notifications.push({\n            Status: \"ERROR\",\n            DeviceName: error.DeviceName,\n            Address: error.Address,\n            ErrorType: error.ErrorType,\n            ErrorText: error.ErrorText,\n            Value: error.Value,\n            Duration: Math.floor(duration)\n        });\n\n        state.notified = true;\n    }\n}\n\n// Prüfen, welche Störungen behoben wurden\nfor (var key of Object.keys(states)) {\n\n    if (!active[key]) {\n\n        var state = states[key];\n\n        // Entwarnung nur bei zuvor gemeldeten Fehlern\n        if (state.notified) {\n            notifications.push({\n                Status: \"OK\",\n                DeviceName: state.error.DeviceName,\n                Address: state.error.Address,\n                ErrorType: state.error.ErrorType,\n                ErrorText: state.error.ErrorText,\n                Duration: Math.floor(\n                    (now - state.firstSeen) / 60000\n                )\n            });\n        }\n\n        // Behobenen Fehler aus Speicher entfernen\n        delete states[key];\n    }\n}\n\n// Fehlerzustände für nächste Abfrage speichern\ncontext.set(\"states\", states);\nvar allStates = Object.values(states);\n\nvar waiting = allStates.filter(s => !s.notified).length;\nvar reported = allStates.filter(s => s.notified).length;\n\nnode.status({\n    fill: reported > 0 ? \"red\" :\n        waiting > 0 ? \"yellow\" : \"green\",\n    shape: \"dot\",\n    text: waiting + \" wartend | \" +\n        reported + \" gemeldet | \" +\n        new Date().toLocaleTimeString(\"de-DE\")\n});\n// Nur neue Meldungen weitergeben\nif (notifications.length === 0) {\n    return null;\n}\n\nmsg.payload = notifications;\n\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 920,
+        "x": 680,
         "y": 280,
         "wires": [
             [
@@ -5906,6 +5941,7 @@
         "id": "3d940a55d342c12a",
         "type": "split",
         "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
         "name": "",
         "splt": "\\n",
         "spltType": "str",
@@ -5914,11 +5950,10 @@
         "stream": false,
         "addname": "",
         "x": 370,
-        "y": 400,
+        "y": 360,
         "wires": [
             [
-                "59abb635ab2fa476",
-                "46b2421db8b556c4"
+                "59abb635ab2fa476"
             ]
         ]
     },
@@ -5926,28 +5961,159 @@
         "id": "59abb635ab2fa476",
         "type": "function",
         "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
         "name": "Telegram Nachricht",
-        "func": "\nvar error = msg.payload;\nvar text = \"\";\n\nif (error.Status === \"ERROR\") {\n\n    text = \"⚠️ Homematic Störung\\n\\n\";\n    text += \"Gerät: \" + error.DeviceName + \"\\n\";\n    text += \"Fehler: \" + error.ErrorText + \"\\n\";\n\n    text += \"Fehlertyp: \" + error.ErrorType + \"\\n\";\n    text += \"Fehlerwert: \" + error.Value + \"\\n\";\n\n    if (error.Duration > 0) {\n        text += \"Dauer: \" + error.Duration + \" Minuten\\n\";\n    }\n\n} else if (error.Status === \"OK\") {\n\n    text = \"✅ Homematic Entwarnung\\n\\n\";\n    text += \"Gerät: \" + error.DeviceName + \"\\n\";\n    text += \"Behoben: \" + error.ErrorText + \"\\n\";\n    text += \"Dauer: \" + error.Duration + \" Minuten\\n\";\n\n} else {\n    return null;\n}\n\nmsg.payload = {\n    chatId: -4054485106,\n    type: \"message\",\n    content: text\n};\n\nreturn msg;\n",
+        "func": "\nvar error = msg.payload;\nvar text = \"\";\n\nif (error.Status === \"ERROR\") {\n\n    text = \"⚠️ Homematic Störung\\n\\n\";\n    text += \"Gerät: \" + error.DeviceName + \"\\n\";\n    text += \"Fehler: \" + error.ErrorText + \"\\n\";\n\n    text += \"Fehlertyp: \" + error.ErrorType + \"\\n\";\n    text += \"Fehlerwert: \" + error.Value + \"\\n\";\n\n    if (error.Duration > 0) {\n        text += \"Dauer: \" + error.Duration + \" Minuten\\n\";\n    }\n\n} else if (error.Status === \"OK\") {\n\n    text = \"✅ Homematic Entwarnung\\n\\n\";\n    text += \"Gerät: \" + error.DeviceName + \"\\n\";\n    text += \"Behoben: \" + error.ErrorText + \"\\n\";\n    text += \"Dauer: \" + error.Duration + \" Minuten\\n\";\n\n} else {\n    return null;\n}\n\nmsg.payload = {\n    chatId: -4054485106,\n    type: \"message\",\n    content: text\n};\n\nnode.status({\n    fill: error.Status === \"ERROR\" ? \"red\" : \"blue\",\n    shape: \"dot\",\n    text: (error.Status === \"ERROR\"\n        ? \"Warnung: \"\n        : \"Entwarnung: \") +\n        error.DeviceName + \" | \" +\n        new Date().toLocaleTimeString(\"de-DE\")\n});\n\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 570,
-        "y": 400,
+        "x": 670,
+        "y": 360,
         "wires": [
             [
-                "169ba45953c23d9b",
                 "572d8354e730ef1f"
             ]
         ]
     },
     {
-        "id": "d9dea7e8e07d3d9f",
+        "id": "572d8354e730ef1f",
+        "type": "telegram sender",
+        "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
+        "name": "Telegram Send",
+        "bot": "79ccd59a.7479ec",
+        "haserroroutput": false,
+        "outputs": 1,
+        "x": 960,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d98d42b5cf40fdfb",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
+        "name": "Heartbeat empfangen",
+        "func": "// Nur gültige Servicemeldungslisten berücksichtigen\nif (!Array.isArray(msg.payload)) {\n    return null;\n}\n\nflow.set(\"CCU_LastHeartbeat\", Date.now());\n\nmsg.topic = \"heartbeat\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 400,
+        "wires": [
+            [
+                "b64ff3f3c20d4d48"
+            ]
+        ]
+    },
+    {
+        "id": "c3a435d861177eb2",
         "type": "inject",
         "z": "faaf7464bec2d165",
-        "name": "leer",
+        "g": "64e76956dc73e23d",
+        "name": "Heartbeat prüfen",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "check",
+        "payload": "",
+        "payloadType": "date",
+        "x": 410,
+        "y": 460,
+        "wires": [
+            [
+                "b64ff3f3c20d4d48"
+            ]
+        ]
+    },
+    {
+        "id": "b64ff3f3c20d4d48",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
+        "name": "Heartbeat überwachen",
+        "func": "const timeout = 15 * 60 * 1000;\nconst now = Date.now();\n\nlet last = flow.get(\"CCU_LastHeartbeat\");\nlet start = context.get(\"start\") || now;\nlet alarm = context.get(\"alarm\") || false;\n\ncontext.set(\"start\", start);\n\nlet duration = now - (last || start);\nlet minutes = Math.floor(duration / 60000);\n\nlet text = \"\";\n\n// Ausfall erkennen\nif (duration >= timeout && !alarm) {\n\n    context.set(\"alarm\", true);\n\n    text = \"⚠️ RaspberryMatic nicht erreichbar\\n\\n\";\n    text += \"Seit \" + minutes + \" Minuten \";\n    text += \"keine Servicemeldungsdaten empfangen.\";\n\n}\n\n// Wiederherstellung erkennen\nelse if (msg.topic === \"heartbeat\" && alarm) {\n\n    context.set(\"alarm\", false);\n\n    text = \"✅ RaspberryMatic Entwarnung\\n\\n\";\n    text += \"Servicemeldungsdaten werden wieder empfangen.\";\n\n}\n\n// Status unter dem Node anzeigen\nif (context.get(\"alarm\")) {\n    node.status({\n        fill: \"red\",\n        shape: \"dot\",\n        text: \"Keine Daten seit \" + minutes + \" Min.\"\n    });\n} else {\n    node.status({\n        fill: last ? \"green\" : \"yellow\",\n        shape: \"dot\",\n        text: last\n            ? \"Letzter Empfang vor \" + minutes + \" Min.\"\n            : \"Warte auf erste Nachricht\"\n    });\n}\n\n// Nur bei Zustandswechsel Telegram senden\nif (text === \"\") {\n    return null;\n}\n\nmsg.payload = {\n    chatId: -4054485106,\n    type: \"message\",\n    content: text\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 680,
+        "y": 400,
+        "wires": [
+            [
+                "572d8354e730ef1f"
+            ]
+        ]
+    },
+    {
+        "id": "bfc1007d15bdde75",
+        "type": "mqtt in",
+        "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
+        "name": "CCU Alarmmeldungen",
+        "topic": "Hom/stat/CCU/AlarmMessages",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "19cf2a10.f9d4a6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 200,
+        "wires": [
+            [
+                "6352f463cb941465"
+            ]
+        ]
+    },
+    {
+        "id": "6352f463cb941465",
+        "type": "function",
+        "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
+        "name": "Alarmüberwachung",
+        "func": "if (!Array.isArray(msg.payload) || msg.payload.length === 0) {\n    return null;\n}\n\nvar states = context.get(\"alarmStates\") || {};\nvar notifications = [];\n\nfor (var alarm of msg.payload) {\n\n    if (!alarm.Name || !Number.isInteger(alarm.AlCounter)) {\n        continue;\n    }\n\n    var previous = states[alarm.Name];\n\n    // Neue Alarmauslösung erkennen\n    var newAlarm = previous && (\n        alarm.AlCounter > previous.AlCounter ||\n        (alarm.Value === true && previous.Value !== true)\n    );\n\n    // Bereits aktiven Alarm beim ersten Empfang melden\n    if (!previous && alarm.Value === true) {\n        newAlarm = true;\n    }\n\n    if (newAlarm) {\n        notifications.push(\n            \"⚠️ \" + alarm.Name + \"\\n\" +\n            alarm.Description + \"\\n\" +\n            \"Alarmzähler: \" + alarm.AlCounter\n        );\n    }\n\n    // Aktuellen Zustand speichern\n    states[alarm.Name] = {\n        AlCounter: alarm.AlCounter,\n        AlState: alarm.AlState,\n        Value: alarm.Value\n    };\n}\n\ncontext.set(\"alarmStates\", states);\n\n// Statusanzeige\nvar active = msg.payload.filter(\n    a => a.Value === true\n).length;\n\nnode.status({\n    fill: active > 0 ? \"red\" : \"green\",\n    shape: \"dot\",\n    text: msg.payload.length + \" überwacht | \" +\n        active + \" aktiv | \" +\n        new Date().toLocaleTimeString(\"de-DE\")\n});\n\n// Nur neue Alarme melden\nif (notifications.length === 0) {\n    return null;\n}\n\nmsg.payload = {\n    chatId: -4054485106,\n    type: \"message\",\n    content: \"⚠️ RaspberryMatic Systemalarm\\n\\n\" +\n        notifications.join(\"\\n\\n\")\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 670,
+        "y": 200,
+        "wires": [
+            [
+                "572d8354e730ef1f"
+            ]
+        ]
+    },
+    {
+        "id": "f1c033c4a7409949",
+        "type": "inject",
+        "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
+        "name": "Test Watchdog Alarm",
         "props": [
             {
                 "p": "payload"
@@ -5962,93 +6128,15 @@
         "once": false,
         "onceDelay": 0.1,
         "topic": "",
-        "payload": "[]",
+        "payload": "[{\"Name\":\"WatchDog: eth0-down\",\"Value\":true,\"AlState\":1,\"AlCounter\":2,\"Description\":\"eth0 interface: link down (TEST)\"}]",
         "payloadType": "json",
-        "x": 110,
-        "y": 460,
+        "x": 160,
+        "y": 120,
         "wires": [
             [
-                "3b94446adca5852b"
+                "6352f463cb941465"
             ]
         ]
-    },
-    {
-        "id": "572d8354e730ef1f",
-        "type": "telegram sender",
-        "z": "faaf7464bec2d165",
-        "name": "Telegram Send",
-        "bot": "79ccd59a.7479ec",
-        "haserroroutput": false,
-        "outputs": 1,
-        "x": 800,
-        "y": 420,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "f63261ab62c0256e",
-        "type": "debug",
-        "z": "faaf7464bec2d165",
-        "name": "debug 100",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 370,
-        "y": 240,
-        "wires": []
-    },
-    {
-        "id": "d85a2e5e25931ae7",
-        "type": "debug",
-        "z": "faaf7464bec2d165",
-        "name": "debug 101",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 630,
-        "y": 240,
-        "wires": []
-    },
-    {
-        "id": "bd08f80d795c95b4",
-        "type": "debug",
-        "z": "faaf7464bec2d165",
-        "name": "debug 102",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 890,
-        "y": 240,
-        "wires": []
-    },
-    {
-        "id": "46b2421db8b556c4",
-        "type": "debug",
-        "z": "faaf7464bec2d165",
-        "name": "debug 103",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 550,
-        "y": 460,
-        "wires": []
     },
     {
         "id": "c1e7e0f.1a2202",
@@ -15758,7 +15846,7 @@
         "z": "f9aa4d8908cf3153",
         "g": "bd34a3668ff55b36",
         "name": "debug 96",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
