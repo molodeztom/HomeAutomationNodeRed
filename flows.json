@@ -417,9 +417,7 @@
             "ae0f7157.7d2e7"
         ],
         "x": 14,
-        "y": 759,
-        "w": 852,
-        "h": 162
+        "y": 759
     },
     {
         "id": "40936a6d.e4bc64",
@@ -439,9 +437,7 @@
             "e1622e38.47b46"
         ],
         "x": 14,
-        "y": 599,
-        "w": 712,
-        "h": 142
+        "y": 599
     },
     {
         "id": "3644af6d.d42f6",
@@ -475,9 +471,7 @@
             "1bd2faf182fb3f8a"
         ],
         "x": 14,
-        "y": 19,
-        "w": 772,
-        "h": 522
+        "y": 19
     },
     {
         "id": "5e94d88a.fb01e8",
@@ -500,9 +494,7 @@
             "5b9db628891c8ab5"
         ],
         "x": 14,
-        "y": 1519,
-        "w": 1072,
-        "h": 162
+        "y": 1519
     },
     {
         "id": "bec8f6bc.d0d348",
@@ -522,9 +514,7 @@
             "dfcc41b0.b3ad2"
         ],
         "x": 34,
-        "y": 59,
-        "w": 642,
-        "h": 142
+        "y": 59
     },
     {
         "id": "7ce4548d.b8ed0c",
@@ -545,9 +535,7 @@
             "77bd98f3.c0e8c8"
         ],
         "x": 54,
-        "y": 1659,
-        "w": 852,
-        "h": 142
+        "y": 1659
     },
     {
         "id": "4cff6fb8.ecd81",
@@ -586,9 +574,7 @@
             "59131d0b27cb4454"
         ],
         "x": 34,
-        "y": 219,
-        "w": 1132,
-        "h": 502
+        "y": 219
     },
     {
         "id": "6666fbc0.896914",
@@ -614,9 +600,7 @@
             "20e6409a.ffe67"
         ],
         "x": 44,
-        "y": 799,
-        "w": 962,
-        "h": 282
+        "y": 799
     },
     {
         "id": "3f11d194.8d04ee",
@@ -641,9 +625,7 @@
             "1f2409.3d5e7bf8"
         ],
         "x": 54,
-        "y": 1079,
-        "w": 952,
-        "h": 262
+        "y": 1079
     },
     {
         "id": "c87697c7.9b9e58",
@@ -669,9 +651,7 @@
             "3adbcc4a84edfcd0"
         ],
         "x": 54,
-        "y": 1419,
-        "w": 952,
-        "h": 202
+        "y": 1419
     },
     {
         "id": "d8d1de94.dfe9",
@@ -810,9 +790,7 @@
             "7a6e01ce32748004"
         ],
         "x": 54,
-        "y": 2239,
-        "w": 1152,
-        "h": 362
+        "y": 2239
     },
     {
         "id": "9632f8fb2bd4fa59",
@@ -834,9 +812,7 @@
             "54e47a03f8e6baba"
         ],
         "x": 14,
-        "y": 939,
-        "w": 892,
-        "h": 142
+        "y": 939
     },
     {
         "id": "492449f2a284d6d7",
@@ -861,9 +837,7 @@
             "5c01553b5435fa0a"
         ],
         "x": 14,
-        "y": 1099,
-        "w": 772,
-        "h": 262
+        "y": 1099
     },
     {
         "id": "ba622014ba4332d1",
@@ -881,7 +855,9 @@
             "28e6fe851aacfbc8"
         ],
         "x": 34,
-        "y": 19
+        "y": 19,
+        "w": 492,
+        "h": 202
     },
     {
         "id": "0ac5cf038e9b4a0e",
@@ -897,12 +873,13 @@
         "nodes": [
             "8c8efc274d12449f",
             "f4e6dc9865ab090d",
-            "37aac056560b1cc1",
             "aaccbcaa9f5c0125",
             "d8e0365a68890c54"
         ],
         "x": 34,
-        "y": 219
+        "y": 219,
+        "w": 832,
+        "h": 142
     },
     {
         "id": "32340ff2f48f54cf",
@@ -928,7 +905,9 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359
+        "y": 359,
+        "w": 672,
+        "h": 242
     },
     {
         "id": "4b345f34f7b4d8e1",
@@ -978,9 +957,7 @@
             "a83aef368b05cde1"
         ],
         "x": 54,
-        "y": 1859,
-        "w": 1092,
-        "h": 362
+        "y": 1859
     },
     {
         "id": "6cbee2f8d8c21bd4",
@@ -1004,7 +981,9 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599
+        "y": 599,
+        "w": 652,
+        "h": 262
     },
     {
         "id": "61105c945b3dbdf6",
@@ -1034,7 +1013,9 @@
             "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 899
+        "y": 899,
+        "w": 792,
+        "h": 382
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1052,9 +1033,7 @@
             "07b3c0bb03bbd976"
         ],
         "x": 14,
-        "y": 1719,
-        "w": 632,
-        "h": 142
+        "y": 1719
     },
     {
         "id": "bd34a3668ff55b36",
@@ -1079,7 +1058,9 @@
             "ca32242eb4379e7b"
         ],
         "x": 34,
-        "y": 1299
+        "y": 1299,
+        "w": 732,
+        "h": 282
     },
     {
         "id": "3677b0de8f5504e5",
@@ -1139,9 +1120,7 @@
             "5f2e8f5c28f01832"
         ],
         "x": 14,
-        "y": 39,
-        "w": 1072,
-        "h": 442
+        "y": 39
     },
     {
         "id": "de3e2e3aac07c809",
@@ -1177,9 +1156,7 @@
             "af63ff163884c9d1"
         ],
         "x": 34,
-        "y": 539,
-        "w": 1172,
-        "h": 562
+        "y": 539
     },
     {
         "id": "64e76956dc73e23d",
@@ -1204,9 +1181,7 @@
             "f1c033c4a7409949"
         ],
         "x": 14,
-        "y": 79,
-        "w": 1052,
-        "h": 422
+        "y": 79
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -1267,13 +1242,12 @@
         "type": "position-config",
         "name": "HOME",
         "isValide": "true",
-        "longitude": "0",
-        "latitude": "0",
         "angleType": "deg",
-        "timeZoneOffset": 99,
-        "timeZoneDST": 0,
+        "timeZoneOffset": "99",
+        "timeZoneDST": "0",
         "stateTimeFormat": "3",
-        "stateDateFormat": "12"
+        "stateDateFormat": "12",
+        "contextStore": ""
     },
     {
         "id": "79ccd59a.7479ec",
@@ -6058,7 +6032,7 @@
         "finalize": "",
         "libs": [],
         "x": 680,
-        "y": 400,
+        "y": 420,
         "wires": [
             [
                 "572d8354e730ef1f"
@@ -14273,7 +14247,7 @@
         "z": "f9aa4d8908cf3153",
         "g": "0ac5cf038e9b4a0e",
         "name": "",
-        "topic": "ShellyPlug10/rpc",
+        "topic": "ShellyPlug12/command/switch:0",
         "qos": "1",
         "retain": "false",
         "respTopic": "",
@@ -14282,66 +14256,9 @@
         "correl": "",
         "expiry": "",
         "broker": "19cf2a10.f9d4a6",
-        "x": 570,
-        "y": 300,
+        "x": 710,
+        "y": 320,
         "wires": []
-    },
-    {
-        "id": "37aac056560b1cc1",
-        "type": "change",
-        "z": "f9aa4d8908cf3153",
-        "g": "0ac5cf038e9b4a0e",
-        "name": "",
-        "rules": [
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "ON",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":true}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "OFF",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "DAY",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,0],\"brightness\":100},\"off\":{\"rgb\":[100,0,0],\"brightness\":100}}}}}}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "NIGHT",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,100],\"brightness\":30},\"off\":{\"rgb\":[0,0,100],\"brightness\":30}}}}}}}",
-                "tot": "json"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 350,
-        "y": 300,
-        "wires": [
-            [
-                "8c8efc274d12449f"
-            ]
-        ]
     },
     {
         "id": "8096558a54a1573b",
@@ -14560,7 +14477,7 @@
                 "conditions": [],
                 "payload": {
                     "type": "str",
-                    "value": "ON",
+                    "value": "on",
                     "offsetType": "none",
                     "offset": "1",
                     "multiplier": 60000,
@@ -14580,7 +14497,7 @@
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:15</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>Sonnenuntergang Beginn</var> - 00:15</div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"on\"</var></div></div>"
             },
             {
                 "index": 1,
@@ -14591,7 +14508,7 @@
                 "conditions": [],
                 "payload": {
                     "type": "str",
-                    "value": "OFF",
+                    "value": "off",
                     "offsetType": "none",
                     "offset": "1",
                     "multiplier": 60000,
@@ -14604,27 +14521,27 @@
                     "type": "entered",
                     "value": "23:00",
                     "operator": 1,
-                    "operatorText": "↧ from",
+                    "operatorText": "↧ von",
                     "offsetType": "none",
                     "offset": "1",
                     "multiplier": 60000,
                     "days": "*",
                     "months": "*"
                 },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>23:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"OFF\"</var></div></div>"
+                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>23:00</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"off\"</var></div></div>"
             }
         ],
-        "payloadDefault": "OFF",
+        "payloadDefault": "off",
         "payloadDefaultType": "str",
         "payloadDefaultTimeFormat": 0,
         "payloadDefaultOffset": 0,
         "payloadDefaultOffsetType": "none",
         "payloadDefaultOffsetMultiplier": 60000,
         "x": 130,
-        "y": 300,
+        "y": 320,
         "wires": [
             [
-                "37aac056560b1cc1"
+                "8c8efc274d12449f"
             ],
             []
         ]
@@ -15082,10 +14999,6 @@
         "props": [
             {
                 "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
             }
         ],
         "repeat": "",
@@ -15093,13 +15006,13 @@
         "once": false,
         "onceDelay": 0.1,
         "topic": "",
-        "payload": "OFF",
+        "payload": "off",
         "payloadType": "str",
-        "x": 150,
+        "x": 290,
         "y": 260,
         "wires": [
             [
-                "37aac056560b1cc1"
+                "8c8efc274d12449f"
             ]
         ]
     },
@@ -15774,10 +15687,6 @@
         "props": [
             {
                 "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
             }
         ],
         "repeat": "",
@@ -15785,13 +15694,13 @@
         "once": false,
         "onceDelay": 0.1,
         "topic": "",
-        "payload": "ON",
+        "payload": "on",
         "payloadType": "str",
-        "x": 290,
+        "x": 490,
         "y": 260,
         "wires": [
             [
-                "37aac056560b1cc1"
+                "8c8efc274d12449f"
             ]
         ]
     },
@@ -16229,91 +16138,6 @@
                 "0846174b77afdb8a"
             ]
         ]
-    },
-    {
-        "id": "7ced5463855ac4b4",
-        "type": "mqtt out",
-        "z": "f9aa4d8908cf3153",
-        "name": "",
-        "topic": "ShellyPlug6/rpc",
-        "qos": "",
-        "retain": "",
-        "respTopic": "",
-        "contentType": "",
-        "userProps": "",
-        "correl": "",
-        "expiry": "",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 1040,
-        "y": 540,
-        "wires": []
-    },
-    {
-        "id": "29e7b6098800ba2e",
-        "type": "inject",
-        "z": "f9aa4d8908cf3153",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "{\"id\":1,\"src\":\"nodered\",\"method\":\"WiFi.GetStatus\"}",
-        "payloadType": "json",
-        "x": 850,
-        "y": 540,
-        "wires": [
-            [
-                "7ced5463855ac4b4"
-            ]
-        ]
-    },
-    {
-        "id": "fefbcb270a7f31f4",
-        "type": "mqtt in",
-        "z": "f9aa4d8908cf3153",
-        "name": "",
-        "topic": "nodered/rpc",
-        "qos": "2",
-        "datatype": "json",
-        "broker": "19cf2a10.f9d4a6",
-        "nl": false,
-        "rap": true,
-        "rh": 0,
-        "inputs": 0,
-        "x": 850,
-        "y": 620,
-        "wires": [
-            [
-                "a0013c5dfd8869b8"
-            ]
-        ]
-    },
-    {
-        "id": "a0013c5dfd8869b8",
-        "type": "debug",
-        "z": "f9aa4d8908cf3153",
-        "name": "debug 99",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1000,
-        "y": 620,
-        "wires": []
     },
     {
         "id": "932446c71fa5d2ea",
