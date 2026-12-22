@@ -124,6 +124,11 @@
         "info": ""
     },
     {
+        "id": "344fbe0b07290aa3",
+        "type": "tab",
+        "label": "waipu REC - Weihnachtsbaum"
+    },
+    {
         "id": "b83af794.4bec68",
         "type": "group",
         "z": "9963931.9232c7",
@@ -279,9 +284,7 @@
             "a30d9009.4e13b"
         ],
         "x": 54,
-        "y": -1,
-        "w": 1182,
-        "h": 502
+        "y": -1
     },
     {
         "id": "18ca9346.bdbedd",
@@ -325,9 +328,7 @@
             "61b9f71.7b9bb08"
         ],
         "x": 54,
-        "y": 516.5,
-        "w": 1652,
-        "h": 604.5
+        "y": 516.5
     },
     {
         "id": "73d12632.94b388",
@@ -925,7 +926,9 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139
+        "y": 1139,
+        "w": 572,
+        "h": 202
     },
     {
         "id": "f65918f1b4342953",
@@ -998,24 +1001,18 @@
         },
         "nodes": [
             "46c340e550e6a541",
-            "dad10dfe1ff17c1b",
             "a0374dac5c451e6c",
-            "af4f39c2cb753003",
             "331427707e2f11a5",
-            "392c733344f14512",
-            "caaaeef37fbc1551",
-            "a23fc24ad2c7b0c6",
             "7a6cea8d8ec0b5c8",
             "2f1bb20e10a28fd2",
             "3326dc4516b02909",
             "d7f551bf6378408b",
-            "6c26389b973f4567",
             "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 899,
+        "y": 1039,
         "w": 792,
-        "h": 382
+        "h": 242
     },
     {
         "id": "dc25bf4967e950a5",
@@ -15022,7 +15019,7 @@
         "z": "f9aa4d8908cf3153",
         "g": "61105c945b3dbdf6",
         "name": "",
-        "topic": "ShellyPlug9/rpc",
+        "topic": "ShellyPlug11/rpc",
         "qos": "1",
         "retain": "false",
         "respTopic": "",
@@ -15034,30 +15031,6 @@
         "x": 720,
         "y": 1120,
         "wires": []
-    },
-    {
-        "id": "dad10dfe1ff17c1b",
-        "type": "inject",
-        "z": "f9aa4d8908cf3153",
-        "g": "61105c945b3dbdf6",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[100,49,100],\"brightness\":100},\"off\":{\"rgb\":[100,100,20],\"brightness\":100}}},\"night_mode\":{\"enable\":true,\"brightness\":10,\"active_between\":[\"21:53\",\"21:59\"]}}}}}",
-        "payloadType": "json",
-        "x": 610,
-        "y": 940,
-        "wires": [
-            []
-        ]
     },
     {
         "id": "a0374dac5c451e6c",
@@ -15075,155 +15048,6 @@
         "x": 700,
         "y": 1080,
         "wires": []
-    },
-    {
-        "id": "af4f39c2cb753003",
-        "type": "clock-timer",
-        "z": "f9aa4d8908cf3153",
-        "g": "61105c945b3dbdf6",
-        "name": "",
-        "topic": "",
-        "addIdType": "none",
-        "addId": "",
-        "positionConfig": "9a5a8534.25d4d8",
-        "autoTrigger": true,
-        "autoTriggerTime": "60000",
-        "startDelayTime": 10000,
-        "contextStore": "",
-        "results": [
-            {
-                "p": "",
-                "pt": "msgTopic",
-                "v": "",
-                "vt": "topic"
-            },
-            {
-                "p": "",
-                "pt": "msgPayload",
-                "v": "",
-                "vt": "payload"
-            },
-            {
-                "p": "timeCtrl",
-                "pt": "msg",
-                "v": "",
-                "vt": "ctrlObj"
-            }
-        ],
-        "overwriteExpire": "",
-        "rules": [
-            {
-                "index": 0,
-                "name": "Weihnachststern ein",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "ON",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "16:00",
-                    "operator": 1,
-                    "operatorText": "↧ von",
-                    "offsetType": "num",
-                    "offset": "0",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*",
-                    "dateStart": "2024-12-24",
-                    "dateEnd": "2025-01-25"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>16:00</var> - 00:00<div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-24</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"ON\"</var></div></div>"
-            },
-            {
-                "index": 1,
-                "name": "",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "OFF",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "22:00",
-                    "operator": 1,
-                    "operatorText": "↧ von",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "1,2,3,4",
-                    "months": "*",
-                    "dateStart": "2024-12-24",
-                    "dateEnd": "2025-01-25"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ von <var>22:00</var><div class=\"indent-time-days\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur an folgenden Tagen</span> <var>Mo-Do</var></div><div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-24</var> <span> bis</span> <var>01-25</var></div></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload:</span> <var>\"OFF\"</var></div></div>"
-            },
-            {
-                "index": 2,
-                "name": "Off Weekend",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "none",
-                    "value": "",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "23:55",
-                    "operator": 0,
-                    "operatorText": "↥ bis",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "5,6,0",
-                    "months": "*",
-                    "dateStart": "2024-12-24",
-                    "dateEnd": "2025-01-25"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↥ bis <var>23:55</var><div class=\"indent-time-days\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur an folgenden Tagen</span> <var>Fr-So</var></div><div class=\"indent-time-datelimit\"><i class=\"fa fa-calendar-o\" aria-hidden=\"true\"></i> <span>nur von</span> <var>12-24</var> <span> bis</span> <var>01-25</var></div></div><div>Kein Payload</div>"
-            }
-        ],
-        "payloadDefault": "OFF",
-        "payloadDefaultType": "str",
-        "payloadDefaultTimeFormat": 0,
-        "payloadDefaultOffset": 0,
-        "payloadDefaultOffsetType": "none",
-        "payloadDefaultOffsetMultiplier": 60000,
-        "x": 130,
-        "y": 960,
-        "wires": [
-            [],
-            []
-        ]
     },
     {
         "id": "331427707e2f11a5",
@@ -15280,171 +15104,6 @@
             [
                 "a0374dac5c451e6c",
                 "46c340e550e6a541"
-            ]
-        ]
-    },
-    {
-        "id": "392c733344f14512",
-        "type": "clock-timer",
-        "z": "f9aa4d8908cf3153",
-        "g": "61105c945b3dbdf6",
-        "name": "Night Mode",
-        "topic": "",
-        "addIdType": "none",
-        "addId": "",
-        "positionConfig": "9a5a8534.25d4d8",
-        "autoTrigger": true,
-        "autoTriggerTime": "60000",
-        "startDelayTime": 10000,
-        "contextStore": "",
-        "results": [
-            {
-                "p": "",
-                "pt": "msgTopic",
-                "v": "",
-                "vt": "topic"
-            },
-            {
-                "p": "",
-                "pt": "msgPayload",
-                "v": "",
-                "vt": "payload"
-            },
-            {
-                "p": "timeCtrl",
-                "pt": "msg",
-                "v": "",
-                "vt": "ctrlObj"
-            }
-        ],
-        "overwriteExpire": "",
-        "rules": [
-            {
-                "index": 0,
-                "name": "Day",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "DAY",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "9:05",
-                    "operator": 1,
-                    "operatorText": "↧ from",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>9:05</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"DAY\"</var></div></div>"
-            },
-            {
-                "index": 1,
-                "name": "NIGHT",
-                "version": 3,
-                "enabled": true,
-                "isValid": true,
-                "conditions": [],
-                "payload": {
-                    "type": "str",
-                    "value": "NIGHT",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "format": ""
-                },
-                "topic": "",
-                "importance": 0,
-                "resetOverwrite": false,
-                "time": {
-                    "type": "entered",
-                    "value": "18:45",
-                    "operator": 1,
-                    "operatorText": "↧ from",
-                    "offsetType": "none",
-                    "offset": "1",
-                    "multiplier": 60000,
-                    "days": "*",
-                    "months": "*"
-                },
-                "description": "<div><i class=\"fa fa-clock-o\" aria-hidden=\"true\"></i> ↧ from <var>18:45</var></div><div><div class=\"indent-payload-text\"><i class=\"fa fa-step-backward\" aria-hidden=\"true\"></i> <span>Payload: </span> <var>\"NIGHT\"</var></div></div>",
-                "timeData": 0
-            }
-        ],
-        "payloadDefault": "NIGHT",
-        "payloadDefaultType": "str",
-        "payloadDefaultTimeFormat": 0,
-        "payloadDefaultOffset": 0,
-        "payloadDefaultOffsetType": "none",
-        "payloadDefaultOffsetMultiplier": 60000,
-        "x": 130,
-        "y": 1020,
-        "wires": [
-            [],
-            []
-        ]
-    },
-    {
-        "id": "caaaeef37fbc1551",
-        "type": "inject",
-        "z": "f9aa4d8908cf3153",
-        "g": "61105c945b3dbdf6",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "NIGHT",
-        "payloadType": "str",
-        "x": 130,
-        "y": 1120,
-        "wires": [
-            [
-                "331427707e2f11a5"
-            ]
-        ]
-    },
-    {
-        "id": "a23fc24ad2c7b0c6",
-        "type": "inject",
-        "z": "f9aa4d8908cf3153",
-        "g": "61105c945b3dbdf6",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "DAY",
-        "payloadType": "str",
-        "x": 130,
-        "y": 1080,
-        "wires": [
-            [
-                "331427707e2f11a5"
             ]
         ]
     },
@@ -15579,27 +15238,9 @@
         "y": 1180,
         "wires": [
             [
-                "6c26389b973f4567",
                 "331427707e2f11a5"
             ]
         ]
-    },
-    {
-        "id": "6c26389b973f4567",
-        "type": "debug",
-        "z": "f9aa4d8908cf3153",
-        "g": "61105c945b3dbdf6",
-        "name": "debug 81",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 700,
-        "y": 1180,
-        "wires": []
     },
     {
         "id": "f23d1cdf6918bd30",
@@ -19863,5 +19504,64 @@
             ]
         ],
         "icon": "font-awesome/fa-home"
+    },
+    {
+        "id": "a1b2c3d4e5f60102",
+        "type": "http in",
+        "z": "344fbe0b07290aa3",
+        "name": "waipu REC",
+        "url": "/waipu/rec",
+        "method": "post",
+        "upload": false,
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "a1b2c3d4e5f60103"
+            ]
+        ]
+    },
+    {
+        "id": "a1b2c3d4e5f60103",
+        "type": "function",
+        "z": "344fbe0b07290aa3",
+        "name": "REC prüfen und umschalten",
+        "func": "if (msg.req.headers[\"x-waipu-rec-key\"] !== \"fc6353f99970483b80275f0744c252c4\") { msg.statusCode = 403; msg.payload = \"\"; return [null, msg]; }\nmsg.statusCode = 204; msg.payload = \"\";\nreturn [{payload:{id:Date.now()%2147483647,src:\"waipu-rec\",method:\"Switch.Toggle\",params:{id:0}}}, msg];",
+        "outputs": 2,
+        "noerr": 0,
+        "x": 370,
+        "y": 100,
+        "wires": [
+            [
+                "a1b2c3d4e5f60104"
+            ],
+            [
+                "a1b2c3d4e5f60105"
+            ]
+        ]
+    },
+    {
+        "id": "a1b2c3d4e5f60104",
+        "type": "mqtt out",
+        "z": "344fbe0b07290aa3",
+        "name": "Weihnachtsbaum ShellyPlug11",
+        "topic": "ShellyPlug11/rpc",
+        "qos": "0",
+        "retain": "false",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 650,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "a1b2c3d4e5f60105",
+        "type": "http response",
+        "z": "344fbe0b07290aa3",
+        "name": "HTTP Antwort",
+        "statusCode": "",
+        "headers": {},
+        "x": 640,
+        "y": 140,
+        "wires": []
     }
 ]
