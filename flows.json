@@ -1451,6 +1451,7 @@
         "type": "ui_tab",
         "name": "TV Remote",
         "icon": "fa-tv",
+        "order": 3,
         "disabled": false,
         "hidden": false
     },
@@ -19870,7 +19871,9 @@
         "y": 100,
         "wires": [
             [
-                "bec20b1469c99c4e"
+                "bec20b1469c99c4e",
+                "de78b22a10000003",
+                "ff1c000000000001"
             ]
         ]
     },
@@ -19933,7 +19936,9 @@
         "y": 200,
         "wires": [
             [
-                "4ada59309df52339"
+                "4ada59309df52339",
+                "de78b22a10000003",
+                "ff1c000000000001"
             ]
         ]
     },
@@ -19965,7 +19970,9 @@
         "wires": [
             [
                 "aa0133dc67a10002",
-                "1d8e6e2d401514ac"
+                "1d8e6e2d401514ac",
+                "de78b22a10000003",
+                "ff1c000000000001"
             ]
         ]
     },
@@ -20025,7 +20032,136 @@
         "y": 540,
         "wires": [
             [
-                "1d8e6e2d401514ac"
+                "1d8e6e2d401514ac",
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "de78b22a10000001",
+        "type": "ui_tab",
+        "name": "3D-Drucker",
+        "icon": "print",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "de78b22a10000002",
+        "type": "ui_group",
+        "name": "Bambu X1C",
+        "tab": "de78b22a10000001",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "de78b22a10000003",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "X1C Dashboard-Status",
+        "func": "const now = Date.now();\nlet s = context.get('state') || {};\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    s.on = fields.Status;\n    s.powerTime = now;\n    if (!s.on) delete s.print;\n}\nconst p = msg.payload?.print;\nif (p && !msg.retain && typeof p.gcode_state === 'string') {\n    s.print = {state:p.gcode_state, percent:p.mc_percent, minutes:p.mc_remaining_time, time:now};\n}\ncontext.set('state', s);\nconst known = now - s.powerTime < 25000;\nconst print = s.print;\nlet label = 'Steckdosenstatus unbekannt';\nif (known && !s.on) label = 'X1C ausgeschaltet';\nif (known && s.on) {\n    label = 'Steckdose ein · warte auf X1C';\n    if (print && now - print.time < 30000) {\n        const labels = {RUNNING:'Druckt', PAUSE:'Pausiert', FINISH:'Fertig', IDLE:'Bereit', PREPARE:'Vorbereitung', FAILED:'Fehlgeschlagen'};\n        label = labels[print.state] || print.state;\n        if (print.state === 'RUNNING') {\n            if (Number.isFinite(print.percent)) label += ' · ' + print.percent + ' %';\n            if (Number.isFinite(print.minutes)) label += ' · noch ' + print.minutes + ' min';\n        }\n    }\n}\nconst due = flow.get('x1cShutdownDue');\nconst shutdownTime = due ? new Date(due).toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'}) : '';\nconst view = {label, canStart:known && !s.on, shutdownTime};\nif (typeof msg.payload !== 'number' && JSON.stringify(view) === context.get('lastView')) return null;\ncontext.set('lastView', JSON.stringify(view));\nreturn {payload:view};",
+        "outputs": 1,
+        "initialize": "context.set('lastView', null); context.set('state', {});",
+        "x": 475,
+        "y": 660,
+        "wires": [
+            [
+                "de78b22a10000004"
+            ]
+        ]
+    },
+    {
+        "id": "de78b22a10000004",
+        "type": "ui_template",
+        "z": "bfc065751813e474",
+        "group": "de78b22a10000002",
+        "name": "Bambu X1C bedienen",
+        "order": 1,
+        "width": "6",
+        "height": "4",
+        "format": "<div layout=\"column\" layout-padding>\n<div aria-live=\"polite\">{{msg.payload.label || 'Warte auf Gerätestatus'}}</div>\n<md-button class=\"md-raised md-primary\" ng-if=\"msg.payload.canStart\" ng-click=\"send({topic:'x1c/power-on'})\">X1C einschalten</md-button>\n<div ng-if=\"msg.payload.shutdownTime\">Abschaltung um {{msg.payload.shutdownTime}} Uhr</div>\n<md-button class=\"md-raised\" ng-if=\"msg.payload.shutdownTime\" ng-click=\"send({topic:'x1c/cancel-shutdown'})\">Eingeschaltet lassen</md-button>\n<a style=\"color:#9edfff;text-decoration:underline\" href=\"http://192.168.178.53:3000/d/buBwAHWgk/3d-printer\" target=\"_blank\" rel=\"noopener\">Messwerte in Grafana öffnen</a>\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "x": 720,
+        "y": 660,
+        "wires": [
+            [
+                "de78b22a10000005",
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "de78b22a10000005",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Nur Drucker einschalten",
+        "func": "if (msg.topic !== 'x1c/power-on') return null;\nreturn {payload: JSON.stringify({id:Date.now(), src:'x1c-dashboard', method:'Switch.Set', params:{id:1, on:true}}), retain:false, qos:0};",
+        "outputs": 1,
+        "x": 720,
+        "y": 720,
+        "wires": [
+            [
+                "7fdb3f3860de1897"
+            ]
+        ]
+    },
+    {
+        "id": "ff1c000000000001",
+        "z": "bfc065751813e474",
+        "type": "function",
+        "name": "1 Stunde nach Druckende",
+        "func": "const now = Date.now();\nlet last = context.get('last') || {};\nconst originalDue = flow.get('x1cShutdownDue') || 0;\nlet due = originalDue;\nlet command = null;\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    context.set('power', {on: fields.Status, time: now});\n}\nconst power = context.get('power');\nconst freshPower = power?.on && now >= power.time && now - power.time < 25000;\nif (msg.status || !freshPower || now < last.time || now - last.time > 30000) {\n    last = {};\n    due = 0;\n}\nconst p = msg.payload?.print;\nconst state = !msg.retain && (!p?.command || p.command === 'push_status')\n    && typeof p?.gcode_state === 'string' && p.gcode_state.trim().toUpperCase();\nif (msg.topic === 'x1c/cancel-shutdown') due = 0;\nif (state && freshPower) {\n    if (state !== 'FINISH') {\n        due = 0;\n    } else if (['RUNNING','PAUSE','PREPARE'].includes(last.state)) {\n        due = now + 3600000;\n    } else if (due && now >= due) {\n        due = 0;\n        command = {payload:{id:1,on:false}, requestTimeout:5000};\n    }\n    last = {state, time:now};\n}\ncontext.set('last', last);\nif (due !== originalDue) flow.set('x1cShutdownDue', due);\nreturn [command, due !== originalDue ? {topic:'x1c/timer-updated'} : null];",
+        "outputs": 2,
+        "initialize": "context.set('last', {}); context.set('power', null); flow.set('x1cShutdownDue', 0);",
+        "finalize": "flow.set('x1cShutdownDue', 0);",
+        "x": 420,
+        "y": 820,
+        "wires": [
+            [
+                "ff1c000000000002"
+            ],
+            [
+                "de78b22a10000003"
+            ]
+        ]
+    },
+    {
+        "id": "ff1c000000000002",
+        "z": "bfc065751813e474",
+        "type": "http request",
+        "name": "X1C ausschalten · Kanal 1",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://192.168.178.128/rpc/Switch.Set",
+        "persist": false,
+        "senderr": false,
+        "headers": [],
+        "x": 715,
+        "y": 820,
+        "wires": [
+            [
+                "ff1c000000000003"
+            ]
+        ]
+    },
+    {
+        "id": "ff1c000000000003",
+        "z": "bfc065751813e474",
+        "type": "function",
+        "name": "Schaltergebnis prüfen",
+        "outputs": 1,
+        "func": "if (msg.statusCode !== 200 || typeof msg.payload?.was_on !== 'boolean') {\n    node.warn('X1C-Abschaltung vom Shelly nicht bestätigt');\n    return null;\n}\nnode.log('X1C-Abschaltung vom Shelly bestätigt');\nreturn {payload:Date.now()};",
+        "x": 990,
+        "y": 820,
+        "wires": [
+            [
+                "bec20b1469c99c4e"
             ]
         ]
     }
