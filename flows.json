@@ -1236,6 +1236,113 @@
         "h": 302
     },
     {
+        "id": "ef2ad5e73d1efcdf",
+        "type": "group",
+        "z": "bfc065751813e474",
+        "name": "Shelly · Leistung und Verbrauch",
+        "style": {
+            "label": true,
+            "stroke": "#91afc3",
+            "fill": "#eaf2f8",
+            "fill-opacity": "0.65",
+            "color": "#33424d"
+        },
+        "nodes": [
+            "607680fd3557fffb",
+            "bec20b1469c99c4e",
+            "7fdb3f3860de1897",
+            "fc140da632ca194c",
+            "4e30dc8f54fb0397",
+            "4ada59309df52339",
+            "1e55a433d23ad54d",
+            "a1ca3757d05e3ede",
+            "1b3df775f1242466",
+            "d9d2686c8da139cc",
+            "28058f5f67ace5c5"
+        ],
+        "x": 4,
+        "y": 24,
+        "w": 822,
+        "h": 327
+    },
+    {
+        "id": "b0b2f86a85b79b1e",
+        "type": "group",
+        "z": "bfc065751813e474",
+        "name": "X1C · Telemetrie und Druckzeit",
+        "style": {
+            "label": true,
+            "stroke": "#85b6aa",
+            "fill": "#e9f4f0",
+            "fill-opacity": "0.65",
+            "color": "#33424d"
+        },
+        "nodes": [
+            "aa0133dc67a10001",
+            "aa0133dc67a10002",
+            "aa0133dc67a10003",
+            "713ae4b151fdb14c",
+            "1d8e6e2d401514ac",
+            "3b8e58b456dd0e49",
+            "6e47c0f525fd1378",
+            "4b9c23908b32aefd"
+        ],
+        "x": 24,
+        "y": 369,
+        "w": 812,
+        "h": 267
+    },
+    {
+        "id": "bb6c70ba19cecbe3",
+        "type": "group",
+        "z": "bfc065751813e474",
+        "name": "Dashboard · Status und Einschalten",
+        "style": {
+            "label": true,
+            "stroke": "#aa9abc",
+            "fill": "#f2eef6",
+            "fill-opacity": "0.65",
+            "color": "#33424d"
+        },
+        "nodes": [
+            "de78b22a10000003",
+            "de78b22a10000004",
+            "de78b22a10000005",
+            "a174501916bcacc8",
+            "e8048def83da7c93",
+            "9f9f4244b5de38c1"
+        ],
+        "x": 34,
+        "y": 999,
+        "w": 902,
+        "h": 157
+    },
+    {
+        "id": "818db63661fef0d0",
+        "type": "group",
+        "z": "bfc065751813e474",
+        "name": "Abschaltung nach Druckende",
+        "style": {
+            "label": true,
+            "stroke": "#c1a16c",
+            "fill": "#faf2e2",
+            "fill-opacity": "0.65",
+            "color": "#33424d"
+        },
+        "nodes": [
+            "ff1c000000000001",
+            "ff1c000000000002",
+            "ff1c000000000003",
+            "0885dcfcb04aea4c",
+            "434072f6ec7ea6a7",
+            "3710e0585d043735"
+        ],
+        "x": 24,
+        "y": 719,
+        "w": 1022,
+        "h": 142
+    },
+    {
         "id": "19cf2a10.f9d4a6",
         "type": "mqtt-broker",
         "name": "",
@@ -17303,6 +17410,7 @@
         "id": "607680fd3557fffb",
         "type": "inject",
         "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
         "name": "Alle 10 Sekunden",
         "props": [
             {
@@ -17314,13 +17422,12 @@
         "onceDelay": 1,
         "payload": "",
         "payloadType": "date",
-        "x": 130,
-        "y": 100,
+        "x": 140,
+        "y": 115,
         "wires": [
             [
                 "bec20b1469c99c4e",
-                "de78b22a10000003",
-                "ff1c000000000001"
+                "d9d2686c8da139cc"
             ]
         ]
     },
@@ -17328,11 +17435,12 @@
         "id": "bec20b1469c99c4e",
         "type": "function",
         "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
         "name": "Status für Kanal 1 anfordern",
         "func": "const id = Date.now();\nflow.set(\"x1cRequest\", id);\nmsg.payload = JSON.stringify({id, src:\"nodered-x1c\", method:\"Switch.GetStatus\", params:{id:1}});\nreturn msg;",
         "outputs": 1,
-        "x": 400,
-        "y": 100,
+        "x": 420,
+        "y": 115,
         "wires": [
             [
                 "7fdb3f3860de1897"
@@ -17343,19 +17451,21 @@
         "id": "7fdb3f3860de1897",
         "type": "mqtt out",
         "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
         "name": "Status abfragen",
         "topic": "ShellyStrip1/rpc",
         "qos": "0",
         "retain": "false",
         "broker": "19cf2a10.f9d4a6",
-        "x": 720,
-        "y": 100,
+        "x": 700,
+        "y": 115,
         "wires": []
     },
     {
         "id": "fc140da632ca194c",
         "type": "mqtt in",
         "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
         "name": "X1C RPC-Antwort",
         "topic": "nodered-x1c/rpc",
         "qos": "0",
@@ -17363,7 +17473,7 @@
         "broker": "19cf2a10.f9d4a6",
         "inputs": 0,
         "x": 140,
-        "y": 200,
+        "y": 255,
         "wires": [
             [
                 "4e30dc8f54fb0397"
@@ -17374,18 +17484,18 @@
         "id": "4e30dc8f54fb0397",
         "type": "function",
         "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
         "name": "Frische Messwerte",
         "func": "if (msg.retain) return null;\nlet packet;\ntry { packet = JSON.parse(msg.payload); } catch { return null; }\nconst request = flow.get(\"x1cRequest\");\nif (!packet || !request || packet.id !== request || Date.now()-request > 9500) return null;\nconst s = packet.result;\nif (!s || s.id !== 1) return null;\nconst fields = {};\nfor (const [key,value] of Object.entries({APower:s.apower,Voltage:s.voltage,Current:s.current,PowerFactor:s.pf,AEnergy_total:s.aenergy?.total})) {\n    if (Number.isFinite(value)) fields[key] = value;\n}\nif (typeof s.output === \"boolean\") fields.Status = s.output;\nif (!Object.keys(fields).length) return null;\nflow.set(\"x1cRequest\", null);\nconst stamp = new Date().toLocaleTimeString(\"de-DE\",{timeZone:\"Europe/Berlin\"});\nconst power = fields.APower === undefined ? \"Leistung fehlt\" : fields.APower + \" W\";\nnode.status({fill:\"green\",shape:\"dot\",text:stamp + \" · \" + power});\nclearTimeout(context.get(\"watchdog\"));\ncontext.set(\"watchdog\",setTimeout(()=>node.status({fill:\"yellow\",shape:\"ring\",text:\"Keine Antwort · zuletzt \" + stamp}),22000));\nconst now = Date.now();\nconst month = new Intl.DateTimeFormat(\"sv-SE\",{timeZone:\"Europe/Berlin\",year:\"numeric\",month:\"2-digit\"}).format(now);\nconst previous = context.get(\"lastEnergy\");\nif (fields.AEnergy_total !== undefined) {\n    if (previous && (previous.month === month || now - previous.time <= 20000) && fields.AEnergy_total >= previous.wh) {\n        fields.Energy_kWh = (fields.AEnergy_total - previous.wh) / 1000;\n    }\n    context.set(\"lastEnergy\",{wh:fields.AEnergy_total, month, time:now});\n}\nmsg.payload = [fields,{Month:month}];\nreturn msg;",
         "outputs": 1,
         "initialize": "node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf Kanal 1\"});",
         "finalize": "clearTimeout(context.get(\"watchdog\"));",
-        "x": 400,
-        "y": 200,
+        "x": 420,
+        "y": 255,
         "wires": [
             [
                 "4ada59309df52339",
-                "de78b22a10000003",
-                "ff1c000000000001"
+                "28058f5f67ace5c5"
             ]
         ]
     },
@@ -17393,33 +17503,34 @@
         "id": "4ada59309df52339",
         "type": "influxdb out",
         "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
         "influxdb": "e3f4c3e8.b52ee",
         "name": "BambuX1C · one_year",
         "measurement": "BambuX1C",
         "precision": "",
         "retentionPolicy": "one_year",
-        "x": 720,
-        "y": 200,
+        "x": 700,
+        "y": 255,
         "wires": []
     },
     {
         "id": "aa0133dc67a10001",
         "type": "mqtt in",
         "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
         "name": "X1C Status",
         "topic": "device/00M09C433001064/report",
         "qos": "0",
         "datatype": "json",
         "broker": "aa0133dc67a10004",
         "inputs": 0,
-        "x": 120,
-        "y": 340,
+        "x": 130,
+        "y": 460,
         "wires": [
             [
                 "aa0133dc67a10002",
                 "1d8e6e2d401514ac",
-                "de78b22a10000003",
-                "ff1c000000000001"
+                "3b8e58b456dd0e49"
             ]
         ]
     },
@@ -17427,11 +17538,12 @@
         "id": "aa0133dc67a10002",
         "type": "function",
         "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
         "name": "Gemeldete Messwerte",
         "func": "const report = msg.payload?.print;\nif (!report) return null;\nconst fields = {};\nfor (const key of ['nozzle_temper', 'bed_temper', 'nozzle_target_temper', 'bed_target_temper', 'chamber_temper', 'mc_percent', 'mc_remaining_time']) {\n    const chamber = report.device?.ctc?.info?.temp;\n    const value = key === 'chamber_temper' && report[key] == null && Number.isInteger(chamber)\n        ? chamber & 0xffff\n        : report[key];\n    if (typeof value !== 'number' && !(typeof value === 'string' && value.trim())) continue;\n    const number = Number(value);\n    if (Number.isFinite(number)) fields[key] = number;\n}\nif (typeof report.gcode_state === 'string' && report.gcode_state.trim()) {\n    fields.gcode_state = report.gcode_state.trim();\n}\nif (!Object.keys(fields).length) return null;\nmsg.payload = fields;\nreturn msg;",
         "outputs": 1,
-        "x": 395,
-        "y": 340,
+        "x": 410,
+        "y": 410,
         "wires": [
             [
                 "aa0133dc67a10003"
@@ -17442,28 +17554,30 @@
         "id": "aa0133dc67a10003",
         "type": "influxdb out",
         "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
         "influxdb": "e3f4c3e8.b52ee",
         "name": "X1C-Telemetrie · one_year",
         "measurement": "X1C_Telemetrie",
         "precision": "",
         "retentionPolicy": "one_year",
-        "x": 730,
-        "y": 340,
+        "x": 690,
+        "y": 410,
         "wires": []
     },
     {
         "id": "1d8e6e2d401514ac",
         "type": "function",
         "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
         "name": "Druckzeit aus gcode_state",
         "func": "if (msg.status) {\n    context.set(\"sample\", undefined);\n    node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf frischen Druckerstatus\"});\n    return null;\n}\nconst report = msg.payload?.print;\nif (!report || msg.retain || (report.command && report.command !== \"push_status\")) return null;\nconst now = Date.now();\nlet sample = context.get(\"sample\");\nif (sample && (now < sample.time || now - sample.time > 30000)) sample = undefined;\nconst incoming = typeof report.gcode_state === \"string\" ? report.gcode_state.trim().toUpperCase() : \"\";\nconst state = incoming || sample?.state;\nif (!state) return null;\nconst counting = s => s === \"PREPARE\" || s === \"RUNNING\";\nconst seconds = (sample?.seconds ?? 0) + (sample && counting(sample.state) ? (now - sample.time)/1000 : 0);\nconst lastWrite = sample?.lastWrite ?? now;\nconst write = !sample || state !== sample.state || now - lastWrite >= 10000;\ncontext.set(\"sample\",{state,time:now,seconds:write ? 0 : seconds,lastWrite:write ? now : lastWrite});\nif (!write) return null;\nnode.status({fill:counting(state) ? \"green\" : \"grey\",shape:\"dot\",text:state});\nmsg.payload = {PrintSeconds:seconds};\nreturn msg;",
         "outputs": 1,
         "initialize": "context.set(\"sample\", undefined);",
-        "x": 690,
-        "y": 480,
+        "x": 410,
+        "y": 520,
         "wires": [
             [
-                "4ada59309df52339"
+                "4b9c23908b32aefd"
             ]
         ]
     },
@@ -17471,16 +17585,17 @@
         "id": "713ae4b151fdb14c",
         "type": "status",
         "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
         "name": "X1C Verbindung",
         "scope": [
             "aa0133dc67a10001"
         ],
-        "x": 430,
-        "y": 540,
+        "x": 130,
+        "y": 570,
         "wires": [
             [
                 "1d8e6e2d401514ac",
-                "ff1c000000000001"
+                "6e47c0f525fd1378"
             ]
         ]
     },
@@ -17488,12 +17603,13 @@
         "id": "de78b22a10000003",
         "type": "function",
         "z": "bfc065751813e474",
+        "g": "bb6c70ba19cecbe3",
         "name": "X1C Dashboard-Status",
         "func": "const now = Date.now();\nlet s = context.get('state') || {};\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    s.on = fields.Status;\n    s.powerTime = now;\n    if (!s.on) delete s.print;\n}\nconst p = msg.payload?.print;\nif (p && !msg.retain && typeof p.gcode_state === 'string') {\n    s.print = {state:p.gcode_state, percent:p.mc_percent, minutes:p.mc_remaining_time, time:now};\n}\ncontext.set('state', s);\nconst known = now - s.powerTime < 25000;\nconst print = s.print;\nlet label = 'Steckdosenstatus unbekannt';\nif (known && !s.on) label = 'X1C ausgeschaltet';\nif (known && s.on) {\n    label = 'Steckdose ein · warte auf X1C';\n    if (print && now - print.time < 30000) {\n        const labels = {RUNNING:'Druckt', PAUSE:'Pausiert', FINISH:'Fertig', IDLE:'Bereit', PREPARE:'Vorbereitung', FAILED:'Fehlgeschlagen'};\n        label = labels[print.state] || print.state;\n        if (print.state === 'RUNNING') {\n            if (Number.isFinite(print.percent)) label += ' · ' + print.percent + ' %';\n            if (Number.isFinite(print.minutes)) label += ' · noch ' + print.minutes + ' min';\n        }\n    }\n}\nconst due = flow.get('x1cShutdownDue');\nconst shutdownTime = due ? new Date(due).toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'}) : '';\nconst view = {label, canStart:known && !s.on, shutdownTime};\nif (typeof msg.payload !== 'number' && JSON.stringify(view) === context.get('lastView')) return null;\ncontext.set('lastView', JSON.stringify(view));\nreturn {payload:view};",
         "outputs": 1,
         "initialize": "context.set('lastView', null); context.set('state', {});",
-        "x": 475,
-        "y": 660,
+        "x": 250,
+        "y": 1040,
         "wires": [
             [
                 "de78b22a10000004"
@@ -17504,6 +17620,7 @@
         "id": "de78b22a10000004",
         "type": "ui_template",
         "z": "bfc065751813e474",
+        "g": "bb6c70ba19cecbe3",
         "group": "de78b22a10000002",
         "name": "Bambu X1C bedienen",
         "order": 1,
@@ -17514,12 +17631,12 @@
         "fwdInMessages": false,
         "resendOnRefresh": false,
         "templateScope": "local",
-        "x": 720,
-        "y": 660,
+        "x": 490,
+        "y": 1040,
         "wires": [
             [
                 "de78b22a10000005",
-                "ff1c000000000001"
+                "e8048def83da7c93"
             ]
         ]
     },
@@ -17527,14 +17644,15 @@
         "id": "de78b22a10000005",
         "type": "function",
         "z": "bfc065751813e474",
+        "g": "bb6c70ba19cecbe3",
         "name": "Nur Drucker einschalten",
         "func": "if (msg.topic !== 'x1c/power-on') return null;\nreturn {payload: JSON.stringify({id:Date.now(), src:'x1c-dashboard', method:'Switch.Set', params:{id:1, on:true}}), retain:false, qos:0};",
         "outputs": 1,
-        "x": 720,
-        "y": 720,
+        "x": 735,
+        "y": 1040,
         "wires": [
             [
-                "7fdb3f3860de1897"
+                "9f9f4244b5de38c1"
             ]
         ]
     },
@@ -17542,19 +17660,20 @@
         "id": "ff1c000000000001",
         "type": "function",
         "z": "bfc065751813e474",
-        "name": "1 Stunde nach Druckende",
-        "func": "const now = Date.now();\nlet last = context.get('last') || {};\nconst originalDue = flow.get('x1cShutdownDue') || 0;\nlet due = originalDue;\nlet command = null;\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    context.set('power', {on: fields.Status, time: now});\n}\nconst power = context.get('power');\nconst freshPower = power?.on && now >= power.time && now - power.time < 25000;\nif (msg.status || !freshPower || now < last.time || now - last.time > 30000) {\n    last = {};\n    due = 0;\n}\nconst p = msg.payload?.print;\nconst state = !msg.retain && (!p?.command || p.command === 'push_status')\n    && typeof p?.gcode_state === 'string' && p.gcode_state.trim().toUpperCase();\nif (msg.topic === 'x1c/cancel-shutdown') due = 0;\nif (state && freshPower) {\n    if (state !== 'FINISH') {\n        due = 0;\n    } else if (['RUNNING','PAUSE','PREPARE'].includes(last.state)) {\n        due = now + 3600000;\n    } else if (due && now >= due) {\n        due = 0;\n        command = {payload:{id:1,on:false}, requestTimeout:5000};\n    }\n    last = {state, time:now};\n}\ncontext.set('last', last);\nif (due !== originalDue) flow.set('x1cShutdownDue', due);\nreturn [command, due !== originalDue ? {topic:'x1c/timer-updated'} : null];",
+        "g": "818db63661fef0d0",
+        "name": "Wartezeit nach Druckende",
+        "func": "const wartezeitStunden = 2;\nconst now = Date.now();\nlet last = context.get('last') || {};\nconst originalDue = flow.get('x1cShutdownDue') || 0;\nlet due = originalDue;\nlet command = null;\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    context.set('power', {on: fields.Status, time: now});\n}\nconst power = context.get('power');\nconst freshPower = power?.on && now >= power.time && now - power.time < 25000;\nif (msg.status || !freshPower || now < last.time || now - last.time > 30000) {\n    last = {};\n    due = 0;\n}\nconst p = msg.payload?.print;\nconst state = !msg.retain && (!p?.command || p.command === 'push_status')\n    && typeof p?.gcode_state === 'string' && p.gcode_state.trim().toUpperCase();\nif (msg.topic === 'x1c/cancel-shutdown') due = 0;\nif (state && freshPower) {\n    if (state !== 'FINISH') {\n        due = 0;\n    } else if (['RUNNING','PAUSE','PREPARE'].includes(last.state)) {\n        due = now + wartezeitStunden * 60 * 60 * 1000;\n    } else if (due && now >= due) {\n        due = 0;\n        command = {payload:{id:1,on:false}, requestTimeout:5000};\n    }\n    last = {state, time:now};\n}\ncontext.set('last', last);\nif (due !== originalDue) flow.set('x1cShutdownDue', due);\nreturn [command, due !== originalDue ? {topic:'x1c/timer-updated'} : null];",
         "outputs": 2,
         "initialize": "context.set('last', {}); context.set('power', null); flow.set('x1cShutdownDue', 0);",
         "finalize": "flow.set('x1cShutdownDue', 0);",
-        "x": 420,
-        "y": 820,
+        "x": 240,
+        "y": 760,
         "wires": [
             [
                 "ff1c000000000002"
             ],
             [
-                "de78b22a10000003"
+                "434072f6ec7ea6a7"
             ]
         ]
     },
@@ -17562,6 +17681,7 @@
         "id": "ff1c000000000002",
         "type": "http request",
         "z": "bfc065751813e474",
+        "g": "818db63661fef0d0",
         "name": "X1C ausschalten · Kanal 1",
         "method": "POST",
         "ret": "obj",
@@ -17570,8 +17690,8 @@
         "persist": false,
         "senderr": false,
         "headers": [],
-        "x": 715,
-        "y": 820,
+        "x": 520,
+        "y": 760,
         "wires": [
             [
                 "ff1c000000000003"
@@ -17582,16 +17702,238 @@
         "id": "ff1c000000000003",
         "type": "function",
         "z": "bfc065751813e474",
+        "g": "818db63661fef0d0",
         "name": "Schaltergebnis prüfen",
         "func": "if (msg.statusCode !== 200 || typeof msg.payload?.was_on !== 'boolean') {\n    node.warn('X1C-Abschaltung vom Shelly nicht bestätigt');\n    return null;\n}\nnode.log('X1C-Abschaltung vom Shelly bestätigt');\nreturn {payload:Date.now()};",
         "outputs": 1,
-        "x": 990,
-        "y": 820,
+        "x": 820,
+        "y": 760,
+        "wires": [
+            [
+                "3710e0585d043735"
+            ]
+        ]
+    },
+    {
+        "id": "a174501916bcacc8",
+        "type": "link in",
+        "z": "bfc065751813e474",
+        "g": "bb6c70ba19cecbe3",
+        "name": "Status für das Dashboard",
+        "links": [
+            "d9d2686c8da139cc",
+            "28058f5f67ace5c5",
+            "3b8e58b456dd0e49",
+            "434072f6ec7ea6a7"
+        ],
+        "x": 75,
+        "y": 1040,
+        "wires": [
+            [
+                "de78b22a10000003"
+            ]
+        ]
+    },
+    {
+        "id": "0885dcfcb04aea4c",
+        "type": "link in",
+        "z": "bfc065751813e474",
+        "g": "818db63661fef0d0",
+        "name": "Ereignisse für den Abschalttimer",
+        "links": [
+            "d9d2686c8da139cc",
+            "28058f5f67ace5c5",
+            "3b8e58b456dd0e49",
+            "6e47c0f525fd1378",
+            "e8048def83da7c93"
+        ],
+        "x": 65,
+        "y": 760,
+        "wires": [
+            [
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "1e55a433d23ad54d",
+        "type": "link in",
+        "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
+        "name": "Steckdosenstatus erneut abfragen",
+        "links": [
+            "3710e0585d043735"
+        ],
+        "x": 260,
+        "y": 65,
         "wires": [
             [
                 "bec20b1469c99c4e"
             ]
         ]
+    },
+    {
+        "id": "a1ca3757d05e3ede",
+        "type": "link in",
+        "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
+        "name": "Einschaltbefehl an Shelly",
+        "links": [
+            "9f9f4244b5de38c1"
+        ],
+        "x": 550,
+        "y": 65,
+        "wires": [
+            [
+                "7fdb3f3860de1897"
+            ]
+        ]
+    },
+    {
+        "id": "1b3df775f1242466",
+        "type": "link in",
+        "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
+        "name": "Druckzeit in BambuX1C speichern",
+        "links": [
+            "4b9c23908b32aefd"
+        ],
+        "x": 555,
+        "y": 310,
+        "wires": [
+            [
+                "4ada59309df52339"
+            ]
+        ]
+    },
+    {
+        "id": "d9d2686c8da139cc",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
+        "name": "Messtakt → Dashboard und Timer",
+        "mode": "link",
+        "links": [
+            "a174501916bcacc8",
+            "0885dcfcb04aea4c"
+        ],
+        "x": 265,
+        "y": 165,
+        "wires": []
+    },
+    {
+        "id": "28058f5f67ace5c5",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "ef2ad5e73d1efcdf",
+        "name": "Steckdosenstatus → Dashboard und Timer",
+        "mode": "link",
+        "links": [
+            "a174501916bcacc8",
+            "0885dcfcb04aea4c"
+        ],
+        "x": 555,
+        "y": 210,
+        "wires": []
+    },
+    {
+        "id": "3b8e58b456dd0e49",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
+        "name": "Druckerstatus → Dashboard und Timer",
+        "mode": "link",
+        "links": [
+            "a174501916bcacc8",
+            "0885dcfcb04aea4c"
+        ],
+        "x": 255,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "6e47c0f525fd1378",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
+        "name": "MQTT-Verbindung → Timer",
+        "mode": "link",
+        "links": [
+            "0885dcfcb04aea4c"
+        ],
+        "x": 260,
+        "y": 595,
+        "wires": []
+    },
+    {
+        "id": "4b9c23908b32aefd",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "b0b2f86a85b79b1e",
+        "name": "Druckzeit → InfluxDB",
+        "mode": "link",
+        "links": [
+            "1b3df775f1242466"
+        ],
+        "x": 600,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "e8048def83da7c93",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "bb6c70ba19cecbe3",
+        "name": "Bedienaktion → Timer",
+        "mode": "link",
+        "links": [
+            "0885dcfcb04aea4c"
+        ],
+        "x": 630,
+        "y": 1115,
+        "wires": []
+    },
+    {
+        "id": "9f9f4244b5de38c1",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "bb6c70ba19cecbe3",
+        "name": "Einschalten → Shelly",
+        "mode": "link",
+        "links": [
+            "a1ca3757d05e3ede"
+        ],
+        "x": 895,
+        "y": 1040,
+        "wires": []
+    },
+    {
+        "id": "434072f6ec7ea6a7",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "818db63661fef0d0",
+        "name": "Timerstatus → Dashboard",
+        "mode": "link",
+        "links": [
+            "a174501916bcacc8"
+        ],
+        "x": 395,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "3710e0585d043735",
+        "type": "link out",
+        "z": "bfc065751813e474",
+        "g": "818db63661fef0d0",
+        "name": "Schaltergebnis → Statusabfrage",
+        "mode": "link",
+        "links": [
+            "1e55a433d23ad54d"
+        ],
+        "x": 1005,
+        "y": 760,
+        "wires": []
     },
     {
         "id": "ec60b9ae.61c308",
