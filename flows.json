@@ -59,6 +59,40 @@
         "env": []
     },
     {
+        "id": "0a034f41a4a286ab",
+        "type": "group",
+        "z": "abede211eec6d1b4",
+        "name": "Schlafzimmer · Kältealarm bei offenem Fenster",
+        "style": {
+            "label": true,
+            "stroke": "#739aab",
+            "fill": "#e8f2f5",
+            "color": "#254c5c",
+            "fill-opacity": "0.65"
+        },
+        "nodes": [
+            "17cb0817cb05a53a",
+            "a09692e6cff55521",
+            "58bdb4f17f5f1ec7",
+            "c94789d46afeca1b",
+            "6ae56aa7086dbbd9",
+            "02f7bf0d7785e028",
+            "4550d5755f71c3fe",
+            "48b61167428abd17",
+            "4a12b00edaf57a27",
+            "86ac8dbeca355315",
+            "12ddd5a448fd65b2",
+            "cf056c38a8bb417e",
+            "47c4351b76881231",
+            "08d6a70148e843af",
+            "3b1c3a9ecc5904c8"
+        ],
+        "x": 164,
+        "y": 119,
+        "w": 1122,
+        "h": 302
+    },
+    {
         "id": "f9aa4d8908cf3153",
         "type": "tab",
         "label": "Plug1 Weihnachtsstern",
@@ -13982,12 +14016,13 @@
         "id": "17cb0817cb05a53a",
         "type": "link in",
         "z": "abede211eec6d1b4",
+        "g": "0a034f41a4a286ab",
         "name": "TempSchlafzimmer",
         "links": [
             "92311c170fc82c32"
         ],
-        "x": 45,
-        "y": 80,
+        "x": 205,
+        "y": 220,
         "wires": [
             [
                 "a09692e6cff55521"
@@ -13998,6 +14033,7 @@
         "id": "a09692e6cff55521",
         "type": "function",
         "z": "abede211eec6d1b4",
+        "g": "0a034f41a4a286ab",
         "name": "Sensor2 fTempA Only",
         "func": "var topic=msg.topic;\nswitch(topic){\n    case \"Sensor2/fTempA\":\n        msg.payload= Number(msg.payload)\n        \n        \n        return msg;\n   \n}\n",
         "outputs": 1,
@@ -14006,8 +14042,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 180,
-        "y": 80,
+        "x": 335,
+        "y": 220,
         "wires": [
             [
                 "86ac8dbeca355315",
@@ -14019,7 +14055,8 @@
         "id": "86ac8dbeca355315",
         "type": "debug",
         "z": "abede211eec6d1b4",
-        "name": "debug 19",
+        "g": "0a034f41a4a286ab",
+        "name": "Messwert",
         "active": false,
         "tosidebar": true,
         "console": false,
@@ -14027,15 +14064,16 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 380,
-        "y": 200,
+        "x": 560,
+        "y": 160,
         "wires": []
     },
     {
         "id": "58bdb4f17f5f1ec7",
         "type": "switch",
         "z": "abede211eec6d1b4",
-        "name": "Temp < 16",
+        "g": "0a034f41a4a286ab",
+        "name": "Temperatur ≤ 16 °C",
         "property": "payload",
         "propertyType": "msg",
         "rules": [
@@ -14048,8 +14086,8 @@
         "checkall": "true",
         "repair": false,
         "outputs": 1,
-        "x": 410,
-        "y": 80,
+        "x": 545,
+        "y": 220,
         "wires": [
             [
                 "c94789d46afeca1b",
@@ -14061,7 +14099,8 @@
         "id": "4a12b00edaf57a27",
         "type": "inject",
         "z": "abede211eec6d1b4",
-        "name": "",
+        "g": "0a034f41a4a286ab",
+        "name": "Testwert: 5 °C",
         "props": [
             {
                 "p": "payload"
@@ -14074,8 +14113,8 @@
         "topic": "",
         "payload": "5",
         "payloadType": "num",
-        "x": 570,
-        "y": 200,
+        "x": 330,
+        "y": 160,
         "wires": [
             [
                 "58bdb4f17f5f1ec7"
@@ -14086,11 +14125,12 @@
         "id": "08d6a70148e843af",
         "type": "link in",
         "z": "abede211eec6d1b4",
+        "g": "0a034f41a4a286ab",
         "name": "Schlafzimmer Fenster offen",
         "links": [
             "e0160b9e060c6bab"
         ],
-        "x": 65,
+        "x": 205,
         "y": 380,
         "wires": [
             [
@@ -14102,7 +14142,8 @@
         "id": "3b1c3a9ecc5904c8",
         "type": "change",
         "z": "abede211eec6d1b4",
-        "name": "Schlafzimmer Fenster Offen",
+        "g": "0a034f41a4a286ab",
+        "name": "Fensterstatus speichern",
         "rules": [
             {
                 "t": "set",
@@ -14117,7 +14158,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 240,
+        "x": 340,
         "y": 380,
         "wires": [
             []
@@ -14127,7 +14168,8 @@
         "id": "6ae56aa7086dbbd9",
         "type": "change",
         "z": "abede211eec6d1b4",
-        "name": "",
+        "g": "0a034f41a4a286ab",
+        "name": "Alarmtext setzen",
         "rules": [
             {
                 "t": "set",
@@ -14142,8 +14184,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 780,
-        "y": 80,
+        "x": 935,
+        "y": 220,
         "wires": [
             [
                 "cf056c38a8bb417e",
@@ -14155,7 +14197,8 @@
         "id": "c94789d46afeca1b",
         "type": "switch",
         "z": "abede211eec6d1b4",
-        "name": "Window Open",
+        "g": "0a034f41a4a286ab",
+        "name": "Fenster offen?",
         "property": "#:(file)::SchlafzFensterOffen",
         "propertyType": "global",
         "rules": [
@@ -14166,8 +14209,8 @@
         "checkall": "true",
         "repair": false,
         "outputs": 1,
-        "x": 600,
-        "y": 80,
+        "x": 745,
+        "y": 220,
         "wires": [
             [
                 "6ae56aa7086dbbd9"
@@ -14178,7 +14221,8 @@
         "id": "02f7bf0d7785e028",
         "type": "delay",
         "z": "abede211eec6d1b4",
-        "name": "",
+        "g": "0a034f41a4a286ab",
+        "name": "Max. 1 je 5 min",
         "pauseType": "rate",
         "timeout": "5",
         "timeoutUnits": "seconds",
@@ -14191,8 +14235,8 @@
         "drop": true,
         "allowrate": false,
         "outputs": 1,
-        "x": 980,
-        "y": 80,
+        "x": 760,
+        "y": 380,
         "wires": [
             [
                 "4550d5755f71c3fe"
@@ -14203,7 +14247,8 @@
         "id": "4550d5755f71c3fe",
         "type": "function",
         "z": "abede211eec6d1b4",
-        "name": "Telegram convert",
+        "g": "0a034f41a4a286ab",
+        "name": "Telegram vorbereiten",
         "func": "var text;\ntext = msg.payload;\nreturn { payload: { chatId: -4054485106, type: 'message', content: text } };",
         "outputs": 1,
         "timeout": "",
@@ -14211,8 +14256,8 @@
         "initialize": "// Code added here will be run once\n",
         "finalize": "",
         "libs": [],
-        "x": 870,
-        "y": 200,
+        "x": 960,
+        "y": 380,
         "wires": [
             [
                 "48b61167428abd17"
@@ -14223,7 +14268,8 @@
         "id": "12ddd5a448fd65b2",
         "type": "debug",
         "z": "abede211eec6d1b4",
-        "name": "debug 20",
+        "g": "0a034f41a4a286ab",
+        "name": "Schwelle erreicht",
         "active": false,
         "tosidebar": true,
         "console": false,
@@ -14231,15 +14277,16 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 580,
-        "y": 20,
+        "x": 770,
+        "y": 160,
         "wires": []
     },
     {
         "id": "cf056c38a8bb417e",
         "type": "debug",
         "z": "abede211eec6d1b4",
-        "name": "debug 22",
+        "g": "0a034f41a4a286ab",
+        "name": "Alarmtext",
         "active": false,
         "tosidebar": true,
         "console": false,
@@ -14247,15 +14294,16 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 960,
-        "y": 20,
+        "x": 1120,
+        "y": 220,
         "wires": []
     },
     {
         "id": "47c4351b76881231",
         "type": "debug",
         "z": "abede211eec6d1b4",
-        "name": "debug 28",
+        "g": "0a034f41a4a286ab",
+        "name": "Sendefehler",
         "active": false,
         "tosidebar": true,
         "console": false,
@@ -14263,20 +14311,21 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 1160,
-        "y": 140,
+        "x": 1150,
+        "y": 320,
         "wires": []
     },
     {
         "id": "48b61167428abd17",
         "type": "telegram sender",
         "z": "abede211eec6d1b4",
-        "name": "TelegramSend",
+        "g": "0a034f41a4a286ab",
+        "name": "Telegram senden",
         "bot": "79ccd59a.7479ec",
         "haserroroutput": true,
         "outputs": 2,
-        "x": 1100,
-        "y": 200,
+        "x": 1170,
+        "y": 380,
         "wires": [
             [],
             [
