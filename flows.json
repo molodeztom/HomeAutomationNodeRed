@@ -59,40 +59,6 @@
         "env": []
     },
     {
-        "id": "0a034f41a4a286ab",
-        "type": "group",
-        "z": "abede211eec6d1b4",
-        "name": "Schlafzimmer · Kältealarm bei offenem Fenster",
-        "style": {
-            "label": true,
-            "stroke": "#739aab",
-            "fill": "#e8f2f5",
-            "color": "#254c5c",
-            "fill-opacity": "0.65"
-        },
-        "nodes": [
-            "17cb0817cb05a53a",
-            "a09692e6cff55521",
-            "58bdb4f17f5f1ec7",
-            "c94789d46afeca1b",
-            "6ae56aa7086dbbd9",
-            "02f7bf0d7785e028",
-            "4550d5755f71c3fe",
-            "48b61167428abd17",
-            "4a12b00edaf57a27",
-            "86ac8dbeca355315",
-            "12ddd5a448fd65b2",
-            "cf056c38a8bb417e",
-            "47c4351b76881231",
-            "08d6a70148e843af",
-            "3b1c3a9ecc5904c8"
-        ],
-        "x": 164,
-        "y": 119,
-        "w": 1122,
-        "h": 302
-    },
-    {
         "id": "f9aa4d8908cf3153",
         "type": "tab",
         "label": "Plug1 Weihnachtsstern",
@@ -122,6 +88,16 @@
         "label": "PhoneBlock – Webhook und Uhrentest",
         "disabled": false,
         "info": "Der lokale Webhook und der manuelle Telegram-Test sind getrennt."
+    },
+    {
+        "id": "344fbe0b07290aa3",
+        "type": "tab",
+        "label": "waipu REC - Weihnachtsbaum"
+    },
+    {
+        "id": "bfc065751813e474",
+        "type": "tab",
+        "label": "Bambu X1C Messung"
     },
     {
         "id": "8c0dc70a.3a1008",
@@ -164,16 +140,6 @@
         "label": "Abwesenheit und Urlaub",
         "disabled": true,
         "info": ""
-    },
-    {
-        "id": "344fbe0b07290aa3",
-        "type": "tab",
-        "label": "waipu REC - Weihnachtsbaum"
-    },
-    {
-        "id": "bfc065751813e474",
-        "type": "tab",
-        "label": "Bambu X1C Messung"
     },
     {
         "id": "b83af794.4bec68",
@@ -908,7 +874,9 @@
             "28e6fe851aacfbc8"
         ],
         "x": 34,
-        "y": 19
+        "y": 19,
+        "w": 492,
+        "h": 202
     },
     {
         "id": "0ac5cf038e9b4a0e",
@@ -928,7 +896,9 @@
             "d8e0365a68890c54"
         ],
         "x": 34,
-        "y": 219
+        "y": 219,
+        "w": 832,
+        "h": 142
     },
     {
         "id": "32340ff2f48f54cf",
@@ -954,7 +924,9 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359
+        "y": 359,
+        "w": 672,
+        "h": 242
     },
     {
         "id": "4b345f34f7b4d8e1",
@@ -972,7 +944,9 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139
+        "y": 1139,
+        "w": 572,
+        "h": 202
     },
     {
         "id": "f65918f1b4342953",
@@ -1028,7 +1002,9 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599
+        "y": 599,
+        "w": 652,
+        "h": 262
     },
     {
         "id": "61105c945b3dbdf6",
@@ -1052,7 +1028,9 @@
             "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 1039
+        "y": 1039,
+        "w": 802,
+        "h": 242
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1095,7 +1073,9 @@
             "ca32242eb4379e7b"
         ],
         "x": 34,
-        "y": 1299
+        "y": 1299,
+        "w": 732,
+        "h": 282
     },
     {
         "id": "3677b0de8f5504e5",
@@ -1220,6 +1200,40 @@
         ],
         "x": 14,
         "y": 79
+    },
+    {
+        "id": "0a034f41a4a286ab",
+        "type": "group",
+        "z": "abede211eec6d1b4",
+        "name": "Schlafzimmer · Kältealarm bei offenem Fenster",
+        "style": {
+            "label": true,
+            "stroke": "#739aab",
+            "fill": "#e8f2f5",
+            "color": "#254c5c",
+            "fill-opacity": "0.65"
+        },
+        "nodes": [
+            "17cb0817cb05a53a",
+            "a09692e6cff55521",
+            "58bdb4f17f5f1ec7",
+            "c94789d46afeca1b",
+            "6ae56aa7086dbbd9",
+            "02f7bf0d7785e028",
+            "4550d5755f71c3fe",
+            "48b61167428abd17",
+            "4a12b00edaf57a27",
+            "86ac8dbeca355315",
+            "12ddd5a448fd65b2",
+            "cf056c38a8bb417e",
+            "47c4351b76881231",
+            "08d6a70148e843af",
+            "3b1c3a9ecc5904c8"
+        ],
+        "x": 164,
+        "y": 119,
+        "w": 1122,
+        "h": 302
     },
     {
         "id": "19cf2a10.f9d4a6",
@@ -1523,6 +1537,25 @@
         "type": "ui_group",
         "name": "Bambu X1C",
         "tab": "de78b22a10000001",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "ca45be1000000001",
+        "type": "ui_tab",
+        "name": "Einstellungen",
+        "icon": "settings",
+        "order": 4,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ca45be1000000002",
+        "type": "ui_group",
+        "name": "Stromkosten",
+        "tab": "ca45be1000000001",
         "order": 1,
         "disp": true,
         "width": "6",
@@ -2985,6 +3018,140 @@
         "wires": [
             [
                 "c026e49e.be0588"
+            ]
+        ]
+    },
+    {
+        "id": "ca45be1000000003",
+        "type": "ui_template",
+        "z": "6f61cfd3.3d721",
+        "group": "ca45be1000000002",
+        "name": "Strompreis für beide Dashboards",
+        "order": 1,
+        "width": "6",
+        "height": "4",
+        "format": "<div layout=\"column\" layout-padding><div aria-live=\"polite\">{{msg.payload.status || 'Strompreis wird geladen …'}}</div>\n<form ng-submit=\"send({topic:'save-price',payload:priceInput}); priceInput=''\">\n<label>Strompreis (ct/kWh)<input aria-label=\"Strompreis (ct/kWh)\" ng-model=\"priceInput\" type=\"text\" inputmode=\"decimal\" placeholder=\"32,94\" required style=\"width:7em;margin-left:8px\"></label>\n<md-button class=\"md-raised md-primary\" type=\"submit\" ng-disabled=\"!priceInput\">Speichern</md-button></form></div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "x": 200,
+        "y": 1200,
+        "wires": [
+            [
+                "ca45be1000000004"
+            ]
+        ]
+    },
+    {
+        "id": "ca45be1000000004",
+        "type": "function",
+        "z": "6f61cfd3.3d721",
+        "name": "Cent-Eingabe prüfen",
+        "func": "if (msg.topic !== 'save-price') return null;\nconst input = String(msg.payload).trim().replace(',', '.');\nif (!/^\\d{1,4}(\\.\\d{1,2})?$/.test(input)) return [null,{socketid:msg.socketid,payload:{status:'Bitte Cent pro kWh mit höchstens zwei Nachkommastellen eingeben.'}}];\nconst ct = Number(input);\nreturn [{payload:'Haushalt_Strompreis ct_kwh='+ct+',eur_kwh=\"'+(ct/100).toFixed(4)+'\"',headers:{'Content-Type':'text/plain'}},null];",
+        "outputs": 2,
+        "x": 480,
+        "y": 1200,
+        "wires": [
+            [
+                "ca45be1000000005"
+            ],
+            [
+                "ca45be1000000003"
+            ]
+        ]
+    },
+    {
+        "id": "ca45be1000000005",
+        "type": "http request",
+        "z": "6f61cfd3.3d721",
+        "name": "Tarif dauerhaft speichern",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://influxdb:8086/write?db=HomeAutomation&rp=autogen",
+        "persist": false,
+        "senderr": false,
+        "x": 720,
+        "y": 1200,
+        "wires": [
+            [
+                "ca45be1000000006"
+            ]
+        ]
+    },
+    {
+        "id": "ca45be1000000006",
+        "type": "function",
+        "z": "6f61cfd3.3d721",
+        "name": "Speicherung prüfen",
+        "func": "return msg.statusCode === 204 ? [{},null] : [null,{payload:{status:'Speichern fehlgeschlagen. Bitte erneut versuchen.'}}];",
+        "outputs": 2,
+        "x": 950,
+        "y": 1200,
+        "wires": [
+            [
+                "ca45be1000000007"
+            ],
+            [
+                "ca45be1000000003"
+            ]
+        ]
+    },
+    {
+        "id": "ca45be1000000009",
+        "type": "inject",
+        "z": "6f61cfd3.3d721",
+        "name": "Gespeicherten Preis laden",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "once": true,
+        "onceDelay": 1,
+        "payload": "",
+        "payloadType": "date",
+        "x": 210,
+        "y": 1300,
+        "wires": [
+            [
+                "ca45be1000000007"
+            ]
+        ]
+    },
+    {
+        "id": "ca45be1000000007",
+        "type": "http request",
+        "z": "6f61cfd3.3d721",
+        "name": "Aktuellen Tarif lesen",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://influxdb:8086/query?db=HomeAutomation&q=SELECT+last%28%22ct_kwh%22%29+FROM+%22autogen%22.%22Haushalt_Strompreis%22",
+        "persist": false,
+        "senderr": false,
+        "x": 500,
+        "y": 1300,
+        "wires": [
+            [
+                "ca45be1000000008"
+            ]
+        ]
+    },
+    {
+        "id": "ca45be1000000008",
+        "type": "function",
+        "z": "6f61cfd3.3d721",
+        "name": "Gespeicherten Preis anzeigen",
+        "func": "const ct=msg.payload?.results?.[0]?.series?.[0]?.values?.[0]?.[1];\nlet status='Noch kein Strompreis gespeichert';\nif (msg.statusCode !== 200 || msg.payload?.results?.[0]?.error) status='Strompreis konnte nicht geladen werden';\nelse if (Number.isFinite(ct)) status='Gespeichert: '+ct.toLocaleString('de-DE',{minimumFractionDigits:2})+' ct/kWh';\nreturn {payload:{status}};",
+        "outputs": 1,
+        "x": 775,
+        "y": 1300,
+        "wires": [
+            [
+                "ca45be1000000003"
             ]
         ]
     },
@@ -5966,6 +6133,48 @@
         "x": 890,
         "y": 380,
         "wires": []
+    },
+    {
+        "id": "afb0010000000002",
+        "type": "ui_template",
+        "z": "91664054ca0d678e",
+        "group": "5b512b5d.99aec4",
+        "name": "Luftfeuchte · Abschnitt",
+        "order": 11,
+        "width": "8",
+        "height": "1",
+        "format": "<h3 class=\"wohn-sub\">Luftfeuchte · Sollwert</h3>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 1220,
+        "y": 1800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "afb0010000000003",
+        "type": "ui_template",
+        "z": "91664054ca0d678e",
+        "group": "5b512b5d.99aec4",
+        "name": "Wartung anzeigen",
+        "order": 15,
+        "width": "8",
+        "height": "1",
+        "format": "<details><summary>Luftbefeuchter warten</summary></details>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "wohn-maint",
+        "x": 1220,
+        "y": 1960,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "65ef9839acec0d30",
@@ -10803,27 +11012,21 @@
         "z": "7e5a345d.05161c",
         "g": "6666fbc0.896914",
         "group": "13a03688.c43e99",
+        "name": "Status Esstisch · Automatikdetails",
         "order": 4,
         "width": "6",
         "height": "1",
-        "name": "Status Esstisch · Automatikdetails",
-        "label": "Status Esstisch",
         "format": "<details ng-if=\"msg.blindCtrl.reason.description\"><summary>{{ msg.blindCtrl.reason.description === 'position is set to default position because no other rule matches' ? 'Standardposition' : msg.blindCtrl.reason.description === 'Sun not in window' ? 'Keine direkte Sonne' : msg.blindCtrl.reason.description.indexOf('sun position oversteer') === 0 ? 'Sonnenautomatik' : 'Automatikdetails' }}</summary><p>{{ msg.blindCtrl.reason.description }}</p></details>",
-        "layout": "row-spread",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
         "className": "",
-        "style": false,
-        "font": "",
-        "fontSize": "",
-        "color": "#000000",
         "x": 900,
         "y": 920,
         "wires": [
             []
-        ],
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false
+        ]
     },
     {
         "id": "4e597d09.2aedb4",
@@ -10831,27 +11034,21 @@
         "z": "7e5a345d.05161c",
         "g": "3f11d194.8d04ee",
         "group": "13a03688.c43e99",
+        "name": "Status Fenster · Automatikdetails",
         "order": 6,
         "width": "6",
         "height": "1",
-        "name": "Status Fenster · Automatikdetails",
-        "label": "Status Fenster",
         "format": "<details ng-if=\"msg.blindCtrl.reason.description\"><summary>{{ msg.blindCtrl.reason.description === 'position is set to default position because no other rule matches' ? 'Standardposition' : msg.blindCtrl.reason.description === 'Sun not in window' ? 'Keine direkte Sonne' : msg.blindCtrl.reason.description.indexOf('sun position oversteer') === 0 ? 'Sonnenautomatik' : 'Automatikdetails' }}</summary><p>{{ msg.blindCtrl.reason.description }}</p></details>",
-        "layout": "row-center",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
         "className": "",
-        "style": false,
-        "font": "",
-        "fontSize": "",
-        "color": "#000000",
         "x": 900,
         "y": 1180,
         "wires": [
             []
-        ],
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false
+        ]
     },
     {
         "id": "d26a7c85.ed299",
@@ -10881,27 +11078,21 @@
         "z": "7e5a345d.05161c",
         "g": "c87697c7.9b9e58",
         "group": "13a03688.c43e99",
+        "name": "Status Türe · Automatikdetails",
         "order": 2,
         "width": "6",
         "height": "1",
-        "name": "Status Türe · Automatikdetails",
-        "label": "Status Türe",
         "format": "<details ng-if=\"msg.blindCtrl.reason.description\"><summary>{{ msg.blindCtrl.reason.description === 'position is set to default position because no other rule matches' ? 'Standardposition' : msg.blindCtrl.reason.description === 'Sun not in window' ? 'Keine direkte Sonne' : msg.blindCtrl.reason.description.indexOf('sun position oversteer') === 0 ? 'Sonnenautomatik' : 'Automatikdetails' }}</summary><p>{{ msg.blindCtrl.reason.description }}</p></details>",
-        "layout": "row-center",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
         "className": "",
-        "style": false,
-        "font": "",
-        "fontSize": "",
-        "color": "#000000",
         "x": 890,
         "y": 1460,
         "wires": [
             []
-        ],
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false
+        ]
     },
     {
         "id": "243db6c7.15d31a",
@@ -10931,27 +11122,21 @@
         "z": "7e5a345d.05161c",
         "g": "7ce4548d.b8ed0c",
         "group": "13a03688.c43e99",
+        "name": "Status Tom · Automatikdetails",
         "order": 8,
         "width": "6",
         "height": "1",
-        "name": "Status Tom · Automatikdetails",
-        "label": "Status Tom",
         "format": "<details ng-if=\"msg.blindCtrl.reason.description\"><summary>{{ msg.blindCtrl.reason.description === 'position is set to default position because no other rule matches' ? 'Standardposition' : msg.blindCtrl.reason.description === 'Sun not in window' ? 'Keine direkte Sonne' : msg.blindCtrl.reason.description.indexOf('sun position oversteer') === 0 ? 'Sonnenautomatik' : 'Automatikdetails' }}</summary><p>{{ msg.blindCtrl.reason.description }}</p></details>",
-        "layout": "row-spread",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
         "className": "",
-        "style": false,
-        "font": "",
-        "fontSize": "",
-        "color": "#000000",
         "x": 690,
         "y": 1760,
         "wires": [
             []
-        ],
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false
+        ]
     },
     {
         "id": "bdb4e967.1f53d8",
@@ -10959,27 +11144,21 @@
         "z": "7e5a345d.05161c",
         "g": "40f7136f.c806bc",
         "group": "13a03688.c43e99",
+        "name": "Status Schlafzimmer · Automatikdetails",
         "order": 12,
         "width": "6",
         "height": "1",
-        "name": "Status Schlafzimmer · Automatikdetails",
-        "label": "Status Schlafzimmer",
         "format": "<details ng-if=\"msg.blindCtrl.reason.description\"><summary>{{ msg.blindCtrl.reason.description === 'position is set to default position because no other rule matches' ? 'Standardposition' : msg.blindCtrl.reason.description === 'Sun not in window' ? 'Keine direkte Sonne' : msg.blindCtrl.reason.description.indexOf('sun position oversteer') === 0 ? 'Sonnenautomatik' : 'Automatikdetails' }}</summary><p>{{ msg.blindCtrl.reason.description }}</p></details>",
-        "layout": "row-spread",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
         "className": "",
-        "style": false,
-        "font": "",
-        "fontSize": "",
-        "color": "#000000",
         "x": 1080,
         "y": 2560,
         "wires": [
             []
-        ],
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false
+        ]
     },
     {
         "id": "ceb59201.0651d",
@@ -11585,27 +11764,21 @@
         "z": "7e5a345d.05161c",
         "g": "f65918f1b4342953",
         "group": "13a03688.c43e99",
+        "name": "Status Olga · Automatikdetails",
         "order": 10,
         "width": "6",
         "height": "1",
-        "name": "Status Olga · Automatikdetails",
-        "label": "Status Olga",
         "format": "<details ng-if=\"msg.blindCtrl.reason.description\"><summary>{{ msg.blindCtrl.reason.description === 'position is set to default position because no other rule matches' ? 'Standardposition' : msg.blindCtrl.reason.description === 'Sun not in window' ? 'Keine direkte Sonne' : msg.blindCtrl.reason.description.indexOf('sun position oversteer') === 0 ? 'Sonnenautomatik' : 'Automatikdetails' }}</summary><p>{{ msg.blindCtrl.reason.description }}</p></details>",
-        "layout": "row-spread",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
         "className": "",
-        "style": false,
-        "font": "",
-        "fontSize": "",
-        "color": "#000000",
         "x": 1050,
         "y": 2180,
         "wires": [
             []
-        ],
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false
+        ]
     },
     {
         "id": "a83aef368b05cde1",
@@ -12257,6 +12430,27 @@
         "x": 620,
         "y": 680,
         "wires": []
+    },
+    {
+        "id": "afb0010000000001",
+        "type": "ui_template",
+        "z": "7e5a345d.05161c",
+        "group": "8e157408.1ce3a8",
+        "name": "Wohnung · Gestaltung und Wetterdetails",
+        "order": 5,
+        "width": "8",
+        "height": "1",
+        "format": "<style>\nbody:has(#Tab_Wohnung) {background:#172128!important}\nbody:has(#Tab_Wohnung) md-content {background-color:#172128!important}\nbody:has(#Tab_Wohnung) md-toolbar {background:#203139!important;color:#f2f5f4!important}\n#Tab_Wohnung {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;align-items:start;gap:16px;width:min(1040px,94%)!important;margin:18px auto!important;min-height:0!important;height:auto!important;padding-bottom:24px;color:#f2f5f4}\n#Tab_Wohnung ui-card-panel {position:static!important;transform:none!important;width:100%!important;min-width:0;margin:0!important}\n#Tab_Wohnung ui-card-panel {background:transparent!important;border:0!important;box-shadow:none!important}\n#Tab_Wohnung .wohn-sub {background:transparent!important}\n#Tab_Wohnung .nr-dashboard-cardpanel {display:block!important;background:#243139;border:1px solid #394950;border-radius:12px;padding:14px 20px;box-sizing:border-box}\n#Tab_Wohnung .nr-dashboard-cardtitle {color:#eef5f3;font-size:21px;font-weight:600;background:transparent}\n#Tab_Wohnung .nr-dashboard-cardcontainer {position:static!important;display:flex;flex-direction:column;width:100%!important;height:auto!important}\n#Tab_Wohnung md-card {position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:auto!important;min-height:0;transform:none!important;margin:0!important;background:transparent!important;color:#f2f5f4!important;box-shadow:none;padding:0!important}\n#Tab_Wohnung .nr-dashboard-slider {border-top:1px solid #405057;padding:8px 0 0!important;display:block;--accent:#74d7c6}\n#Tab_Wohnung .nr-dashboard-slider p.label {width:auto!important;margin:0;font-size:16px;font-weight:500;line-height:24px}\n#Tab_Wohnung md-slider {width:100%;margin:0!important;height:32px}\n#Tab_Wohnung .md-slider-wrapper {height:32px}\n#Tab_Wohnung md-slider .md-track-container {top:16px}\n#Tab_Wohnung md-slider .md-thumb-container {top:-6px}\n#Tab_Wohnung md-slider .md-track-fill,#Tab_Wohnung md-slider .md-thumb:after {background-color:var(--accent)!important;border-color:var(--accent)!important}\n#Tab_Wohnung md-slider .md-sign {display:none!important}\n#Tab_Wohnung .md-slider-wrapper:after {content:attr(aria-valuenow) \" %\";position:absolute;right:0;top:-23px;line-height:22px;font-weight:600;font-variant-numeric:tabular-nums;color:#f2f5f4;pointer-events:none}\n#Wohnung_Heizung .nr-dashboard-slider {--accent:#f1bf79}\n#Wohnung_Heizung .wohn-temp .md-slider-wrapper:after {content:attr(aria-valuenow) \" °C\"}\n#Tab_Wohnung .wohn-sub {font-size:15px;margin:12px 0 6px}\n#Tab_Wohnung details {color:#c0d0d5;font-size:14px;margin:4px 0 8px;line-height:1.4}\n#Tab_Wohnung summary {cursor:pointer;padding:3px 0}\n#Tab_Wohnung details p {margin:4px 0 8px;white-space:normal;overflow-wrap:anywhere}\n#Tab_Wohnung .wohn-reset {display:none!important}\n#Wohnung_Heizung:has(.wohn-maint details[open]) .wohn-reset {display:flex!important}\n#Tab_Wohnung .md-button {min-height:38px;border-radius:7px;letter-spacing:normal;text-transform:none;font-weight:550}\n#Tab_Wohnung .wohn-reset .md-button {background:#33454e;color:#edf4f3;margin:4px 0}\n#Wohnung_Wetter,#Wohnung_Beleuchtung {grid-column:1/-1}\n#Wohnung_Wetter .nr-dashboard-cardcontainer,#Wohnung_Beleuchtung .nr-dashboard-cardcontainer {flex-direction:row;align-items:center;gap:8px 20px;flex-wrap:wrap}\n#Wohnung_Wetter md-card,#Wohnung_Beleuchtung md-card {width:auto!important}\n#Wohnung_Wetter .nr-dashboard-text {gap:8px}\n#Wohnung_Wetter .wohn-secondary {display:none!important}\n#Wohnung_Wetter:has(details[open]) .wohn-secondary {display:flex!important}\n#Wohnung_Beleuchtung .nr-dashboard-button {min-width:90px}\n#Wohnung_Beleuchtung .md-button {border:1px solid #70878f;padding:0 12px!important;margin:3px 0}\n#Wohnung_Beleuchtung .nr-dashboard-switch {min-width:142px}\n#Tab_Wohnung .nr-dashboard-switch {gap:10px}\n@media(max-width:720px){#Tab_Wohnung {grid-template-columns:minmax(0,1fr);gap:12px;width:94%!important;margin:12px auto!important}#Tab_Wohnung .nr-dashboard-cardpanel{padding:12px 15px}}\n</style><details><summary>Wetterdetails</summary></details>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "wohn-weather",
+        "x": 1220,
+        "y": 1560,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "e093d6cc.660ef8",
@@ -14010,6 +14204,27 @@
             [
                 "206603df418a29e1"
             ]
+        ]
+    },
+    {
+        "id": "afb0010000000004",
+        "type": "ui_template",
+        "z": "303a8ac7.4ea1c6",
+        "g": "d8d1de94.dfe9",
+        "group": "ae60322a.3a15c",
+        "name": "Regalbeleuchtung · Überschrift",
+        "order": 1,
+        "width": "3",
+        "height": "1",
+        "format": "<strong>Regalbeleuchtung</strong>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "x": 640,
+        "y": 820,
+        "wires": [
+            []
         ]
     },
     {
@@ -17026,6 +17241,359 @@
         ]
     },
     {
+        "id": "a1b2c3d4e5f60102",
+        "type": "http in",
+        "z": "344fbe0b07290aa3",
+        "name": "waipu REC",
+        "url": "/waipu/rec",
+        "method": "post",
+        "upload": false,
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "a1b2c3d4e5f60103"
+            ]
+        ]
+    },
+    {
+        "id": "a1b2c3d4e5f60103",
+        "type": "function",
+        "z": "344fbe0b07290aa3",
+        "name": "REC prüfen und umschalten",
+        "func": "if (msg.req.headers[\"x-waipu-rec-key\"] !== \"fc6353f99970483b80275f0744c252c4\") { msg.statusCode = 403; msg.payload = \"\"; return [null, msg]; }\nmsg.statusCode = 204; msg.payload = \"\";\nreturn [{payload:{id:Date.now()%2147483647,src:\"waipu-rec\",method:\"Switch.Toggle\",params:{id:0}}}, msg];",
+        "outputs": 2,
+        "noerr": 0,
+        "x": 370,
+        "y": 100,
+        "wires": [
+            [
+                "a1b2c3d4e5f60104"
+            ],
+            [
+                "a1b2c3d4e5f60105"
+            ]
+        ]
+    },
+    {
+        "id": "a1b2c3d4e5f60104",
+        "type": "mqtt out",
+        "z": "344fbe0b07290aa3",
+        "name": "Weihnachtsbaum ShellyPlug11",
+        "topic": "ShellyPlug11/rpc",
+        "qos": "0",
+        "retain": "false",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 650,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "a1b2c3d4e5f60105",
+        "type": "http response",
+        "z": "344fbe0b07290aa3",
+        "name": "HTTP Antwort",
+        "statusCode": "",
+        "headers": {},
+        "x": 640,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "607680fd3557fffb",
+        "type": "inject",
+        "z": "bfc065751813e474",
+        "name": "Alle 10 Sekunden",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "10",
+        "once": true,
+        "onceDelay": 1,
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "bec20b1469c99c4e",
+                "de78b22a10000003",
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "bec20b1469c99c4e",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Status für Kanal 1 anfordern",
+        "func": "const id = Date.now();\nflow.set(\"x1cRequest\", id);\nmsg.payload = JSON.stringify({id, src:\"nodered-x1c\", method:\"Switch.GetStatus\", params:{id:1}});\nreturn msg;",
+        "outputs": 1,
+        "x": 400,
+        "y": 100,
+        "wires": [
+            [
+                "7fdb3f3860de1897"
+            ]
+        ]
+    },
+    {
+        "id": "7fdb3f3860de1897",
+        "type": "mqtt out",
+        "z": "bfc065751813e474",
+        "name": "Status abfragen",
+        "topic": "ShellyStrip1/rpc",
+        "qos": "0",
+        "retain": "false",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 720,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "fc140da632ca194c",
+        "type": "mqtt in",
+        "z": "bfc065751813e474",
+        "name": "X1C RPC-Antwort",
+        "topic": "nodered-x1c/rpc",
+        "qos": "0",
+        "datatype": "utf8",
+        "broker": "19cf2a10.f9d4a6",
+        "inputs": 0,
+        "x": 140,
+        "y": 200,
+        "wires": [
+            [
+                "4e30dc8f54fb0397"
+            ]
+        ]
+    },
+    {
+        "id": "4e30dc8f54fb0397",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Frische Messwerte",
+        "func": "if (msg.retain) return null;\nlet packet;\ntry { packet = JSON.parse(msg.payload); } catch { return null; }\nconst request = flow.get(\"x1cRequest\");\nif (!packet || !request || packet.id !== request || Date.now()-request > 9500) return null;\nconst s = packet.result;\nif (!s || s.id !== 1) return null;\nconst fields = {};\nfor (const [key,value] of Object.entries({APower:s.apower,Voltage:s.voltage,Current:s.current,PowerFactor:s.pf,AEnergy_total:s.aenergy?.total})) {\n    if (Number.isFinite(value)) fields[key] = value;\n}\nif (typeof s.output === \"boolean\") fields.Status = s.output;\nif (!Object.keys(fields).length) return null;\nflow.set(\"x1cRequest\", null);\nconst stamp = new Date().toLocaleTimeString(\"de-DE\",{timeZone:\"Europe/Berlin\"});\nconst power = fields.APower === undefined ? \"Leistung fehlt\" : fields.APower + \" W\";\nnode.status({fill:\"green\",shape:\"dot\",text:stamp + \" · \" + power});\nclearTimeout(context.get(\"watchdog\"));\ncontext.set(\"watchdog\",setTimeout(()=>node.status({fill:\"yellow\",shape:\"ring\",text:\"Keine Antwort · zuletzt \" + stamp}),22000));\nconst now = Date.now();\nconst month = new Intl.DateTimeFormat(\"sv-SE\",{timeZone:\"Europe/Berlin\",year:\"numeric\",month:\"2-digit\"}).format(now);\nconst previous = context.get(\"lastEnergy\");\nif (fields.AEnergy_total !== undefined) {\n    if (previous && (previous.month === month || now - previous.time <= 20000) && fields.AEnergy_total >= previous.wh) {\n        fields.Energy_kWh = (fields.AEnergy_total - previous.wh) / 1000;\n    }\n    context.set(\"lastEnergy\",{wh:fields.AEnergy_total, month, time:now});\n}\nmsg.payload = [fields,{Month:month}];\nreturn msg;",
+        "outputs": 1,
+        "initialize": "node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf Kanal 1\"});",
+        "finalize": "clearTimeout(context.get(\"watchdog\"));",
+        "x": 400,
+        "y": 200,
+        "wires": [
+            [
+                "4ada59309df52339",
+                "de78b22a10000003",
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "4ada59309df52339",
+        "type": "influxdb out",
+        "z": "bfc065751813e474",
+        "influxdb": "e3f4c3e8.b52ee",
+        "name": "BambuX1C · one_year",
+        "measurement": "BambuX1C",
+        "precision": "",
+        "retentionPolicy": "one_year",
+        "x": 720,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "aa0133dc67a10001",
+        "type": "mqtt in",
+        "z": "bfc065751813e474",
+        "name": "X1C Status",
+        "topic": "device/00M09C433001064/report",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "aa0133dc67a10004",
+        "inputs": 0,
+        "x": 120,
+        "y": 340,
+        "wires": [
+            [
+                "aa0133dc67a10002",
+                "1d8e6e2d401514ac",
+                "de78b22a10000003",
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "aa0133dc67a10002",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Gemeldete Messwerte",
+        "func": "const report = msg.payload?.print;\nif (!report) return null;\nconst fields = {};\nfor (const key of ['nozzle_temper', 'bed_temper', 'chamber_temper', 'mc_percent', 'mc_remaining_time']) {\n    const chamber = report.device?.ctc?.info?.temp;\n    const value = key === 'chamber_temper' && report[key] == null && Number.isInteger(chamber)\n        ? chamber & 0xffff\n        : report[key];\n    if (typeof value !== 'number' && !(typeof value === 'string' && value.trim())) continue;\n    const number = Number(value);\n    if (Number.isFinite(number)) fields[key] = number;\n}\nif (typeof report.gcode_state === 'string' && report.gcode_state.trim()) {\n    fields.gcode_state = report.gcode_state.trim();\n}\nif (!Object.keys(fields).length) return null;\nmsg.payload = fields;\nreturn msg;",
+        "outputs": 1,
+        "x": 395,
+        "y": 340,
+        "wires": [
+            [
+                "aa0133dc67a10003"
+            ]
+        ]
+    },
+    {
+        "id": "aa0133dc67a10003",
+        "type": "influxdb out",
+        "z": "bfc065751813e474",
+        "influxdb": "e3f4c3e8.b52ee",
+        "name": "X1C-Telemetrie · one_year",
+        "measurement": "X1C_Telemetrie",
+        "precision": "",
+        "retentionPolicy": "one_year",
+        "x": 730,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "1d8e6e2d401514ac",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Druckzeit aus gcode_state",
+        "func": "if (msg.status) {\n    context.set(\"sample\", undefined);\n    node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf frischen Druckerstatus\"});\n    return null;\n}\nconst report = msg.payload?.print;\nif (!report || msg.retain || (report.command && report.command !== \"push_status\")) return null;\nconst now = Date.now();\nlet sample = context.get(\"sample\");\nif (sample && (now < sample.time || now - sample.time > 30000)) sample = undefined;\nconst incoming = typeof report.gcode_state === \"string\" ? report.gcode_state.trim().toUpperCase() : \"\";\nconst state = incoming || sample?.state;\nif (!state) return null;\nconst counting = s => s === \"PREPARE\" || s === \"RUNNING\";\nconst seconds = (sample?.seconds ?? 0) + (sample && counting(sample.state) ? (now - sample.time)/1000 : 0);\nconst lastWrite = sample?.lastWrite ?? now;\nconst write = !sample || state !== sample.state || now - lastWrite >= 10000;\ncontext.set(\"sample\",{state,time:now,seconds:write ? 0 : seconds,lastWrite:write ? now : lastWrite});\nif (!write) return null;\nnode.status({fill:counting(state) ? \"green\" : \"grey\",shape:\"dot\",text:state});\nmsg.payload = {PrintSeconds:seconds};\nreturn msg;",
+        "outputs": 1,
+        "initialize": "context.set(\"sample\", undefined);",
+        "x": 690,
+        "y": 480,
+        "wires": [
+            [
+                "4ada59309df52339"
+            ]
+        ]
+    },
+    {
+        "id": "713ae4b151fdb14c",
+        "type": "status",
+        "z": "bfc065751813e474",
+        "name": "X1C Verbindung",
+        "scope": [
+            "aa0133dc67a10001"
+        ],
+        "x": 430,
+        "y": 540,
+        "wires": [
+            [
+                "1d8e6e2d401514ac",
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "de78b22a10000003",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "X1C Dashboard-Status",
+        "func": "const now = Date.now();\nlet s = context.get('state') || {};\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    s.on = fields.Status;\n    s.powerTime = now;\n    if (!s.on) delete s.print;\n}\nconst p = msg.payload?.print;\nif (p && !msg.retain && typeof p.gcode_state === 'string') {\n    s.print = {state:p.gcode_state, percent:p.mc_percent, minutes:p.mc_remaining_time, time:now};\n}\ncontext.set('state', s);\nconst known = now - s.powerTime < 25000;\nconst print = s.print;\nlet label = 'Steckdosenstatus unbekannt';\nif (known && !s.on) label = 'X1C ausgeschaltet';\nif (known && s.on) {\n    label = 'Steckdose ein · warte auf X1C';\n    if (print && now - print.time < 30000) {\n        const labels = {RUNNING:'Druckt', PAUSE:'Pausiert', FINISH:'Fertig', IDLE:'Bereit', PREPARE:'Vorbereitung', FAILED:'Fehlgeschlagen'};\n        label = labels[print.state] || print.state;\n        if (print.state === 'RUNNING') {\n            if (Number.isFinite(print.percent)) label += ' · ' + print.percent + ' %';\n            if (Number.isFinite(print.minutes)) label += ' · noch ' + print.minutes + ' min';\n        }\n    }\n}\nconst due = flow.get('x1cShutdownDue');\nconst shutdownTime = due ? new Date(due).toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'}) : '';\nconst view = {label, canStart:known && !s.on, shutdownTime};\nif (typeof msg.payload !== 'number' && JSON.stringify(view) === context.get('lastView')) return null;\ncontext.set('lastView', JSON.stringify(view));\nreturn {payload:view};",
+        "outputs": 1,
+        "initialize": "context.set('lastView', null); context.set('state', {});",
+        "x": 475,
+        "y": 660,
+        "wires": [
+            [
+                "de78b22a10000004"
+            ]
+        ]
+    },
+    {
+        "id": "de78b22a10000004",
+        "type": "ui_template",
+        "z": "bfc065751813e474",
+        "group": "de78b22a10000002",
+        "name": "Bambu X1C bedienen",
+        "order": 1,
+        "width": "6",
+        "height": "4",
+        "format": "<div layout=\"column\" layout-padding>\n<div aria-live=\"polite\">{{msg.payload.label || 'Warte auf Gerätestatus'}}</div>\n<md-button class=\"md-raised md-primary\" ng-if=\"msg.payload.canStart\" ng-click=\"send({topic:'x1c/power-on'})\">X1C einschalten</md-button>\n<div ng-if=\"msg.payload.shutdownTime\">Abschaltung um {{msg.payload.shutdownTime}} Uhr</div>\n<md-button class=\"md-raised\" ng-if=\"msg.payload.shutdownTime\" ng-click=\"send({topic:'x1c/cancel-shutdown'})\">Eingeschaltet lassen</md-button>\n<a style=\"color:#9edfff;text-decoration:underline\" href=\"http://192.168.178.53:3000/d/buBwAHWgk/3d-printer\" target=\"_blank\" rel=\"noopener\">Messwerte in Grafana öffnen</a>\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "x": 720,
+        "y": 660,
+        "wires": [
+            [
+                "de78b22a10000005",
+                "ff1c000000000001"
+            ]
+        ]
+    },
+    {
+        "id": "de78b22a10000005",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Nur Drucker einschalten",
+        "func": "if (msg.topic !== 'x1c/power-on') return null;\nreturn {payload: JSON.stringify({id:Date.now(), src:'x1c-dashboard', method:'Switch.Set', params:{id:1, on:true}}), retain:false, qos:0};",
+        "outputs": 1,
+        "x": 720,
+        "y": 720,
+        "wires": [
+            [
+                "7fdb3f3860de1897"
+            ]
+        ]
+    },
+    {
+        "id": "ff1c000000000001",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "1 Stunde nach Druckende",
+        "func": "const now = Date.now();\nlet last = context.get('last') || {};\nconst originalDue = flow.get('x1cShutdownDue') || 0;\nlet due = originalDue;\nlet command = null;\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    context.set('power', {on: fields.Status, time: now});\n}\nconst power = context.get('power');\nconst freshPower = power?.on && now >= power.time && now - power.time < 25000;\nif (msg.status || !freshPower || now < last.time || now - last.time > 30000) {\n    last = {};\n    due = 0;\n}\nconst p = msg.payload?.print;\nconst state = !msg.retain && (!p?.command || p.command === 'push_status')\n    && typeof p?.gcode_state === 'string' && p.gcode_state.trim().toUpperCase();\nif (msg.topic === 'x1c/cancel-shutdown') due = 0;\nif (state && freshPower) {\n    if (state !== 'FINISH') {\n        due = 0;\n    } else if (['RUNNING','PAUSE','PREPARE'].includes(last.state)) {\n        due = now + 3600000;\n    } else if (due && now >= due) {\n        due = 0;\n        command = {payload:{id:1,on:false}, requestTimeout:5000};\n    }\n    last = {state, time:now};\n}\ncontext.set('last', last);\nif (due !== originalDue) flow.set('x1cShutdownDue', due);\nreturn [command, due !== originalDue ? {topic:'x1c/timer-updated'} : null];",
+        "outputs": 2,
+        "initialize": "context.set('last', {}); context.set('power', null); flow.set('x1cShutdownDue', 0);",
+        "finalize": "flow.set('x1cShutdownDue', 0);",
+        "x": 420,
+        "y": 820,
+        "wires": [
+            [
+                "ff1c000000000002"
+            ],
+            [
+                "de78b22a10000003"
+            ]
+        ]
+    },
+    {
+        "id": "ff1c000000000002",
+        "type": "http request",
+        "z": "bfc065751813e474",
+        "name": "X1C ausschalten · Kanal 1",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://192.168.178.128/rpc/Switch.Set",
+        "persist": false,
+        "senderr": false,
+        "headers": [],
+        "x": 715,
+        "y": 820,
+        "wires": [
+            [
+                "ff1c000000000003"
+            ]
+        ]
+    },
+    {
+        "id": "ff1c000000000003",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Schaltergebnis prüfen",
+        "func": "if (msg.statusCode !== 200 || typeof msg.payload?.was_on !== 'boolean') {\n    node.warn('X1C-Abschaltung vom Shelly nicht bestätigt');\n    return null;\n}\nnode.log('X1C-Abschaltung vom Shelly bestätigt');\nreturn {payload:Date.now()};",
+        "outputs": 1,
+        "x": 990,
+        "y": 820,
+        "wires": [
+            [
+                "bec20b1469c99c4e"
+            ]
+        ]
+    },
+    {
         "id": "ec60b9ae.61c308",
         "type": "debug",
         "z": "8c0dc70a.3a1008",
@@ -19885,595 +20453,5 @@
             ]
         ],
         "icon": "font-awesome/fa-home"
-    },
-    {
-        "id": "a1b2c3d4e5f60102",
-        "type": "http in",
-        "z": "344fbe0b07290aa3",
-        "name": "waipu REC",
-        "url": "/waipu/rec",
-        "method": "post",
-        "upload": false,
-        "x": 130,
-        "y": 100,
-        "wires": [
-            [
-                "a1b2c3d4e5f60103"
-            ]
-        ]
-    },
-    {
-        "id": "a1b2c3d4e5f60103",
-        "type": "function",
-        "z": "344fbe0b07290aa3",
-        "name": "REC prüfen und umschalten",
-        "func": "if (msg.req.headers[\"x-waipu-rec-key\"] !== \"fc6353f99970483b80275f0744c252c4\") { msg.statusCode = 403; msg.payload = \"\"; return [null, msg]; }\nmsg.statusCode = 204; msg.payload = \"\";\nreturn [{payload:{id:Date.now()%2147483647,src:\"waipu-rec\",method:\"Switch.Toggle\",params:{id:0}}}, msg];",
-        "outputs": 2,
-        "noerr": 0,
-        "x": 370,
-        "y": 100,
-        "wires": [
-            [
-                "a1b2c3d4e5f60104"
-            ],
-            [
-                "a1b2c3d4e5f60105"
-            ]
-        ]
-    },
-    {
-        "id": "a1b2c3d4e5f60104",
-        "type": "mqtt out",
-        "z": "344fbe0b07290aa3",
-        "name": "Weihnachtsbaum ShellyPlug11",
-        "topic": "ShellyPlug11/rpc",
-        "qos": "0",
-        "retain": "false",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 650,
-        "y": 80,
-        "wires": []
-    },
-    {
-        "id": "a1b2c3d4e5f60105",
-        "type": "http response",
-        "z": "344fbe0b07290aa3",
-        "name": "HTTP Antwort",
-        "statusCode": "",
-        "headers": {},
-        "x": 640,
-        "y": 140,
-        "wires": []
-    },
-    {
-        "id": "607680fd3557fffb",
-        "type": "inject",
-        "z": "bfc065751813e474",
-        "name": "Alle 10 Sekunden",
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "repeat": "10",
-        "once": true,
-        "onceDelay": 1,
-        "payload": "",
-        "payloadType": "date",
-        "x": 130,
-        "y": 100,
-        "wires": [
-            [
-                "bec20b1469c99c4e",
-                "de78b22a10000003",
-                "ff1c000000000001"
-            ]
-        ]
-    },
-    {
-        "id": "bec20b1469c99c4e",
-        "type": "function",
-        "z": "bfc065751813e474",
-        "name": "Status für Kanal 1 anfordern",
-        "func": "const id = Date.now();\nflow.set(\"x1cRequest\", id);\nmsg.payload = JSON.stringify({id, src:\"nodered-x1c\", method:\"Switch.GetStatus\", params:{id:1}});\nreturn msg;",
-        "outputs": 1,
-        "x": 400,
-        "y": 100,
-        "wires": [
-            [
-                "7fdb3f3860de1897"
-            ]
-        ]
-    },
-    {
-        "id": "7fdb3f3860de1897",
-        "type": "mqtt out",
-        "z": "bfc065751813e474",
-        "name": "Status abfragen",
-        "topic": "ShellyStrip1/rpc",
-        "qos": "0",
-        "retain": "false",
-        "broker": "19cf2a10.f9d4a6",
-        "x": 720,
-        "y": 100,
-        "wires": []
-    },
-    {
-        "id": "fc140da632ca194c",
-        "type": "mqtt in",
-        "z": "bfc065751813e474",
-        "name": "X1C RPC-Antwort",
-        "topic": "nodered-x1c/rpc",
-        "qos": "0",
-        "datatype": "utf8",
-        "broker": "19cf2a10.f9d4a6",
-        "inputs": 0,
-        "x": 140,
-        "y": 200,
-        "wires": [
-            [
-                "4e30dc8f54fb0397"
-            ]
-        ]
-    },
-    {
-        "id": "4e30dc8f54fb0397",
-        "type": "function",
-        "z": "bfc065751813e474",
-        "name": "Frische Messwerte",
-        "func": "if (msg.retain) return null;\nlet packet;\ntry { packet = JSON.parse(msg.payload); } catch { return null; }\nconst request = flow.get(\"x1cRequest\");\nif (!packet || !request || packet.id !== request || Date.now()-request > 9500) return null;\nconst s = packet.result;\nif (!s || s.id !== 1) return null;\nconst fields = {};\nfor (const [key,value] of Object.entries({APower:s.apower,Voltage:s.voltage,Current:s.current,PowerFactor:s.pf,AEnergy_total:s.aenergy?.total})) {\n    if (Number.isFinite(value)) fields[key] = value;\n}\nif (typeof s.output === \"boolean\") fields.Status = s.output;\nif (!Object.keys(fields).length) return null;\nflow.set(\"x1cRequest\", null);\nconst stamp = new Date().toLocaleTimeString(\"de-DE\",{timeZone:\"Europe/Berlin\"});\nconst power = fields.APower === undefined ? \"Leistung fehlt\" : fields.APower + \" W\";\nnode.status({fill:\"green\",shape:\"dot\",text:stamp + \" · \" + power});\nclearTimeout(context.get(\"watchdog\"));\ncontext.set(\"watchdog\",setTimeout(()=>node.status({fill:\"yellow\",shape:\"ring\",text:\"Keine Antwort · zuletzt \" + stamp}),22000));\nconst now = Date.now();\nconst month = new Intl.DateTimeFormat(\"sv-SE\",{timeZone:\"Europe/Berlin\",year:\"numeric\",month:\"2-digit\"}).format(now);\nconst previous = context.get(\"lastEnergy\");\nif (fields.AEnergy_total !== undefined) {\n    if (previous && (previous.month === month || now - previous.time <= 20000) && fields.AEnergy_total >= previous.wh) {\n        fields.Energy_kWh = (fields.AEnergy_total - previous.wh) / 1000;\n    }\n    context.set(\"lastEnergy\",{wh:fields.AEnergy_total, month, time:now});\n}\nmsg.payload = [fields,{Month:month}];\nreturn msg;",
-        "outputs": 1,
-        "initialize": "node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf Kanal 1\"});",
-        "finalize": "clearTimeout(context.get(\"watchdog\"));",
-        "x": 400,
-        "y": 200,
-        "wires": [
-            [
-                "4ada59309df52339",
-                "de78b22a10000003",
-                "ff1c000000000001"
-            ]
-        ]
-    },
-    {
-        "id": "4ada59309df52339",
-        "type": "influxdb out",
-        "z": "bfc065751813e474",
-        "influxdb": "e3f4c3e8.b52ee",
-        "name": "BambuX1C · one_year",
-        "measurement": "BambuX1C",
-        "precision": "",
-        "retentionPolicy": "one_year",
-        "x": 720,
-        "y": 200,
-        "wires": []
-    },
-    {
-        "id": "aa0133dc67a10001",
-        "type": "mqtt in",
-        "z": "bfc065751813e474",
-        "name": "X1C Status",
-        "topic": "device/00M09C433001064/report",
-        "qos": "0",
-        "datatype": "json",
-        "broker": "aa0133dc67a10004",
-        "inputs": 0,
-        "x": 120,
-        "y": 340,
-        "wires": [
-            [
-                "aa0133dc67a10002",
-                "1d8e6e2d401514ac",
-                "de78b22a10000003",
-                "ff1c000000000001"
-            ]
-        ]
-    },
-    {
-        "id": "aa0133dc67a10002",
-        "type": "function",
-        "z": "bfc065751813e474",
-        "name": "Gemeldete Messwerte",
-        "func": "const report = msg.payload?.print;\nif (!report) return null;\nconst fields = {};\nfor (const key of ['nozzle_temper', 'bed_temper', 'chamber_temper', 'mc_percent', 'mc_remaining_time']) {\n    const chamber = report.device?.ctc?.info?.temp;\n    const value = key === 'chamber_temper' && report[key] == null && Number.isInteger(chamber)\n        ? chamber & 0xffff\n        : report[key];\n    if (typeof value !== 'number' && !(typeof value === 'string' && value.trim())) continue;\n    const number = Number(value);\n    if (Number.isFinite(number)) fields[key] = number;\n}\nif (typeof report.gcode_state === 'string' && report.gcode_state.trim()) {\n    fields.gcode_state = report.gcode_state.trim();\n}\nif (!Object.keys(fields).length) return null;\nmsg.payload = fields;\nreturn msg;",
-        "outputs": 1,
-        "x": 395,
-        "y": 340,
-        "wires": [
-            [
-                "aa0133dc67a10003"
-            ]
-        ]
-    },
-    {
-        "id": "aa0133dc67a10003",
-        "type": "influxdb out",
-        "z": "bfc065751813e474",
-        "influxdb": "e3f4c3e8.b52ee",
-        "name": "X1C-Telemetrie · one_year",
-        "measurement": "X1C_Telemetrie",
-        "precision": "",
-        "retentionPolicy": "one_year",
-        "x": 730,
-        "y": 340,
-        "wires": []
-    },
-    {
-        "id": "1d8e6e2d401514ac",
-        "type": "function",
-        "z": "bfc065751813e474",
-        "name": "Druckzeit aus gcode_state",
-        "func": "if (msg.status) {\n    context.set(\"sample\", undefined);\n    node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf frischen Druckerstatus\"});\n    return null;\n}\nconst report = msg.payload?.print;\nif (!report || msg.retain || (report.command && report.command !== \"push_status\")) return null;\nconst now = Date.now();\nlet sample = context.get(\"sample\");\nif (sample && (now < sample.time || now - sample.time > 30000)) sample = undefined;\nconst incoming = typeof report.gcode_state === \"string\" ? report.gcode_state.trim().toUpperCase() : \"\";\nconst state = incoming || sample?.state;\nif (!state) return null;\nconst counting = s => s === \"PREPARE\" || s === \"RUNNING\";\nconst seconds = (sample?.seconds ?? 0) + (sample && counting(sample.state) ? (now - sample.time)/1000 : 0);\nconst lastWrite = sample?.lastWrite ?? now;\nconst write = !sample || state !== sample.state || now - lastWrite >= 10000;\ncontext.set(\"sample\",{state,time:now,seconds:write ? 0 : seconds,lastWrite:write ? now : lastWrite});\nif (!write) return null;\nnode.status({fill:counting(state) ? \"green\" : \"grey\",shape:\"dot\",text:state});\nmsg.payload = {PrintSeconds:seconds};\nreturn msg;",
-        "outputs": 1,
-        "initialize": "context.set(\"sample\", undefined);",
-        "x": 690,
-        "y": 480,
-        "wires": [
-            [
-                "4ada59309df52339"
-            ]
-        ]
-    },
-    {
-        "id": "713ae4b151fdb14c",
-        "type": "status",
-        "z": "bfc065751813e474",
-        "name": "X1C Verbindung",
-        "scope": [
-            "aa0133dc67a10001"
-        ],
-        "x": 430,
-        "y": 540,
-        "wires": [
-            [
-                "1d8e6e2d401514ac",
-                "ff1c000000000001"
-            ]
-        ]
-    },
-    {
-        "id": "de78b22a10000003",
-        "type": "function",
-        "z": "bfc065751813e474",
-        "name": "X1C Dashboard-Status",
-        "func": "const now = Date.now();\nlet s = context.get('state') || {};\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    s.on = fields.Status;\n    s.powerTime = now;\n    if (!s.on) delete s.print;\n}\nconst p = msg.payload?.print;\nif (p && !msg.retain && typeof p.gcode_state === 'string') {\n    s.print = {state:p.gcode_state, percent:p.mc_percent, minutes:p.mc_remaining_time, time:now};\n}\ncontext.set('state', s);\nconst known = now - s.powerTime < 25000;\nconst print = s.print;\nlet label = 'Steckdosenstatus unbekannt';\nif (known && !s.on) label = 'X1C ausgeschaltet';\nif (known && s.on) {\n    label = 'Steckdose ein · warte auf X1C';\n    if (print && now - print.time < 30000) {\n        const labels = {RUNNING:'Druckt', PAUSE:'Pausiert', FINISH:'Fertig', IDLE:'Bereit', PREPARE:'Vorbereitung', FAILED:'Fehlgeschlagen'};\n        label = labels[print.state] || print.state;\n        if (print.state === 'RUNNING') {\n            if (Number.isFinite(print.percent)) label += ' · ' + print.percent + ' %';\n            if (Number.isFinite(print.minutes)) label += ' · noch ' + print.minutes + ' min';\n        }\n    }\n}\nconst due = flow.get('x1cShutdownDue');\nconst shutdownTime = due ? new Date(due).toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'}) : '';\nconst view = {label, canStart:known && !s.on, shutdownTime};\nif (typeof msg.payload !== 'number' && JSON.stringify(view) === context.get('lastView')) return null;\ncontext.set('lastView', JSON.stringify(view));\nreturn {payload:view};",
-        "outputs": 1,
-        "initialize": "context.set('lastView', null); context.set('state', {});",
-        "x": 475,
-        "y": 660,
-        "wires": [
-            [
-                "de78b22a10000004"
-            ]
-        ]
-    },
-    {
-        "id": "de78b22a10000004",
-        "type": "ui_template",
-        "z": "bfc065751813e474",
-        "group": "de78b22a10000002",
-        "name": "Bambu X1C bedienen",
-        "order": 1,
-        "width": "6",
-        "height": "4",
-        "format": "<div layout=\"column\" layout-padding>\n<div aria-live=\"polite\">{{msg.payload.label || 'Warte auf Gerätestatus'}}</div>\n<md-button class=\"md-raised md-primary\" ng-if=\"msg.payload.canStart\" ng-click=\"send({topic:'x1c/power-on'})\">X1C einschalten</md-button>\n<div ng-if=\"msg.payload.shutdownTime\">Abschaltung um {{msg.payload.shutdownTime}} Uhr</div>\n<md-button class=\"md-raised\" ng-if=\"msg.payload.shutdownTime\" ng-click=\"send({topic:'x1c/cancel-shutdown'})\">Eingeschaltet lassen</md-button>\n<a style=\"color:#9edfff;text-decoration:underline\" href=\"http://192.168.178.53:3000/d/buBwAHWgk/3d-printer\" target=\"_blank\" rel=\"noopener\">Messwerte in Grafana öffnen</a>\n</div>",
-        "storeOutMessages": false,
-        "fwdInMessages": false,
-        "resendOnRefresh": false,
-        "templateScope": "local",
-        "x": 720,
-        "y": 660,
-        "wires": [
-            [
-                "de78b22a10000005",
-                "ff1c000000000001"
-            ]
-        ]
-    },
-    {
-        "id": "de78b22a10000005",
-        "type": "function",
-        "z": "bfc065751813e474",
-        "name": "Nur Drucker einschalten",
-        "func": "if (msg.topic !== 'x1c/power-on') return null;\nreturn {payload: JSON.stringify({id:Date.now(), src:'x1c-dashboard', method:'Switch.Set', params:{id:1, on:true}}), retain:false, qos:0};",
-        "outputs": 1,
-        "x": 720,
-        "y": 720,
-        "wires": [
-            [
-                "7fdb3f3860de1897"
-            ]
-        ]
-    },
-    {
-        "id": "ff1c000000000001",
-        "z": "bfc065751813e474",
-        "type": "function",
-        "name": "1 Stunde nach Druckende",
-        "func": "const now = Date.now();\nlet last = context.get('last') || {};\nconst originalDue = flow.get('x1cShutdownDue') || 0;\nlet due = originalDue;\nlet command = null;\nconst fields = Array.isArray(msg.payload) && msg.payload[0];\nif (typeof fields?.Status === 'boolean') {\n    context.set('power', {on: fields.Status, time: now});\n}\nconst power = context.get('power');\nconst freshPower = power?.on && now >= power.time && now - power.time < 25000;\nif (msg.status || !freshPower || now < last.time || now - last.time > 30000) {\n    last = {};\n    due = 0;\n}\nconst p = msg.payload?.print;\nconst state = !msg.retain && (!p?.command || p.command === 'push_status')\n    && typeof p?.gcode_state === 'string' && p.gcode_state.trim().toUpperCase();\nif (msg.topic === 'x1c/cancel-shutdown') due = 0;\nif (state && freshPower) {\n    if (state !== 'FINISH') {\n        due = 0;\n    } else if (['RUNNING','PAUSE','PREPARE'].includes(last.state)) {\n        due = now + 3600000;\n    } else if (due && now >= due) {\n        due = 0;\n        command = {payload:{id:1,on:false}, requestTimeout:5000};\n    }\n    last = {state, time:now};\n}\ncontext.set('last', last);\nif (due !== originalDue) flow.set('x1cShutdownDue', due);\nreturn [command, due !== originalDue ? {topic:'x1c/timer-updated'} : null];",
-        "outputs": 2,
-        "initialize": "context.set('last', {}); context.set('power', null); flow.set('x1cShutdownDue', 0);",
-        "finalize": "flow.set('x1cShutdownDue', 0);",
-        "x": 420,
-        "y": 820,
-        "wires": [
-            [
-                "ff1c000000000002"
-            ],
-            [
-                "de78b22a10000003"
-            ]
-        ]
-    },
-    {
-        "id": "ff1c000000000002",
-        "z": "bfc065751813e474",
-        "type": "http request",
-        "name": "X1C ausschalten · Kanal 1",
-        "method": "POST",
-        "ret": "obj",
-        "paytoqs": "ignore",
-        "url": "http://192.168.178.128/rpc/Switch.Set",
-        "persist": false,
-        "senderr": false,
-        "headers": [],
-        "x": 715,
-        "y": 820,
-        "wires": [
-            [
-                "ff1c000000000003"
-            ]
-        ]
-    },
-    {
-        "id": "ff1c000000000003",
-        "z": "bfc065751813e474",
-        "type": "function",
-        "name": "Schaltergebnis prüfen",
-        "outputs": 1,
-        "func": "if (msg.statusCode !== 200 || typeof msg.payload?.was_on !== 'boolean') {\n    node.warn('X1C-Abschaltung vom Shelly nicht bestätigt');\n    return null;\n}\nnode.log('X1C-Abschaltung vom Shelly bestätigt');\nreturn {payload:Date.now()};",
-        "x": 990,
-        "y": 820,
-        "wires": [
-            [
-                "bec20b1469c99c4e"
-            ]
-        ]
-    },
-    {
-        "id": "ca45be1000000001",
-        "type": "ui_tab",
-        "name": "Einstellungen",
-        "icon": "settings",
-        "order": 4,
-        "disabled": false,
-        "hidden": false
-    },
-    {
-        "id": "ca45be1000000002",
-        "type": "ui_group",
-        "name": "Stromkosten",
-        "tab": "ca45be1000000001",
-        "order": 1,
-        "disp": true,
-        "width": "6",
-        "collapse": false
-    },
-    {
-        "id": "ca45be1000000003",
-        "type": "ui_template",
-        "z": "6f61cfd3.3d721",
-        "name": "Strompreis für beide Dashboards",
-        "x": 200,
-        "y": 1200,
-        "wires": [
-            [
-                "ca45be1000000004"
-            ]
-        ],
-        "group": "ca45be1000000002",
-        "order": 1,
-        "width": "6",
-        "height": "4",
-        "format": "<div layout=\"column\" layout-padding><div aria-live=\"polite\">{{msg.payload.status || 'Strompreis wird geladen …'}}</div>\n<form ng-submit=\"send({topic:'save-price',payload:priceInput}); priceInput=''\">\n<label>Strompreis (ct/kWh)<input aria-label=\"Strompreis (ct/kWh)\" ng-model=\"priceInput\" type=\"text\" inputmode=\"decimal\" placeholder=\"32,94\" required style=\"width:7em;margin-left:8px\"></label>\n<md-button class=\"md-raised md-primary\" type=\"submit\" ng-disabled=\"!priceInput\">Speichern</md-button></form></div>",
-        "storeOutMessages": false,
-        "fwdInMessages": false,
-        "resendOnRefresh": false,
-        "templateScope": "local"
-    },
-    {
-        "id": "ca45be1000000004",
-        "type": "function",
-        "z": "6f61cfd3.3d721",
-        "name": "Cent-Eingabe prüfen",
-        "x": 480,
-        "y": 1200,
-        "wires": [
-            [
-                "ca45be1000000005"
-            ],
-            [
-                "ca45be1000000003"
-            ]
-        ],
-        "outputs": 2,
-        "func": "if (msg.topic !== 'save-price') return null;\nconst input = String(msg.payload).trim().replace(',', '.');\nif (!/^\\d{1,4}(\\.\\d{1,2})?$/.test(input)) return [null,{socketid:msg.socketid,payload:{status:'Bitte Cent pro kWh mit höchstens zwei Nachkommastellen eingeben.'}}];\nconst ct = Number(input);\nreturn [{payload:'Haushalt_Strompreis ct_kwh='+ct+',eur_kwh=\"'+(ct/100).toFixed(4)+'\"',headers:{'Content-Type':'text/plain'}},null];"
-    },
-    {
-        "id": "ca45be1000000005",
-        "type": "http request",
-        "z": "6f61cfd3.3d721",
-        "name": "Tarif dauerhaft speichern",
-        "x": 720,
-        "y": 1200,
-        "wires": [
-            [
-                "ca45be1000000006"
-            ]
-        ],
-        "method": "POST",
-        "url": "http://influxdb:8086/write?db=HomeAutomation&rp=autogen",
-        "ret": "txt",
-        "paytoqs": "ignore",
-        "persist": false,
-        "senderr": false
-    },
-    {
-        "id": "ca45be1000000006",
-        "type": "function",
-        "z": "6f61cfd3.3d721",
-        "name": "Speicherung prüfen",
-        "x": 950,
-        "y": 1200,
-        "wires": [
-            [
-                "ca45be1000000007"
-            ],
-            [
-                "ca45be1000000003"
-            ]
-        ],
-        "outputs": 2,
-        "func": "return msg.statusCode === 204 ? [{},null] : [null,{payload:{status:'Speichern fehlgeschlagen. Bitte erneut versuchen.'}}];"
-    },
-    {
-        "id": "ca45be1000000009",
-        "type": "inject",
-        "z": "6f61cfd3.3d721",
-        "name": "Gespeicherten Preis laden",
-        "x": 210,
-        "y": 1300,
-        "wires": [
-            [
-                "ca45be1000000007"
-            ]
-        ],
-        "props": [
-            {
-                "p": "payload"
-            }
-        ],
-        "once": true,
-        "onceDelay": 1,
-        "repeat": "",
-        "payload": "",
-        "payloadType": "date"
-    },
-    {
-        "id": "ca45be1000000007",
-        "type": "http request",
-        "z": "6f61cfd3.3d721",
-        "name": "Aktuellen Tarif lesen",
-        "x": 500,
-        "y": 1300,
-        "wires": [
-            [
-                "ca45be1000000008"
-            ]
-        ],
-        "method": "GET",
-        "url": "http://influxdb:8086/query?db=HomeAutomation&q=SELECT+last%28%22ct_kwh%22%29+FROM+%22autogen%22.%22Haushalt_Strompreis%22",
-        "ret": "obj",
-        "paytoqs": "ignore",
-        "persist": false,
-        "senderr": false
-    },
-    {
-        "id": "ca45be1000000008",
-        "type": "function",
-        "z": "6f61cfd3.3d721",
-        "name": "Gespeicherten Preis anzeigen",
-        "x": 775,
-        "y": 1300,
-        "wires": [
-            [
-                "ca45be1000000003"
-            ]
-        ],
-        "outputs": 1,
-        "func": "const ct=msg.payload?.results?.[0]?.series?.[0]?.values?.[0]?.[1];\nlet status='Noch kein Strompreis gespeichert';\nif (msg.statusCode !== 200 || msg.payload?.results?.[0]?.error) status='Strompreis konnte nicht geladen werden';\nelse if (Number.isFinite(ct)) status='Gespeichert: '+ct.toLocaleString('de-DE',{minimumFractionDigits:2})+' ct/kWh';\nreturn {payload:{status}};"
-    },
-    {
-        "type": "ui_template",
-        "id": "afb0010000000001",
-        "z": "7e5a345d.05161c",
-        "group": "8e157408.1ce3a8",
-        "name": "Wohnung · Gestaltung und Wetterdetails",
-        "className": "wohn-weather",
-        "order": 5,
-        "width": "8",
-        "height": "1",
-        "format": "<style>\nbody:has(#Tab_Wohnung) {background:#172128!important}\nbody:has(#Tab_Wohnung) md-content {background-color:#172128!important}\nbody:has(#Tab_Wohnung) md-toolbar {background:#203139!important;color:#f2f5f4!important}\n#Tab_Wohnung {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;align-items:start;gap:16px;width:min(1040px,94%)!important;margin:18px auto!important;min-height:0!important;height:auto!important;padding-bottom:24px;color:#f2f5f4}\n#Tab_Wohnung ui-card-panel {position:static!important;transform:none!important;width:100%!important;min-width:0;margin:0!important}\n#Tab_Wohnung ui-card-panel {background:transparent!important;border:0!important;box-shadow:none!important}\n#Tab_Wohnung .wohn-sub {background:transparent!important}\n#Tab_Wohnung .nr-dashboard-cardpanel {display:block!important;background:#243139;border:1px solid #394950;border-radius:12px;padding:14px 20px;box-sizing:border-box}\n#Tab_Wohnung .nr-dashboard-cardtitle {color:#eef5f3;font-size:21px;font-weight:600;background:transparent}\n#Tab_Wohnung .nr-dashboard-cardcontainer {position:static!important;display:flex;flex-direction:column;width:100%!important;height:auto!important}\n#Tab_Wohnung md-card {position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:auto!important;min-height:0;transform:none!important;margin:0!important;background:transparent!important;color:#f2f5f4!important;box-shadow:none;padding:0!important}\n#Tab_Wohnung .nr-dashboard-slider {border-top:1px solid #405057;padding:8px 0 0!important;display:block;--accent:#74d7c6}\n#Tab_Wohnung .nr-dashboard-slider p.label {width:auto!important;margin:0;font-size:16px;font-weight:500;line-height:24px}\n#Tab_Wohnung md-slider {width:100%;margin:0!important;height:32px}\n#Tab_Wohnung .md-slider-wrapper {height:32px}\n#Tab_Wohnung md-slider .md-track-container {top:16px}\n#Tab_Wohnung md-slider .md-thumb-container {top:-6px}\n#Tab_Wohnung md-slider .md-track-fill,#Tab_Wohnung md-slider .md-thumb:after {background-color:var(--accent)!important;border-color:var(--accent)!important}\n#Tab_Wohnung md-slider .md-sign {display:none!important}\n#Tab_Wohnung .md-slider-wrapper:after {content:attr(aria-valuenow) \" %\";position:absolute;right:0;top:-23px;line-height:22px;font-weight:600;font-variant-numeric:tabular-nums;color:#f2f5f4;pointer-events:none}\n#Wohnung_Heizung .nr-dashboard-slider {--accent:#f1bf79}\n#Wohnung_Heizung .wohn-temp .md-slider-wrapper:after {content:attr(aria-valuenow) \" °C\"}\n#Tab_Wohnung .wohn-sub {font-size:15px;margin:12px 0 6px}\n#Tab_Wohnung details {color:#c0d0d5;font-size:14px;margin:4px 0 8px;line-height:1.4}\n#Tab_Wohnung summary {cursor:pointer;padding:3px 0}\n#Tab_Wohnung details p {margin:4px 0 8px;white-space:normal;overflow-wrap:anywhere}\n#Tab_Wohnung .wohn-reset {display:none!important}\n#Wohnung_Heizung:has(.wohn-maint details[open]) .wohn-reset {display:flex!important}\n#Tab_Wohnung .md-button {min-height:38px;border-radius:7px;letter-spacing:normal;text-transform:none;font-weight:550}\n#Tab_Wohnung .wohn-reset .md-button {background:#33454e;color:#edf4f3;margin:4px 0}\n#Wohnung_Wetter,#Wohnung_Beleuchtung {grid-column:1/-1}\n#Wohnung_Wetter .nr-dashboard-cardcontainer,#Wohnung_Beleuchtung .nr-dashboard-cardcontainer {flex-direction:row;align-items:center;gap:8px 20px;flex-wrap:wrap}\n#Wohnung_Wetter md-card,#Wohnung_Beleuchtung md-card {width:auto!important}\n#Wohnung_Wetter .nr-dashboard-text {gap:8px}\n#Wohnung_Wetter .wohn-secondary {display:none!important}\n#Wohnung_Wetter:has(details[open]) .wohn-secondary {display:flex!important}\n#Wohnung_Beleuchtung .nr-dashboard-button {min-width:90px}\n#Wohnung_Beleuchtung .md-button {border:1px solid #70878f;padding:0 12px!important;margin:3px 0}\n#Wohnung_Beleuchtung .nr-dashboard-switch {min-width:142px}\n#Tab_Wohnung .nr-dashboard-switch {gap:10px}\n@media(max-width:720px){#Tab_Wohnung {grid-template-columns:minmax(0,1fr);gap:12px;width:94%!important;margin:12px auto!important}#Tab_Wohnung .nr-dashboard-cardpanel{padding:12px 15px}}\n</style><details><summary>Wetterdetails</summary></details>",
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false,
-        "wires": [
-            []
-        ],
-        "x": 1220,
-        "y": 1560
-    },
-    {
-        "type": "ui_template",
-        "id": "afb0010000000002",
-        "z": "91664054ca0d678e",
-        "group": "5b512b5d.99aec4",
-        "name": "Luftfeuchte · Abschnitt",
-        "className": "",
-        "order": 11,
-        "width": "8",
-        "height": "1",
-        "format": "<h3 class=\"wohn-sub\">Luftfeuchte · Sollwert</h3>",
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false,
-        "wires": [
-            []
-        ],
-        "x": 1220,
-        "y": 1800
-    },
-    {
-        "type": "ui_template",
-        "id": "afb0010000000003",
-        "z": "91664054ca0d678e",
-        "group": "5b512b5d.99aec4",
-        "name": "Wartung anzeigen",
-        "className": "wohn-maint",
-        "order": 15,
-        "width": "8",
-        "height": "1",
-        "format": "<details><summary>Luftbefeuchter warten</summary></details>",
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false,
-        "wires": [
-            []
-        ],
-        "x": 1220,
-        "y": 1960
-    },
-    {
-        "id": "afb0010000000004",
-        "type": "ui_template",
-        "z": "303a8ac7.4ea1c6",
-        "g": "d8d1de94.dfe9",
-        "group": "ae60322a.3a15c",
-        "name": "Regalbeleuchtung · Überschrift",
-        "order": 1,
-        "width": "3",
-        "height": "1",
-        "format": "<strong>Regalbeleuchtung</strong>",
-        "templateScope": "local",
-        "fwdInMessages": false,
-        "storeOutMessages": false,
-        "resendOnRefresh": false,
-        "wires": [
-            []
-        ],
-        "x": 640,
-        "y": 820
     }
 ]
