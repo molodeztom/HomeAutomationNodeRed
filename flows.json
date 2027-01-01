@@ -1116,7 +1116,13 @@
             "686e6c79fd2021ef",
             "5f2e8f5c28f01832",
             "023466c3aea9c505",
-            "41fcb6862098c9ac"
+            "41fcb6862098c9ac",
+            "a4257bd3de1e0a01",
+            "a4257bd3de1e0a02",
+            "a4257bd3de1e0a03",
+            "a4257bd3de1e0a06",
+            "a4257bd3de1e0a04",
+            "a4257bd3de1e0a05"
         ],
         "x": 14,
         "y": 39
@@ -6199,7 +6205,8 @@
         "y": 380,
         "wires": [
             [
-                "41fcb6862098c9ac"
+                "41fcb6862098c9ac",
+                "a4257bd3de1e0a01"
             ]
         ]
     },
@@ -20775,5 +20782,141 @@
             ]
         ],
         "icon": "font-awesome/fa-home"
+    },
+    {
+        "id": "a4257bd3de1e0a01",
+        "type": "function",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Wasserstatus und Meldung",
+        "func": "const active = flow.get(\"WohnzHumiWaterAlarm\", \"file\") === true;\nlet text;\nswitch (msg.event) {\n    case \"WATER_REFRESH\":\n        return [{payload: active}, null];\n    case \"WATER_LOW\":\n    case \"WATER_OK\":\n        text = msg.payload;\n        break;\n    case \"WATER_TEST\":\n        text = \"Testnachricht · Luftbefeuchter Wohnzimmer\\nAktueller Status: \" +\n            (active ? \"Wassermangel – bitte Wasser nachfüllen.\" : \"Kein Wassermangel gemeldet.\");\n        break;\n    default:\n        return null;\n}\nreturn [\n    {payload: active},\n    {event: msg.event, payload: {chatId: -4054485106, type: \"message\", content: text}}\n];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 945,
+        "y": 440,
+        "wires": [
+            [
+                "a4257bd3de1e0a02"
+            ],
+            [
+                "a4257bd3de1e0a04"
+            ]
+        ]
+    },
+    {
+        "id": "a4257bd3de1e0a02",
+        "type": "ui_template",
+        "z": "91664054ca0d678e",
+        "group": "5b512b5d.99aec4",
+        "name": "Wasserstatus Wohnzimmer",
+        "order": 13,
+        "width": "8",
+        "height": "2",
+        "format": "<div role=\"status\" aria-live=\"polite\" style=\"padding:4px 0;line-height:1.45\"><strong>Luftbefeuchter Wohnzimmer</strong><br><span ng-if=\"msg.payload === true\" style=\"color:#ffb4a9\">⚠ Wassermangel · Bitte Wasser nachfüllen</span><span ng-if=\"msg.payload === false\" style=\"color:#9edccb\">✓ Kein Wassermangel gemeldet</span><span ng-if=\"msg.payload == null\">Status wird geladen …</span></div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1240,
+        "y": 400,
+        "wires": [
+            []
+        ],
+        "g": "bc3df6523c98c42b"
+    },
+    {
+        "id": "a4257bd3de1e0a03",
+        "type": "inject",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Telegram-Test · Wasserstatus",
+        "props": [
+            {
+                "p": "event",
+                "v": "WATER_TEST",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 650,
+        "y": 485,
+        "wires": [
+            [
+                "a4257bd3de1e0a01"
+            ]
+        ]
+    },
+    {
+        "id": "a4257bd3de1e0a06",
+        "type": "inject",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Wasserstatus beim Start laden",
+        "props": [
+            {
+                "p": "event",
+                "v": "WATER_REFRESH",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 915,
+        "y": 495,
+        "wires": [
+            [
+                "a4257bd3de1e0a01"
+            ]
+        ]
+    },
+    {
+        "id": "a4257bd3de1e0a04",
+        "type": "telegram sender",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Telegram · Wasserstatus",
+        "bot": "79ccd59a.7479ec",
+        "haserroroutput": false,
+        "outputs": 1,
+        "x": 1240,
+        "y": 460,
+        "wires": [
+            [
+                "a4257bd3de1e0a05"
+            ]
+        ]
+    },
+    {
+        "id": "a4257bd3de1e0a05",
+        "type": "function",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Versand bestätigt",
+        "func": "const id = msg.payload && msg.payload.sentMessageId;\nif (!Number.isInteger(id)) return null;\nconst time = new Date();\ncontext.set(\"lastSent\", {event: msg.event, id: id, at: time.toISOString()});\nnode.status({fill: \"green\", shape: \"dot\", text: \"Gesendet · \" + time.toLocaleTimeString(\"de-DE\")});\nreturn null;",
+        "outputs": 0,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1470,
+        "y": 460,
+        "wires": []
     }
 ]
