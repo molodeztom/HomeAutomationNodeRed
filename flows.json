@@ -129,6 +129,19 @@
         "label": "waipu REC - Weihnachtsbaum"
     },
     {
+        "id": "098b08e390173240",
+        "type": "tab",
+        "label": "3D_Printer",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "bfc065751813e474",
+        "type": "tab",
+        "label": "Bambu X1C Messung"
+    },
+    {
         "id": "b83af794.4bec68",
         "type": "group",
         "z": "9963931.9232c7",
@@ -515,7 +528,9 @@
             "dfcc41b0.b3ad2"
         ],
         "x": 34,
-        "y": 59
+        "y": 59,
+        "w": 642,
+        "h": 142
     },
     {
         "id": "7ce4548d.b8ed0c",
@@ -536,7 +551,9 @@
             "77bd98f3.c0e8c8"
         ],
         "x": 54,
-        "y": 1659
+        "y": 1659,
+        "w": 852,
+        "h": 142
     },
     {
         "id": "4cff6fb8.ecd81",
@@ -575,7 +592,9 @@
             "59131d0b27cb4454"
         ],
         "x": 34,
-        "y": 219
+        "y": 219,
+        "w": 1132,
+        "h": 502
     },
     {
         "id": "6666fbc0.896914",
@@ -601,7 +620,9 @@
             "20e6409a.ffe67"
         ],
         "x": 44,
-        "y": 799
+        "y": 799,
+        "w": 962,
+        "h": 282
     },
     {
         "id": "3f11d194.8d04ee",
@@ -626,7 +647,9 @@
             "1f2409.3d5e7bf8"
         ],
         "x": 54,
-        "y": 1079
+        "y": 1079,
+        "w": 952,
+        "h": 262
     },
     {
         "id": "c87697c7.9b9e58",
@@ -652,7 +675,9 @@
             "3adbcc4a84edfcd0"
         ],
         "x": 54,
-        "y": 1419
+        "y": 1419,
+        "w": 952,
+        "h": 202
     },
     {
         "id": "d8d1de94.dfe9",
@@ -791,7 +816,9 @@
             "7a6e01ce32748004"
         ],
         "x": 54,
-        "y": 2239
+        "y": 2239,
+        "w": 1152,
+        "h": 362
     },
     {
         "id": "9632f8fb2bd4fa59",
@@ -856,9 +883,7 @@
             "28e6fe851aacfbc8"
         ],
         "x": 34,
-        "y": 19,
-        "w": 492,
-        "h": 202
+        "y": 19
     },
     {
         "id": "0ac5cf038e9b4a0e",
@@ -878,9 +903,7 @@
             "d8e0365a68890c54"
         ],
         "x": 34,
-        "y": 219,
-        "w": 832,
-        "h": 142
+        "y": 219
     },
     {
         "id": "32340ff2f48f54cf",
@@ -906,9 +929,7 @@
             "f141a2268b7a2faa"
         ],
         "x": 34,
-        "y": 359,
-        "w": 672,
-        "h": 242
+        "y": 359
     },
     {
         "id": "4b345f34f7b4d8e1",
@@ -926,9 +947,7 @@
             "1620464c7201262c"
         ],
         "x": 134,
-        "y": 1139,
-        "w": 572,
-        "h": 202
+        "y": 1139
     },
     {
         "id": "f65918f1b4342953",
@@ -960,7 +979,9 @@
             "a83aef368b05cde1"
         ],
         "x": 54,
-        "y": 1859
+        "y": 1859,
+        "w": 1092,
+        "h": 362
     },
     {
         "id": "6cbee2f8d8c21bd4",
@@ -984,9 +1005,7 @@
             "16f3d121ff896e83"
         ],
         "x": 34,
-        "y": 599,
-        "w": 652,
-        "h": 262
+        "y": 599
     },
     {
         "id": "61105c945b3dbdf6",
@@ -1010,9 +1029,7 @@
             "f23d1cdf6918bd30"
         ],
         "x": 34,
-        "y": 1039,
-        "w": 792,
-        "h": 242
+        "y": 1039
     },
     {
         "id": "dc25bf4967e950a5",
@@ -1055,9 +1072,7 @@
             "ca32242eb4379e7b"
         ],
         "x": 34,
-        "y": 1299,
-        "w": 732,
-        "h": 282
+        "y": 1299
     },
     {
         "id": "3677b0de8f5504e5",
@@ -1114,7 +1129,9 @@
             "dc12148c24f84fe9",
             "f708feb2895ccb02",
             "686e6c79fd2021ef",
-            "5f2e8f5c28f01832"
+            "5f2e8f5c28f01832",
+            "023466c3aea9c505",
+            "41fcb6862098c9ac"
         ],
         "x": 14,
         "y": 39
@@ -1175,7 +1192,8 @@
             "b64ff3f3c20d4d48",
             "bfc1007d15bdde75",
             "6352f463cb941465",
-            "f1c033c4a7409949"
+            "f1c033c4a7409949",
+            "458ab650ad47d44b"
         ],
         "x": 14,
         "y": 79
@@ -1443,6 +1461,29 @@
         "simulation_mode": true,
         "scope": "IdentifyAppliance",
         "callback_url": "http://192.168.178.53:1880/homeconnect/oauth2/auth/callback"
+    },
+    {
+        "id": "aa0133dc67a10004",
+        "type": "mqtt-broker",
+        "name": "X1C direkt",
+        "broker": "192.168.178.48",
+        "port": "8883",
+        "tls": "aa0133dc67a10005",
+        "usetls": true,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "aa0133dc67a10005",
+        "type": "tls-config",
+        "name": "X1C TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "caname": "printer.cer",
+        "servername": "00M09C433001064",
+        "verifyservercert": true
     },
     {
         "id": "49e2646f.c4941c",
@@ -5782,7 +5823,8 @@
         "wires": [
             [
                 "5f2e8f5c28f01832",
-                "5546a3e921f1ef52"
+                "5546a3e921f1ef52",
+                "023466c3aea9c505"
             ]
         ]
     },
@@ -5841,6 +5883,45 @@
         "statusType": "auto",
         "x": 830,
         "y": 920,
+        "wires": []
+    },
+    {
+        "id": "023466c3aea9c505",
+        "type": "function",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "Wassermangel Wohnzimmer",
+        "func": "// ==========================================\n// Venta Wohnzimmer - Wassermangelerkennung\n// ==========================================\n\n// Konfiguration\nconst WARN_POWER = 2.5;\nconst OK_POWER = 3.5;\nconst WARN_TIME = 5 * 60 * 1000;\nconst OK_TIME = 2 * 60 * 1000;\nconst MAX_GAP = 90 * 1000;\n\n// MQTT-Nachricht dekodieren\nlet data = msg.payload;\n\nif (typeof data === \"string\") {\n    try {\n        data = JSON.parse(data);\n    } catch (e) {\n        return null;\n    }\n}\n\nif (!data || typeof data !== \"object\")\n    return null;\n\nconst now = Date.now();\n\n// Gespeicherte Zustände laden\nlet alarm = flow.get(\"WohnzHumiWaterAlarm\", \"file\") === true;\nlet lowSince = context.get(\"lowSince\") || 0;\nlet okSince = context.get(\"okSince\") || 0;\nlet lastSample = context.get(\"lastSample\") || 0;\n\n// Reguläre Abschaltung\nif (data.output === false) {\n\n    context.set(\"lowSince\", 0);\n    context.set(\"okSince\", 0);\n    context.set(\"lastSample\", 0);\n\n    node.status({\n        fill: \"grey\",\n        shape: \"ring\",\n        text: alarm ? \"OFF | Wassermangel aktiv\" : \"OFF\"\n    });\n\n    return null;\n}\n\n// Nur vollständige gültige Messwerte auswerten\nif (data.output !== true ||\n    !Number.isFinite(data.apower) ||\n    data.apower < 0) {\n\n    return null;\n}\n\nconst power = data.apower;\nconst powerText = power.toFixed(1) + \" W\";\n\n// Unterbrechung der Messreihe erkennen\nif (!lastSample || now - lastSample > MAX_GAP) {\n    lowSince = 0;\n    okSince = 0;\n}\n\ncontext.set(\"lastSample\", now);\n\n// ==========================================\n// Wassermangel erkennen\n// ==========================================\n\nif (power < WARN_POWER) {\n\n    okSince = 0;\n    if (!lowSince) lowSince = now;\n\n    let minutes = Math.floor((now - lowSince) / 60000);\n\n    if (alarm) {\n\n        node.status({\n            fill: \"red\",\n            shape: \"dot\",\n            text: \"Wassermangel | \" + powerText\n        });\n\n    } else if (now - lowSince >= WARN_TIME) {\n\n        alarm = true;\n        flow.set(\"WohnzHumiWaterAlarm\", true, \"file\");\n\n        node.status({\n            fill: \"red\",\n            shape: \"dot\",\n            text: \"Wassermangel | \" + powerText\n        });\n\n        msg.payload =\n            \"💧 Venta Wohnzimmer: Wassermangel! \" +\n            \"Bitte Wasser nachfüllen. (\" + powerText + \")\";\n\n        msg.event = \"WATER_LOW\";\n\n    } else {\n\n        node.status({\n            fill: \"yellow\",\n            shape: \"ring\",\n            text: \"Verdacht \" + minutes + \"/5 min | \" + powerText\n        });\n    }\n\n    // ==========================================\n    // Normalbetrieb und Entwarnung\n    // ==========================================\n\n} else if (power >= OK_POWER) {\n\n    lowSince = 0;\n\n    if (!okSince) okSince = now;\n\n    if (alarm && now - okSince >= OK_TIME) {\n\n        alarm = false;\n        flow.set(\"WohnzHumiWaterAlarm\", false, \"file\");\n\n        msg.payload =\n            \"✅ Venta Wohnzimmer: Normalbetrieb \" +\n            \"wiederhergestellt. (\" + powerText + \")\";\n\n        msg.event = \"WATER_OK\";\n    }\n\n    node.status({\n        fill: alarm ? \"yellow\" : \"green\",\n        shape: \"ring\",\n        text: alarm\n            ? \"Entwarnung läuft | \" + powerText\n            : \"Normalbetrieb | \" + powerText\n    });\n\n    // ==========================================\n    // Übergangsbereich\n    // ==========================================\n\n} else {\n\n    lowSince = 0;\n    okSince = 0;\n\n    node.status({\n        fill: \"yellow\",\n        shape: \"ring\",\n        text: \"Übergangsbereich | \" + powerText\n    });\n}\n\n// Zustände speichern\ncontext.set(\"lowSince\", lowSince);\ncontext.set(\"okSince\", okSince);\n\n// Nur Ereignisse weitergeben\nif (msg.event === \"WATER_LOW\" ||\n    msg.event === \"WATER_OK\") {\n\n    return msg;\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 380,
+        "wires": [
+            [
+                "41fcb6862098c9ac"
+            ]
+        ]
+    },
+    {
+        "id": "41fcb6862098c9ac",
+        "type": "debug",
+        "z": "91664054ca0d678e",
+        "g": "bc3df6523c98c42b",
+        "name": "debug 107",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 890,
+        "y": 380,
         "wires": []
     },
     {
@@ -5959,7 +6040,7 @@
         "haserroroutput": false,
         "outputs": 1,
         "x": 960,
-        "y": 300,
+        "y": 280,
         "wires": [
             []
         ]
@@ -6106,6 +6187,36 @@
         "wires": [
             [
                 "6352f463cb941465"
+            ]
+        ]
+    },
+    {
+        "id": "458ab650ad47d44b",
+        "type": "inject",
+        "z": "faaf7464bec2d165",
+        "g": "64e76956dc73e23d",
+        "name": "Telegram Test",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"chatId\":-4054485106,\"type\":\"message\",\"content\":\"Testnachricht Node-RED\"}",
+        "payloadType": "json",
+        "x": 650,
+        "y": 480,
+        "wires": [
+            [
+                "572d8354e730ef1f"
             ]
         ]
     },
@@ -7261,7 +7372,8 @@
         "wires": [
             [
                 "fb2be545.fa3808",
-                "020815130193de39"
+                "020815130193de39",
+                "2d76da21.b8b846"
             ]
         ]
     },
@@ -7301,24 +7413,17 @@
     },
     {
         "id": "2d76da21.b8b846",
-        "type": "change",
+        "type": "function",
         "z": "7e5a345d.05161c",
         "g": "c87697c7.9b9e58",
-        "name": "",
-        "rules": [
-            {
-                "t": "set",
-                "p": "trigger",
-                "pt": "msg",
-                "to": "true",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
+        "name": "Türposition merken",
+        "func": "if (msg.topic === \"stat/RolloTuere/SHUTTER1\") {\n    const raw = msg.payload;\n    const valid = typeof raw === \"number\" || (typeof raw === \"string\" && /^\\d+(\\.\\d+)?$/.test(raw.trim()));\n    const pos = valid ? Number(raw) : NaN;\n    context.set(\"position\", pos >= 0 && pos <= 100 ? pos : null);\n    return null;\n}\nconst offen = String(global.get(\"BalkonOffen\", \"file\")) === \"true\";\nif (!offen) {\n    flow.set(\"balkonTuerZiel\", -1);\n} else if (!context.get(\"offen\")) {\n    const pos = context.get(\"position\");\n    flow.set(\"balkonTuerZiel\", pos === 0 ? 100 : (pos ?? -1));\n}\ncontext.set(\"offen\", offen);\nmsg.trigger = \"true\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "context.set('offen', false); flow.set('balkonTuerZiel', -1); context.set('position', null);",
+        "finalize": "",
+        "libs": [],
         "x": 230,
         "y": 1460,
         "wires": [
@@ -9030,7 +9135,7 @@
         "rules": [
             {
                 "index": 0,
-                "name": "Türe Offen Auf",
+                "name": "Tür offen – Position beim Öffnen halten oder ganz öffnen",
                 "version": 3,
                 "enabled": true,
                 "isValid": true,
@@ -9042,11 +9147,21 @@
                         "operatorText": "=",
                         "thresholdType": "str",
                         "threshold": "true"
+                    },
+                    {
+                        "condition": 2,
+                        "thresholdType": "num",
+                        "operatorText": ">=",
+                        "operator": "gte",
+                        "conditionText": "und",
+                        "value": "balkonTuerZiel",
+                        "valueType": "flow",
+                        "threshold": "1"
                     }
                 ],
                 "level": {
-                    "type": "levelFixed",
-                    "value": "open (max)",
+                    "type": "flow",
+                    "value": "balkonTuerZiel",
                     "operator": 0,
                     "operatorText": "↕ absolute"
                 },
@@ -9057,7 +9172,7 @@
                 "topic": "",
                 "resetOverwrite": true,
                 "importance": 0,
-                "description": "<div><i class=\"fa fa-code-fork\" aria-hidden=\"true\"></i> <var>global.BalkonOffen</var> = \"true\"</div><div><div class=\"indent-level-text\"> <i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i><span>blind position: </span> ↕ absolute <var>open (max)</var></div><div class=\"indent-resetOverwrite-text\"> <i class=\"fa fa-thumbs-o-down\" aria-hidden=\"true\"></i><span>overwrite should expire when rule gets active</span> </div></div>"
+                "description": "Bei offener Tür die beim Öffnen ermittelte Zielposition halten."
             },
             {
                 "index": 1,
@@ -15073,24 +15188,6 @@
                 "fromt": "str",
                 "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
                 "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "DAY",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,100,0],\"brightness\":100},\"off\":{\"rgb\":[0,0,100],\"brightness\":100}}}}}}}",
-                "tot": "json"
-            },
-            {
-                "t": "change",
-                "p": "payload",
-                "pt": "msg",
-                "from": "NIGHT",
-                "fromt": "str",
-                "to": "{\"id\":0,\"src\":\"mqtt\",\"method\":\"PLUGS_UI.SetConfig\",\"params\":{\"config\":{\"leds\":{\"mode\":\"switch\",\"colors\":{\"switch:0\":{\"on\":{\"rgb\":[0,0,0],\"brightness\":0},\"off\":{\"rgb\":[0,0,0],\"brightness\":0}}}}}}}",
-                "tot": "json"
             }
         ],
         "action": "",
@@ -19563,5 +19660,373 @@
         "x": 640,
         "y": 140,
         "wires": []
+    },
+    {
+        "id": "5a78757f56374cc7",
+        "type": "mqtt in",
+        "z": "098b08e390173240",
+        "name": "ShellyStrip1",
+        "topic": "ShellyStrip1/#",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "19cf2a10.f9d4a6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 240,
+        "wires": [
+            [
+                "11b56a8a02e60bdb"
+            ]
+        ]
+    },
+    {
+        "id": "11b56a8a02e60bdb",
+        "type": "debug",
+        "z": "098b08e390173240",
+        "name": "debug 108",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 370,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "02691fe0e4c9042e",
+        "type": "inject",
+        "z": "098b08e390173240",
+        "name": "Trockner EIN",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "ShellyStrip1/rpc",
+        "payload": "{\"id\":1,\"src\":\"nodered\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":true}}",
+        "payloadType": "json",
+        "x": 150,
+        "y": 360,
+        "wires": [
+            [
+                "bd480fd5c398f91b"
+            ]
+        ]
+    },
+    {
+        "id": "615bc3803a2475b9",
+        "type": "inject",
+        "z": "098b08e390173240",
+        "name": "Trockner AUS",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "ShellyStrip1/rpc",
+        "payload": "{\"id\":2,\"src\":\"nodered\",\"method\":\"Switch.Set\",\"params\":{\"id\":0,\"on\":false}}",
+        "payloadType": "json",
+        "x": 150,
+        "y": 440,
+        "wires": [
+            [
+                "bd480fd5c398f91b"
+            ]
+        ]
+    },
+    {
+        "id": "bd480fd5c398f91b",
+        "type": "mqtt out",
+        "z": "098b08e390173240",
+        "name": "ShellyStrip1",
+        "topic": "ShellyStrip1/rpc",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 410,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "e15fc3090cae8a3d",
+        "type": "inject",
+        "z": "098b08e390173240",
+        "name": "Drucker EIN",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "ShellyStrip1/rpc",
+        "payload": "{\"id\":1,\"src\":\"nodered\",\"method\":\"Switch.Set\",\"params\":{\"id\":1,\"on\":true}}",
+        "payloadType": "json",
+        "x": 150,
+        "y": 560,
+        "wires": [
+            [
+                "a4bf9c116f2a0cb4"
+            ]
+        ]
+    },
+    {
+        "id": "e40ffc164af9fc77",
+        "type": "inject",
+        "z": "098b08e390173240",
+        "name": "Drucker AUS",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "ShellyStrip1/rpc",
+        "payload": "{\"id\":2,\"src\":\"nodered\",\"method\":\"Switch.Set\",\"params\":{\"id\":1,\"on\":false}}",
+        "payloadType": "json",
+        "x": 150,
+        "y": 640,
+        "wires": [
+            [
+                "a4bf9c116f2a0cb4"
+            ]
+        ]
+    },
+    {
+        "id": "a4bf9c116f2a0cb4",
+        "type": "mqtt out",
+        "z": "098b08e390173240",
+        "name": "ShellyStrip1",
+        "topic": "ShellyStrip1/rpc",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 410,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "607680fd3557fffb",
+        "type": "inject",
+        "z": "bfc065751813e474",
+        "name": "Alle 10 Sekunden",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "10",
+        "once": true,
+        "onceDelay": 1,
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "bec20b1469c99c4e"
+            ]
+        ]
+    },
+    {
+        "id": "bec20b1469c99c4e",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Status für Kanal 1 anfordern",
+        "func": "const id = Date.now();\nflow.set(\"x1cRequest\", id);\nmsg.payload = JSON.stringify({id, src:\"nodered-x1c\", method:\"Switch.GetStatus\", params:{id:1}});\nreturn msg;",
+        "outputs": 1,
+        "x": 400,
+        "y": 100,
+        "wires": [
+            [
+                "7fdb3f3860de1897"
+            ]
+        ]
+    },
+    {
+        "id": "7fdb3f3860de1897",
+        "type": "mqtt out",
+        "z": "bfc065751813e474",
+        "name": "Status abfragen",
+        "topic": "ShellyStrip1/rpc",
+        "qos": "0",
+        "retain": "false",
+        "broker": "19cf2a10.f9d4a6",
+        "x": 720,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "fc140da632ca194c",
+        "type": "mqtt in",
+        "z": "bfc065751813e474",
+        "name": "X1C RPC-Antwort",
+        "topic": "nodered-x1c/rpc",
+        "qos": "0",
+        "datatype": "utf8",
+        "broker": "19cf2a10.f9d4a6",
+        "inputs": 0,
+        "x": 140,
+        "y": 200,
+        "wires": [
+            [
+                "4e30dc8f54fb0397"
+            ]
+        ]
+    },
+    {
+        "id": "4e30dc8f54fb0397",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Frische Messwerte",
+        "func": "if (msg.retain) return null;\nlet packet;\ntry { packet = JSON.parse(msg.payload); } catch { return null; }\nconst request = flow.get(\"x1cRequest\");\nif (!packet || !request || packet.id !== request || Date.now()-request > 9500) return null;\nconst s = packet.result;\nif (!s || s.id !== 1) return null;\nconst fields = {};\nfor (const [key,value] of Object.entries({APower:s.apower,Voltage:s.voltage,Current:s.current,PowerFactor:s.pf,AEnergy_total:s.aenergy?.total})) {\n    if (Number.isFinite(value)) fields[key] = value;\n}\nif (typeof s.output === \"boolean\") fields.Status = s.output;\nif (!Object.keys(fields).length) return null;\nflow.set(\"x1cRequest\", null);\nconst stamp = new Date().toLocaleTimeString(\"de-DE\",{timeZone:\"Europe/Berlin\"});\nconst power = fields.APower === undefined ? \"Leistung fehlt\" : fields.APower + \" W\";\nnode.status({fill:\"green\",shape:\"dot\",text:stamp + \" · \" + power});\nclearTimeout(context.get(\"watchdog\"));\ncontext.set(\"watchdog\",setTimeout(()=>node.status({fill:\"yellow\",shape:\"ring\",text:\"Keine Antwort · zuletzt \" + stamp}),22000));\nconst now = Date.now();\nconst month = new Intl.DateTimeFormat(\"sv-SE\",{timeZone:\"Europe/Berlin\",year:\"numeric\",month:\"2-digit\"}).format(now);\nconst previous = context.get(\"lastEnergy\");\nif (fields.AEnergy_total !== undefined) {\n    if (previous && (previous.month === month || now - previous.time <= 20000) && fields.AEnergy_total >= previous.wh) {\n        fields.Energy_kWh = (fields.AEnergy_total - previous.wh) / 1000;\n    }\n    context.set(\"lastEnergy\",{wh:fields.AEnergy_total, month, time:now});\n}\nmsg.payload = [fields,{Month:month}];\nreturn msg;",
+        "outputs": 1,
+        "initialize": "node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf Kanal 1\"});",
+        "finalize": "clearTimeout(context.get(\"watchdog\"));",
+        "x": 400,
+        "y": 200,
+        "wires": [
+            [
+                "4ada59309df52339"
+            ]
+        ]
+    },
+    {
+        "id": "4ada59309df52339",
+        "type": "influxdb out",
+        "z": "bfc065751813e474",
+        "influxdb": "e3f4c3e8.b52ee",
+        "name": "BambuX1C · one_year",
+        "measurement": "BambuX1C",
+        "precision": "",
+        "retentionPolicy": "one_year",
+        "x": 720,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "aa0133dc67a10001",
+        "type": "mqtt in",
+        "z": "bfc065751813e474",
+        "name": "X1C Status",
+        "topic": "device/00M09C433001064/report",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "aa0133dc67a10004",
+        "inputs": 0,
+        "x": 120,
+        "y": 340,
+        "wires": [
+            [
+                "aa0133dc67a10002",
+                "1d8e6e2d401514ac"
+            ]
+        ]
+    },
+    {
+        "id": "aa0133dc67a10002",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Gemeldete Messwerte",
+        "func": "const report = msg.payload?.print;\nif (!report) return null;\nconst fields = {};\nfor (const key of ['nozzle_temper', 'bed_temper', 'chamber_temper', 'mc_percent', 'mc_remaining_time']) {\n    const chamber = report.device?.ctc?.info?.temp;\n    const value = key === 'chamber_temper' && report[key] == null && Number.isInteger(chamber)\n        ? chamber & 0xffff\n        : report[key];\n    if (typeof value !== 'number' && !(typeof value === 'string' && value.trim())) continue;\n    const number = Number(value);\n    if (Number.isFinite(number)) fields[key] = number;\n}\nif (typeof report.gcode_state === 'string' && report.gcode_state.trim()) {\n    fields.gcode_state = report.gcode_state.trim();\n}\nif (!Object.keys(fields).length) return null;\nmsg.payload = fields;\nreturn msg;",
+        "outputs": 1,
+        "x": 395,
+        "y": 340,
+        "wires": [
+            [
+                "aa0133dc67a10003"
+            ]
+        ]
+    },
+    {
+        "id": "aa0133dc67a10003",
+        "type": "influxdb out",
+        "z": "bfc065751813e474",
+        "influxdb": "e3f4c3e8.b52ee",
+        "name": "X1C-Telemetrie · one_year",
+        "measurement": "X1C_Telemetrie",
+        "precision": "",
+        "retentionPolicy": "one_year",
+        "x": 730,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "1d8e6e2d401514ac",
+        "type": "function",
+        "z": "bfc065751813e474",
+        "name": "Druckzeit aus gcode_state",
+        "func": "if (msg.status) {\n    context.set(\"sample\", undefined);\n    node.status({fill:\"grey\",shape:\"ring\",text:\"Warte auf frischen Druckerstatus\"});\n    return null;\n}\nconst report = msg.payload?.print;\nif (!report || msg.retain || (report.command && report.command !== \"push_status\")) return null;\nconst now = Date.now();\nlet sample = context.get(\"sample\");\nif (sample && (now < sample.time || now - sample.time > 30000)) sample = undefined;\nconst incoming = typeof report.gcode_state === \"string\" ? report.gcode_state.trim().toUpperCase() : \"\";\nconst state = incoming || sample?.state;\nif (!state) return null;\nconst counting = s => s === \"PREPARE\" || s === \"RUNNING\";\nconst seconds = (sample?.seconds ?? 0) + (sample && counting(sample.state) ? (now - sample.time)/1000 : 0);\nconst lastWrite = sample?.lastWrite ?? now;\nconst write = !sample || state !== sample.state || now - lastWrite >= 10000;\ncontext.set(\"sample\",{state,time:now,seconds:write ? 0 : seconds,lastWrite:write ? now : lastWrite});\nif (!write) return null;\nnode.status({fill:counting(state) ? \"green\" : \"grey\",shape:\"dot\",text:state});\nmsg.payload = {PrintSeconds:seconds};\nreturn msg;",
+        "outputs": 1,
+        "initialize": "context.set(\"sample\", undefined);",
+        "x": 690,
+        "y": 480,
+        "wires": [
+            [
+                "4ada59309df52339"
+            ]
+        ]
+    },
+    {
+        "id": "713ae4b151fdb14c",
+        "type": "status",
+        "z": "bfc065751813e474",
+        "name": "X1C Verbindung",
+        "scope": [
+            "aa0133dc67a10001"
+        ],
+        "x": 430,
+        "y": 540,
+        "wires": [
+            [
+                "1d8e6e2d401514ac"
+            ]
+        ]
     }
 ]
